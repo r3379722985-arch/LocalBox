@@ -1,0 +1,51 @@
+name: Daily Intel Pipeline
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # UTC 00:00 = 北京时间 08:00，每天运行一次
+  workflow_dispatch:       # 支持随时手动触发
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "intel-pipeline"
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run intel pipeline
+        env:
+          ENABLE_AI: ${{ vars.ENABLE_AI || 'false' }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL || 'https://api.openai.com/v1' }}
+          AI_MODEL: ${{ vars.AI_MODEL || 'gpt-4o-mini' }}
+          FIRECRAWL_API_KEY: ${{ secrets.FIRECRAWL_API_KEY }}
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+          NOTIFY_MIN_SCORE: ${{ vars.NOTIFY_MIN_SCORE || '8' }}
+        run: python -X utf8 pipeline/run.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "intel-bot"
+          git config user.email "intel-bot@users.noreply.github.com"
+          git add data/intel.db data/latest_brief.md public/data/briefs.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update daily intel"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi

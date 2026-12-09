@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>LocalBox — 全能离线工具箱与搜索情报中枢</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="theme-color" content="#111214" />
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+  <aside class="sidebar">
+    <div class="brand">
+      <span>LOCALBOX</span>
+      <span class="mono muted">v6.9</span>
+    </div>
+    <button class="nav-btn active" data-view="intel">情报流</button>
+    <button class="nav-btn" data-view="search">聚合搜索</button>
+    <button class="nav-btn" data-view="share">局域网快传</button>
+    <button class="nav-btn" data-view="img">图片压缩与水印</button>
+    <button class="nav-btn" data-view="pdf">PDF 合并与编辑</button>
+    <button class="nav-btn" data-view="text">文本 / Diff / 二维码</button>
+    <button class="nav-btn" data-view="crypto">加密箱与文件校验</button>
+    <button class="nav-btn" data-view="settings">状态与备份</button>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <input id="globalSearch" class="search-input" placeholder="筛选当前情报..." />
+      <button id="openCmdBtn" class="btn mono" title="快速跳转任意工具">命令面板 Ctrl+K</button>
+      <div class="row" style="margin:0">
+        <span id="intelMeta" class="mono muted">--</span>
+        <button id="triggerCollectBtn" class="btn btn-primary" style="display:none">立即采集</button>
+        <button class="btn" data-view-jump="settings">状态</button>
+        <button id="themeToggle" class="btn">明暗</button>
+      </div>
+    </header>
+
+    <main class="content">
+      <!-- 1. 情报流 + 单页即抓 -->
+      <section id="view-intel" class="view active">
+        <div class="row">
+          <select id="catFilter" style="width:auto;min-width:120px">
+            <option value="ALL">全部分类</option>
+          </select>
+          <select id="stateFilter" style="width:auto">
+            <option value="ALL">全部状态</option>
+            <option value="UNREAD">仅看未读</option>
+            <option value="STARRED">仅看收藏</option>
+            <option value="HIGH">高分 (>=7)</option>
+          </select>
+          <select id="sortFilter" style="width:auto">
+            <option value="TIME">按时间最新</option>
+            <option value="SCORE">按权重评分</option>
+          </select>
+          <button id="reloadIntel" class="btn">刷新</button>
+          <button id="markAllReadBtn" class="btn">全部已读</button>
+          <button id="exportMdBtn" class="btn">导出 MD</button>
+        </div>
+
+        <div id="scrapeCard" class="card" style="display:none">
+          <div class="row" style="margin-bottom:6px">
+            <input id="scrapeUrlIn" type="text" placeholder="贴入任意公网网页链接，一键去噪提取纯文本/Markdown..." style="flex:1;min-width:220px" />
+            <button id="scrapeBtn" class="btn btn-primary">抓取单篇</button>
+            <button id="copyScrapeBtn" class="btn" style="display:none">复制正文</button>
+          </div>
+          <div id="scrapeMeta" class="mono muted"></div>
+          <textarea id="scrapeOut" rows="6" readonly style="display:none;margin-top:6px"></textarea>
+        </div>
+
+        <div id="collectBanner" class="card mono" style="display:none"></div>
+        <div id="intelList"></div>
+      </section>
+
+      <!-- 2. 联邦聚合搜索引擎 -->
+      <section id="view-search" class="view">
+        <div class="card">
+          <div class="section-title">开源情报与软件聚合搜索（免登录、零广告）</div>
+          <div class="row">
+            <input id="metaQuery" type="text" placeholder="搜开源平替软件、工具、技术方案或本地全库历史（回车直接搜）..." style="flex:1;min-width:200px" />
+            <button id="metaSearchBtn" class="btn btn-primary">聚合搜索</button>
+            <button id="reindexDocsBtn" class="btn" style="display:none" title="增量刷新 LOCAL_DOCS_DIRS 文档索引">刷新文档索引</button>
+          </div>
+          <div class="row mono" style="margin-bottom:6px">
+            <label><input type="checkbox" class="eng-chk" value="local" checked /> 本地情报库</label>
+            <label><input type="checkbox" class="eng-chk" value="docs" checked /> 本地文档/笔记</label>
+            <label><input type="checkbox" class="eng-chk" value="github" checked /> GitHub 开源</label>
+            <label><input type="checkbox" class="eng-chk" value="fdroid" checked /> F-Droid 安卓</label>
+            <label><input type="checkbox" class="eng-chk" value="hn" checked /> Hacker News</label>
+            <label><input type="checkbox" class="eng-chk" value="searxng" id="chkSearxng" /> SearXNG</label>
+          </div>
+          <div class="row" style="margin-bottom:0">
+            <span class="mono muted">多引擎一键直达：</span>
+            <button class="btn" data-jump="bing">Bing</button>
+            <button class="btn" data-jump="google">Google</button>
+            <button class="btn" data-jump="ddg">DuckDuckGo</button>
+            <button class="btn" data-jump="github">GitHub</button>
+            <button class="btn" data-jump="fdroid">F-Droid</button>
+            <button class="btn" data-jump="alt">AlternativeTo 平替</button>
+            <button class="btn" data-jump="v2ex">V2EX</button>
+          </div>
+        </div>
+        <div id="searchStatus" class="mono muted" style="margin-bottom:8px"></div>
+        <div id="searchResults"></div>
+      </section>
+
+      <!-- 3. 局域网快传 & 共享剪贴板 -->
+      <section id="view-share" class="view">
+        <div id="shareOfflineNotice" class="card mono muted">
+          当前为静态网页模式。如需手机与电脑同 Wi-Fi 互传文件和共享剪贴板，请在电脑双击 start-lan.bat 启动本地服务。
+        </div>
+        <div id="shareLocalArea" style="display:none">
+          <div id="lanQrCard" class="card" style="display:none">
+            <div class="section-title">手机同 Wi-Fi 扫码直连</div>
+            <div class="row">
+              <select id="lanUrlSelect" style="width:auto;min-width:220px"></select>
+              <button id="lanQrBtn" class="btn btn-primary">生成扫码链接</button>
+              <span id="lanQrHint" class="mono muted">手机扫码直接打开，无需手动输入局域网 IP。</span>
+            </div>
+            <canvas id="lanQrCanvas" class="preview"></canvas>
+          </div>
+          <div class="card">
+            <div class="section-title">跨端共享剪贴板（电脑 / 手机实时同步文字与链接，上限 512KB）</div>
+            <textarea id="clipText" rows="5" placeholder="在这里粘贴长文本或链接，点同步后另一台设备刷新即得..."></textarea>
+            <div class="row" style="margin-top:8px;margin-bottom:0">
+              <button id="clipSaveBtn" class="btn btn-primary">同步到局域网</button>
+              <button id="clipLoadBtn" class="btn">拉取最新</button>
+              <button id="clipCopyBtn" class="btn">复制内容</button>
+              <span id="clipStatus" class="mono muted"></span>
+            </div>
+          </div>
+          <div class="card">
+            <div class="section-title">局域网免登录文件快传（单文件上限 100MB，存至 data/lan_share）</div>
+            <div id="lanDrop" class="dropzone mono">点击选择或拖入文件上传（原图 / 安装包 / 文档不压缩）</div>
+            <input type="file" id="lanFileInput" multiple style="display:none" />
+            <div class="row">
+              <button id="lanRefreshBtn" class="btn">刷新文件列表</button>
+              <span id="lanUploadStatus" class="mono muted"></span>
+            </div>
+            <div id="lanFileList"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. 图片压缩与防盗水印 -->
+      <section id="view-img" class="view">
+        <div class="card">
+          <div class="section-title">批量图片压缩与格式转换（纯本地 Canvas，自动去 EXIF）</div>
+          <div id="imgDrop" class="dropzone mono">点击选择或拖入多张图片（JPG / PNG / WebP）</div>
+          <input type="file" id="imgInput" accept="image/*" multiple style="display:none" />
+          <div class="row">
+            <select id="imgFormat" style="width:auto">
+              <option value="image/webp">输出 WebP</option>
+              <option value="image/jpeg">输出 JPEG</option>
+              <option value="image/png">输出 PNG</option>
+            </select>
+            <label class="mono muted">质量</label>
+            <input type="number" id="imgQuality" value="80" min="10" max="100" style="width:72px" />
+            <label class="mono muted">最大宽度(0不限)</label>
+            <input type="number" id="imgMaxW" value="0" min="0" step="100" style="width:92px" />
+            <button id="imgRun" class="btn btn-primary">开始转换</button>
+          </div>
+          <div id="imgResult" class="mono muted" style="white-space:pre-wrap">未选择图片。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">证件 / 图片平铺防盗水印（纯本地，绝不上传原图）</div>
+          <div class="row">
+            <input type="file" id="wmInput" accept="image/*" style="width:auto" />
+            <input type="text" id="wmText" value="仅供办理 XX 业务使用，他用无效" style="flex:1;min-width:200px" />
+          </div>
+          <div class="row">
+            <label class="mono muted">透明度</label>
+            <input type="number" id="wmAlpha" value="25" min="5" max="90" style="width:72px" />
+            <label class="mono muted">字号</label>
+            <input type="number" id="wmSize" value="28" min="12" max="96" style="width:72px" />
+            <label class="mono muted">角度</label>
+            <input type="number" id="wmAngle" value="-30" min="-85" max="85" style="width:72px" />
+            <select id="wmColor" style="width:auto">
+              <option value="128,128,128">中灰水印</option>
+              <option value="255,255,255">浅白水印</option>
+              <option value="220,38,38">暗红水印</option>
+            </select>
+            <button id="wmRenderBtn" class="btn">刷新预览</button>
+            <button id="wmDownloadBtn" class="btn btn-primary">下载水印图</button>
+          </div>
+          <div id="wmStatus" class="mono muted">选择图片后自动实时渲染防盗水印。</div>
+          <canvas id="wmCanvas" class="preview"></canvas>
+        </div>
+
+        <div class="card">
+          <div class="section-title">图片可视化裁剪、旋转与翻转（纯本地 Canvas，无 EXIF）</div>
+          <div class="row">
+            <input type="file" id="cropInput" accept="image/*" style="width:auto" />
+            <button id="cropRotLBtn" class="btn">左转 90°</button>
+            <button id="cropRotRBtn" class="btn">右转 90°</button>
+            <button id="cropFlipHBtn" class="btn">水平翻转</button>
+            <button id="cropFlipVBtn" class="btn">垂直翻转</button>
+            <button id="cropResetBtn" class="btn">重置选区</button>
+            <button id="cropExportBtn" class="btn btn-primary">导出裁剪图</button>
+          </div>
+          <div id="cropStatus" class="mono muted">选择图片后在画布上按住拖动框选区域（支持鼠标与手机触屏）；不框选则导出整张旋转/翻转图。</div>
+          <canvas id="cropCanvas" class="preview" style="touch-action:none;cursor:crosshair"></canvas>
+        </div>
+
+
+        <div class="card" id="tool-img-stitch">
+          <div class="section-title">长图纵向拼接 &amp; 图片网格切图（九宫格 / 自定义行列）</div>
+          <div class="row">
+            <input type="file" id="stitchInput" accept="image/*" multiple style="width:auto" />
+            <select id="stitchDir" style="width:auto">
+              <option value="v">纵向长图拼接</option>
+              <option value="h">横向全景拼接</option>
+            </select>
+            <button id="stitchRunBtn" class="btn btn-primary">拼接并下载</button>
+          </div>
+          <div id="stitchStatus" class="mono muted" style="margin-bottom:10px">支持多选截图，自动按最宽/最高等比对齐拼接。</div>
+          <div style="border-top:1px solid var(--border);padding-top:10px" class="row">
+            <input type="file" id="gridInput" accept="image/*" style="width:auto" />
+            <label class="mono muted">行</label>
+            <input type="number" id="gridRows" value="3" min="1" max="6" style="width:60px" />
+            <label class="mono muted">列</label>
+            <input type="number" id="gridCols" value="3" min="1" max="6" style="width:60px" />
+            <button id="gridRunBtn" class="btn btn-primary">网格切图并下载</button>
+          </div>
+          <div id="gridStatus" class="mono muted">默认 3×3 九宫格切图，纯本地处理。</div>
+        </div>
+
+        <div class="card" id="tool-ocr">
+          <div class="section-title">本地离线 OCR 截图取字（支持 Ctrl+V 直接粘贴截图）</div>
+          <div class="row">
+            <input type="file" id="ocrInput" accept="image/*" style="width:auto" />
+            <button id="ocrRunBtn" class="btn btn-primary">识别文字</button>
+            <button id="ocrCopyBtn" class="btn">复制结果</button>
+            <span id="ocrStatus" class="mono muted">需本地模式并按需安装 rapidocr-onnxruntime；可直接在此页按 Ctrl+V 粘贴截图。</span>
+          </div>
+          <textarea id="ocrOut" rows="6" readonly placeholder="OCR 识别结果..."></textarea>
+        </div>
+      </section>
+
+      <!-- 5. PDF 本地合并、拆分、旋转与删页 -->
+      <section id="view-pdf" class="view">
+        <div class="card" id="tool-img2pdf">
+          <div class="section-title">多图一键合成 PDF（支持 JPG / PNG / WebP 排序与 A4 适配）</div>
+          <div class="row">
+            <input type="file" id="img2PdfInput" accept="image/*" multiple style="width:auto" />
+            <select id="img2PdfPage" style="width:auto">
+              <option value="a4">自适应 A4 竖版</option>
+              <option value="fit">保持每张原图尺寸</option>
+            </select>
+            <button id="img2PdfBtn" class="btn btn-primary">合成 PDF 并下载</button>
+            <button id="img2PdfClearBtn" class="btn">清空</button>
+          </div>
+          <div id="img2PdfList"></div>
+          <div id="img2PdfStatus" class="mono muted">纯本地 pdf-lib 封装，彻底告别收费图片转 PDF 网站。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">PDF 本地合并（支持调整顺序）</div>
+          <div class="row">
+            <input type="file" id="pdfMergeInput" accept="application/pdf" multiple style="width:auto" />
+            <button id="pdfMergeBtn" class="btn btn-primary">按顺序合并并下载</button>
+            <button id="pdfClearBtn" class="btn">清空列表</button>
+          </div>
+          <div id="pdfFileList"></div>
+          <div id="pdfStatus" class="mono muted">纯浏览器本地处理。断网离线可将 pdf-lib.min.js 放入 public/vendor/。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">PDF 指定页码提取 / 拆分</div>
+          <div class="row">
+            <input type="file" id="pdfSplitInput" accept="application/pdf" style="width:auto" />
+            <input type="text" id="pdfPageRange" placeholder="保留页码，例如: 1-3, 5, 8-10" style="max-width:260px" />
+            <button id="pdfSplitBtn" class="btn btn-primary">提取并下载</button>
+          </div>
+          <div id="pdfSplitStatus" class="mono muted">支持单页与区间组合，从第 1 页开始计数。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">PDF 页面旋转与删除指定页</div>
+          <div class="row">
+            <input type="file" id="pdfEditInput" accept="application/pdf" style="width:auto" />
+            <select id="pdfRotateDeg" style="width:auto">
+              <option value="0">不旋转</option>
+              <option value="90">顺时针 90°</option>
+              <option value="180">旋转 180°</option>
+              <option value="270">逆时针 90°</option>
+            </select>
+            <input type="text" id="pdfDeleteRange" placeholder="可选：要删除的页码，如 2, 4-5" style="max-width:240px" />
+            <button id="pdfEditBtn" class="btn btn-primary">应用并下载</button>
+          </div>
+          <div id="pdfEditStatus" class="mono muted">可同时旋转全部保留页面并剔除多余页。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">PDF 本地防盗水印、自动页码与清除元数据（支持中文水印）</div>
+          <div class="row">
+            <input type="file" id="pdfWmInput" accept="application/pdf" style="width:auto" />
+            <input type="text" id="pdfWmText" value="内部资料 · 禁止外传" style="flex:1;min-width:180px" />
+          </div>
+          <div class="row">
+            <label class="mono muted">透明度</label>
+            <input type="number" id="pdfWmAlpha" value="20" min="5" max="80" style="width:72px" />
+            <label class="mono"><input type="checkbox" id="pdfAddPageNum" checked /> 底部加页码</label>
+            <label class="mono"><input type="checkbox" id="pdfStripMeta" checked /> 清除作者/软件元数据</label>
+            <button id="pdfWmBtn" class="btn btn-primary">生成并下载</button>
+          </div>
+          <div id="pdfWmStatus" class="mono muted">中文水印通过离屏 Canvas 转高清透明 PNG 嵌入，无需额外字体包。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">PDF 多页合一拼版 (N-up，适合打印讲义/报销单)</div>
+          <div class="row">
+            <input type="file" id="pdfNupInput" accept="application/pdf" style="width:auto" />
+            <select id="pdfNupMode" style="width:auto">
+              <option value="2">2 合 1（横向 A4 左右拼版）</option>
+              <option value="4">4 合 1（纵向 A4 四宫格拼版）</option>
+            </select>
+            <button id="pdfNupBtn" class="btn btn-primary">拼版并下载</button>
+          </div>
+          <div id="pdfNupStatus" class="mono muted">纯本地 pdf-lib 矢量无损缩放拼版，文件不上传服务器。</div>
+        </div>
+      </section>
+
+      <!-- 6. 文本、编解码、Diff、正则、离线二维码 -->
+      <section id="view-text" class="view">
+        <div class="card">
+          <div class="section-title">文本清洗 / 编解码 / CSV↔JSON / SHA-256 / 时间戳</div>
+          <textarea id="textIn" rows="5" placeholder="输入 JSON / CSV / Base64 / URL / Unix 时间戳 / 多行文本..."></textarea>
+          <div class="row" style="margin-top:8px">
+            <button class="btn" data-textop="json_fmt">JSON 格式化</button>
+            <button class="btn" data-textop="json_min">JSON 压缩</button>
+            <button class="btn" data-textop="csv2json">CSV → JSON</button>
+            <button class="btn" data-textop="json2csv">JSON → CSV</button>
+            <button class="btn" data-textop="b64_enc">Base64 编码</button>
+            <button class="btn" data-textop="b64_dec">Base64 解码</button>
+            <button class="btn" data-textop="url_enc">URL 编码</button>
+            <button class="btn" data-textop="url_dec">URL 解码</button>
+            <button class="btn" data-textop="ts">时间戳互转</button>
+            <button class="btn" data-textop="sha256">SHA-256</button>
+            <button class="btn" data-textop="dedup">按行去重</button>
+            <button class="btn" data-textop="stats">字数统计</button>
+            <button class="btn" id="swapTextBtn">互换</button>
+            <button class="btn btn-primary" id="copyTextBtn">复制输出</button>
+          </div>
+          <textarea id="textOut" rows="5" readonly placeholder="输出结果..."></textarea>
+        </div>
+
+        <div class="card">
+          <div class="section-title">纯本地离线二维码生成（零外链，支持中文/网址/局域网地址）</div>
+          <div class="row">
+            <input type="text" id="qrText" placeholder="输入文本或网址（最长约 200 UTF-8 字节）..." style="flex:1;min-width:200px" />
+            <button id="qrGenBtn" class="btn btn-primary">生成二维码</button>
+            <button id="qrDownBtn" class="btn">下载 PNG</button>
+          </div>
+          <div id="qrStatus" class="mono muted">标准 ISO QR Code (ECC-M)，手机直接可扫。</div>
+          <canvas id="qrCanvas" class="preview"></canvas>
+          <div style="border-top:1px solid var(--border);margin-top:12px;padding-top:10px">
+            <div class="row" style="margin-bottom:6px">
+              <span class="mono muted">二维码本地识别：</span>
+              <input type="file" id="qrDecodeInput" accept="image/*" style="width:auto" />
+              <button id="qrDecodeCopyBtn" class="btn">复制识别结果</button>
+            </div>
+            <input type="text" id="qrDecodeOut" readonly placeholder="选择含二维码的图片即可本地解码..." />
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">文本行级差异对比 (Diff)</div>
+          <div class="grid2" style="margin-bottom:8px">
+            <textarea id="diffA" rows="5" placeholder="原始文本 A..."></textarea>
+            <textarea id="diffB" rows="5" placeholder="修改后文本 B..."></textarea>
+          </div>
+          <div class="row">
+            <button id="diffRunBtn" class="btn btn-primary">对比差异</button>
+            <span id="diffStats" class="mono muted"></span>
+          </div>
+          <div id="diffOut" class="diff-box mono" style="display:none"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">正则表达式实时测试</div>
+          <div class="row">
+            <input type="text" id="rxPattern" placeholder="正则模式，如 https?://[^\s]+" style="flex:1;min-width:180px" />
+            <input type="text" id="rxFlags" value="gm" style="width:72px" title="修饰符 g/i/m" />
+            <button id="rxRunBtn" class="btn btn-primary">测试匹配</button>
+          </div>
+          <textarea id="rxInput" rows="4" placeholder="粘贴待测试文本..."></textarea>
+          <div id="rxOut" class="mono muted" style="margin-top:8px;white-space:pre-wrap"></div>
+        </div>
+
+
+        <div class="card" id="tool-url-jwt">
+          <div class="section-title">URL 追踪参数清洗器 &amp; JWT 令牌离线解码</div>
+          <div class="row">
+            <input type="text" id="urlCleanIn" placeholder="贴入带 utm/spm/fbclid/vd_source 等尾巴的脏链接..." style="flex:1;min-width:200px" />
+            <button id="urlCleanBtn" class="btn btn-primary">一键净化</button>
+            <button id="urlCleanCopyBtn" class="btn">复制净链接</button>
+          </div>
+          <textarea id="urlCleanOut" rows="3" readonly placeholder="净化结果与参数明细..."></textarea>
+          <div style="border-top:1px solid var(--border);margin-top:10px;padding-top:10px">
+            <div class="row">
+              <input type="text" id="jwtIn" placeholder="贴入 JWT Token (xxxxx.yyyyy.zzzzz)，纯本地离线解码..." style="flex:1;min-width:200px" />
+              <button id="jwtDecodeBtn" class="btn btn-primary">解码 JWT</button>
+            </div>
+            <textarea id="jwtOut" rows="5" readonly placeholder="Header / Payload / 过期状态..."></textarea>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">本地随机密码与 UUID v4 生成</div>
+          <div class="row">
+            <label class="mono muted">长度</label>
+            <input type="number" id="pwdLen" value="20" min="8" max="128" style="width:72px" />
+            <label class="mono"><input type="checkbox" id="pwdSym" checked /> 含符号</label>
+            <button id="genPwdBtn" class="btn btn-primary">生成高强度密码</button>
+            <button id="genUuidBtn" class="btn">生成 UUID v4</button>
+            <button id="copyPwdBtn" class="btn">复制</button>
+          </div>
+          <input type="text" id="pwdOut" readonly placeholder="点击生成..." />
+        </div>
+      </section>
+
+      <!-- 6.5 隐私加密箱 (AES-256-GCM) 与文件哈希校验 -->
+      <section id="view-crypto" class="view">
+        <div class="card" id="tool-file-hash">
+          <div class="section-title">文件哈希校验与官方值比对（SHA-256 / SHA-512，验安装包/ROM/APK 必备）</div>
+          <div id="hashDrop" class="dropzone mono">点击选择或拖入任意本地文件（不上传服务器）</div>
+          <input type="file" id="hashFileInput" style="display:none" />
+          <div class="row">
+            <input type="text" id="hashExpectIn" placeholder="可选：粘贴官方公布的 SHA-256 / SHA-512 校验值自动比对..." style="flex:1;min-width:200px" />
+            <button id="hashCopyBtn" class="btn">复制 SHA-256</button>
+          </div>
+          <div id="hashMatchStatus" class="mono muted" style="margin-bottom:6px"></div>
+          <textarea id="hashOut" rows="4" readonly placeholder="文件名、大小、SHA-256、SHA-512 计算结果..."></textarea>
+        </div>
+
+        <div class="card" id="tool-aes-vault">
+          <div class="section-title">AES-256-GCM 零知识本地加密箱（PBKDF2 20万轮，支持文件与敏感文本）</div>
+          <div id="aesCtxWarn" class="mono muted" style="margin-bottom:8px">纯浏览器 WebCrypto 硬件级加密，密钥与明文绝不离开本机（仅限本机 127.0.0.1 或 HTTPS；手机局域网 HTTP 下浏览器会禁用 WebCrypto）。</div>
+          <div class="row">
+            <input type="password" id="aesPass" placeholder="输入加密/解密口令（请牢记，丢失无法找回）" style="flex:1;min-width:200px" />
+            <input type="file" id="aesFileInput" style="width:auto" />
+            <button id="aesEncFileBtn" class="btn btn-primary">加密文件 (.lbenc)</button>
+            <button id="aesDecFileBtn" class="btn">解密 .lbenc</button>
+          </div>
+          <div id="aesFileStatus" class="mono muted" style="margin-bottom:10px">适合加密身份证扫描件、备份密钥、私有文档后再存网盘。</div>
+          <div style="border-top:1px solid var(--border);padding-top:10px">
+            <textarea id="aesTextIn" rows="4" placeholder="输入要加密的敏感文本，或粘贴 LBX1:... 密文进行解密..."></textarea>
+            <div class="row" style="margin-top:8px">
+              <button id="aesEncTextBtn" class="btn btn-primary">加密文本</button>
+              <button id="aesDecTextBtn" class="btn">解密文本</button>
+              <button id="aesCopyTextBtn" class="btn">复制结果</button>
+              <span id="aesTextStatus" class="mono muted"></span>
+            </div>
+            <textarea id="aesTextOut" rows="4" readonly placeholder="加密/解密结果..."></textarea>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. 运行环境、源状态与本地备份 -->
+      <section id="view-settings" class="view">
+        <div class="card">
+          <div class="section-title">运行环境状态</div>
+          <div id="envStatus" class="mono muted" style="margin-bottom:8px">正在检测运行环境...</div>
+          <button id="setPinBtn" class="btn" style="display:none">设置 / 更换局域网 PIN</button>
+        </div>
+
+        <div class="card">
+          <div class="section-title">本地状态备份与迁移</div>
+          <div class="row">
+            <button id="exportCfgBtn" class="btn btn-primary">导出状态备份 (JSON)</button>
+            <label class="btn" style="cursor:pointer">
+              导入状态备份
+              <input type="file" id="importCfgInput" accept="application/json" style="display:none" />
+            </label>
+            <button id="clearStateBtn" class="btn">清空已读记录</button>
+          </div>
+          <div id="cfgStatus" class="mono muted">收藏、已读记录和主题偏好保存在本机浏览器，换设备可一键迁移。</div>
+        </div>
+
+        <div class="card">
+          <div class="section-title">最近一次采集源健康状态</div>
+          <div id="sourceStatusList" class="mono muted">运行一次采集后此处显示各源状态。</div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <nav class="mobile-nav">
+    <button class="nav-btn active" data-view="intel">情报</button>
+    <button class="nav-btn" data-view="search">搜索</button>
+    <button class="nav-btn" data-view="share">快传</button>
+    <button class="nav-btn" data-view="img">图片</button>
+    <button class="nav-btn" data-view="pdf">PDF</button>
+    <button class="nav-btn" data-view="text">工具</button>
+    <button class="nav-btn" data-view="crypto">加密</button>
+  </nav>
+
+  
+  <div id="cmdBackdrop" class="cmd-backdrop" role="dialog" aria-modal="true">
+    <div class="cmd-modal">
+      <input id="cmdInput" class="cmd-input" placeholder="输入工具名快速跳转（如：水印、PDF、OCR、加密、哈希、快传、二维码）..." />
+      <div id="cmdList" class="cmd-list"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

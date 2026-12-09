@@ -1,0 +1,24 @@
+{
+  "updated_at": "2026-12-09T00:00:00Z",
+  "total": 1,
+  "db_total": 1,
+  "sources": [],
+  "items": [
+    {
+      "id": "demo-v69",
+      "source": "系统提示",
+      "category": "开源更新",
+      "title": "LocalBox v6.9 发布就绪：按 Ctrl+K 呼出命令面板，或双击 start.bat 开始",
+      "url": "https://github.com",
+      "summary": "发布封版：完善超大请求 413 优雅排空、大目录文档首次建库 202 进度与自动重试、可选安全出网代理 OUTBOUND_PROXY、离线依赖完整性校验及局域网可选 TLS/HTTPS。",
+      "ai_summary": "",
+      "score": 9,
+      "tags": [
+        "开源",
+        "免费"
+      ],
+      "published_at": "2026-12-09T00:00:00Z",
+      "fetched_at": "2026-12-09T00:00:00Z"
+    }
+  ]
+}
