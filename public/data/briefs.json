@@ -1,24 +1,790 @@
 {
-  "updated_at": "2026-12-09T00:00:00Z",
-  "total": 1,
-  "db_total": 1,
-  "sources": [],
+  "updated_at": "2026-12-10T11:49:49.317205+00:00",
+  "total": 52,
+  "db_total": 52,
+  "sources": [
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 25
+    },
+    {
+      "name": "OmniTools Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 7,
+      "added": 7
+    },
+    {
+      "name": "PowerToys Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 10,
+      "added": 10
+    },
+    {
+      "name": "Stirling-PDF Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 10,
+      "added": 10
+    }
+  ],
   "items": [
     {
-      "id": "demo-v69",
-      "source": "系统提示",
+      "id": "da0f55436859b2cf7f2138cbdcfdd88e6781fc5832b0732aca56fce0d82cd780",
+      "source": "Stirling-PDF Releases",
       "category": "开源更新",
-      "title": "LocalBox v6.9 发布就绪：按 Ctrl+K 呼出命令面板，或双击 start.bat 开始",
-      "url": "https://github.com",
-      "summary": "发布封版：完善超大请求 413 优雅排空、大目录文档首次建库 202 进度与自动重试、可选安全出网代理 OUTBOUND_PROXY、离线依赖完整性校验及局域网可选 TLS/HTTPS。",
+      "title": "3.0.0 PDF Processor, Brand new text editor, Free OAuth and tons of new features",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.0",
+      "summary": "Stirling PDF V3.0 is live! With this update we are introducing a lot of exciting new changes, A brand new automation system, Free OAuth SSO for all, brand new text editor and a ton of new features, bug fixes and security fixes We have a new system along side the \"PDF Editor\" called the \"PDF Processor\" The PDF Processor takes the tools you already use in Stirling PDF and lets you run them across a large numbers of files with a variety of sources (Folders/FTP/S3 etc) The idea is, If you need to OC",
       "ai_summary": "",
-      "score": 9,
+      "score": 6,
       "tags": [
-        "开源",
-        "免费"
+        "tool"
       ],
-      "published_at": "2026-12-09T00:00:00Z",
-      "fetched_at": "2026-12-09T00:00:00Z"
+      "published_at": "2026-09-24T14:54:55Z",
+      "fetched_at": "2026-12-10T11:49:49.316316+00:00"
+    },
+    {
+      "id": "e8615720e9f66b70bb795684ad0355c828d1f56d0420851c141a2db8197eaf0c",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.0.1 hotfix for windows desktop bugs",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.1",
+      "summary": "Quick hotfixes for the following windows desktop bugs: Double Windows title bar showing temp log files growth For all those interested in the big 3.0.0 release and all the cool features we added, check out here https://github.com/Stirling-Tools/Stirling-PDF/releases#release-v3.0.0 What's Changed Bug Fixes fix(jpdfium): stop the backend gracefully and reclaim extraction dirs by @balazs-szucs in #8202 Enhancements Unify tool list and viewer bar icon colours; rename right sidebar header to PDF Tool",
+      "ai_summary": "",
+      "score": 8,
+      "tags": [
+        "release",
+        "windows",
+        "tool"
+      ],
+      "published_at": "2026-09-26T22:30:24Z",
+      "fetched_at": "2026-12-10T11:49:49.316286+00:00"
+    },
+    {
+      "id": "40a5daf4766e4810a68d288b18677d65fa60a278c6fc959e2dfdc12c05133068",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.0.2 bug fixes and dependency updates",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.2",
+      "summary": "This release contains bug fixes and various other improvements Enhancements: add support for selective page cropping better tool recommendation based on user usage add visual feedback during page reordering Bugs fixed: translations missing Certain languages not loading correctly Processor not correctly loading in certain versions of the app latest-fat having file upload issues Default mode as viewer/reader not correctly working What's Changed Bug Fixes fix: resolve i18n template placeholders in ",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-10-01T19:19:35Z",
+      "fetched_at": "2026-12-10T11:49:49.316258+00:00"
+    },
+    {
+      "id": "1fccc58553dfed036d90d648b2fc515e220a23de39b2fdcd966c3e09c87f7e00",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.1.0 Stirling Sign, signature improvements, Stirling Office Convert (beta) and text editor upgrades",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.1.0",
+      "summary": "Some big changes in this release yet again! Group signing (Called Stirling Sign) is moving out of alpha and is now being enabled by default for new users, with it, you can share, track, and sign PDFs across your org. It also comes with a brand new sign UI, drastically improving the user experience of signing. Please let us know if you have any issues with it! We are also shipping a new embedded conversion tool called \"Stirling Office Convert\" which we are trialing, It aims to give better convers",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-10-05T23:15:18Z",
+      "fetched_at": "2026-12-10T11:49:49.316218+00:00"
+    },
+    {
+      "id": "cbf77d057800528a530fd88c4bcdc4d4fe9c7cd8d5a835c6bd41233d199cf119",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.2.0 New Multi-tool, better passworded PDFs and lots of improvements",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.0",
+      "summary": "Another good release! The old multi-tool has been replaced by a completely redesigned Page Editor. It now resupports images, renaming files, and a bunch of QOL UI changes making it much easier to rearrange and manage your documents. Please let us know what you think and if you have any issues with it! Some big changes in how we handle password-protected PDF, They can now be opened for viewing and used with common tools without having to remove the password first, and your existing PDF permission",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-10-15T21:26:38Z",
+      "fetched_at": "2026-12-10T11:49:49.316172+00:00"
+    },
+    {
+      "id": "2237771f6eb16a073e4ae20b6fe5fb352f93b87483ede55ea94e9e252c52db05",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.2.1 Viewer improvements and bug fixes",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.1",
+      "summary": "Smaller release with some nice viewer and editor improvements and bug fixes for annotation and compression Key features are: Arrow key support for viewer Dual page view to support cover pages Read aloud now starts at the selected text You can now duplicate pages in page editor (multi tool) Memory optimisations Label damaged PDFs and offer Repair Export PDF comments as CSV Bug fixes Fixed cases were compression was not correctly compressing Fixed various annotation issues introduced in 3.2.0 Fixe",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-10-22T07:29:46Z",
+      "fetched_at": "2026-12-10T11:49:49.316135+00:00"
+    },
+    {
+      "id": "9c4b87434d4397c68c625a90ff08f8648aedcbf5eb27c22d6c2143a04cd4e7ad",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.2.2 new annotations and other minor changes and improvements",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.2",
+      "summary": "Another small release with some bug fixes Fix for some viewer rendering issues New auto fit to width button for viewer New annotation shape options like arrow and polyline QR code stamp types What's Changed Bug Fixes fix(i18n): expand Turkish translations by @alkank in #8123 fix(viewer): render non-embedded fonts with matching widths by @reecebrowne in #8629 Enhancements feat(viewer): Fit to width and fit to page buttons in the viewer by @EthanHealy01 in #8485 Fix race condition in storybook by ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-10-24T09:55:03Z",
+      "fetched_at": "2026-12-10T11:49:49.316109+00:00"
+    },
+    {
+      "id": "49a2bf4b9fa169c6222ae4c504b62ac05a6bd1ff2a43c4085721aac5012a9fd3",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.3.0 Conversion upgrades, bug fixes and several minor improvements",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.3.0",
+      "summary": "Stirling Office Convert (still beta) has been upgraded. You can also now pick it as the converter in lots of other tools such as Email, HTML, Markdown and ebooks to PDF plus PDF to HTML/Markdown/XML/EPUB/AZW3, and PDF/A. Please compare it with the existing converter and let us know! Our roadmap is to turn Office Convert on by default next week, and then, if no changes are required, fully remove LibreOffice and other dependencies the week after. So now is the best time to try it and report (And s",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2026-11-05T08:55:56Z",
+      "fetched_at": "2026-12-10T11:49:49.316075+00:00"
+    },
+    {
+      "id": "f756ca9470614137c35397b352eaccbf3a4f4a0671b8006fbcf9e5928f26ab73",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.4.0 Big text editor changes, OneDrive, SCIM and Accessibility checker",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.4.0",
+      "summary": "A big release! Lots of changes in this release around the PDF Text Editor, such as it now works directly inside the viewer by clicking the edit text button in the top bar. Other changes for it include: It can use fonts from the server including any custom provided fonts that are placed in customFiles/static/fonts/. It does a much better job of matching scanned (OCRed) documents to their fonts Brand new font picker for those OCR scenarios General text editor fixes for typed text and lag issues Em",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-11-19T02:14:37Z",
+      "fetched_at": "2026-12-10T11:49:49.316030+00:00"
+    },
+    {
+      "id": "6b201d697621a96dd9a805a5179562043016f44338efb85846a5fdcf6c387c8d",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.5.0 New Conversions are Live! and Desktop reload fix and more",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0",
+      "summary": "Stirling Office Convert has now replaced Libreoffice in our docker containers! Along with speed increases and better quality conversions it also means our docker going forward in 3.5.1 will be half the size! Thank you to everyone who sent us example files, and please keep reporting any conversions that don't look right! We are hoping to get this perfect! We have also made a big fix for desktop users whose documents were reloading a few seconds after upload, Thank you to everyone who reported thi",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-11-22T11:58:50Z",
+      "fetched_at": "2026-12-10T11:49:49.315993+00:00"
+    },
+    {
+      "id": "3d3a4718c3dc210e45b5440b6def33e9535394d7af43dc5b17a986b20318a143",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release v0.102.3001.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3001",
+      "summary": "This hotfix release addresses crashes in File Locksmith and Quick Accent. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.102.3001.0-x64.exe 4459B9F1AD5D70A342E109FFB66DBBB08EA07B2D2EC5634B314F878700F9FF0B Per user - ARM64 PowerToysUserSetup-0.102.3001.0-arm64.exe 074208C93541BE77BB6E875D436A8A765E21649F2613196CEE62D9CA936611F2 Machine wide - x64 PowerToysSetup-0.102.3001.0-x64.",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-11-05T13:29:59Z",
+      "fetched_at": "2026-12-10T11:49:49.315588+00:00"
+    },
+    {
+      "id": "e398ebb49b1ea694e15e230020cff90072d67003c0bc575a8b811c15f2c58561",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "v0.103.3006",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3006",
+      "summary": "CmdPal: Fix double-speed Performance Monitor histories and long GPU n…",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-10-28T00:25:56Z",
+      "fetched_at": "2026-12-10T11:49:49.315564+00:00"
+    },
+    {
+      "id": "c0424d0d7f40ff0582a97766b94043cb6ceb66c3360059bd59b41f8fc1cb3c34",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "v0.103.3012",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3012",
+      "summary": "FancyZones/ImageResizer CLI: report parse errors instead of crashing …",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-10-29T05:53:07Z",
+      "fetched_at": "2026-12-10T11:49:49.315547+00:00"
+    },
+    {
+      "id": "8cdc1066775b106092fb9f339ba247081911fd603abfe47c177bed9dee181839",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "v0.103.3052: Build(deps): Bump actions/setup-dotnet from 5.4.0 to 6.0.0 (#49862)",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3052",
+      "summary": "Bumps actions/setup-dotnet from 5.4.0 to 6.0.0. Release notes Sourced from actions/setup-dotnet's releases . v6.0.0 What's Changed Migrate to ESM and upgrade dependencies by @​priyagupta108 in actions/setup-dotnet#752 Bump actions/checkout from 6.0.3 to 7.0.0 by @​dependabot [bot] in actions/setup-dotnet#751 chore(deps): bump @​actions/cache to 6.2.0 by @​philip-gai in actions/setup-dotnet#756 New Contributors @​philip-gai made their first contribution in actions/setup-dotnet#756 Full Changelog ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-11-02T00:03:05Z",
+      "fetched_at": "2026-12-10T11:49:49.315526+00:00"
+    },
+    {
+      "id": "bd7cbad855b257c787dfa66b391788af60d893995cf3e875ecdd102219c681b4",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "v0.103.3062: fix(settings-ui): reject empty normalized search queries (#50531)",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3062",
+      "summary": "Summary of the Pull Request Prevent Settings search from passing queries that normalize to empty or whitespace-only text into fuzzy matching, and make the shared matcher return its existing no-match result for whitespace-only queries. PR Checklist Communication: Scoped to the requested atomic Settings search-safety audit follow-up; submitted as a draft. Tests: Added focused regression coverage; all 46 selected tests pass. Localization: No new user-facing strings; normalization and existing local",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-11-03T05:25:39Z",
+      "fetched_at": "2026-12-10T11:49:49.315489+00:00"
+    },
+    {
+      "id": "7ce6a8a649bb77bbd1a5be1cc74fd236b97d211ad68f6d364f8fc7170b635c5c",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release v0.102.3101.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101",
+      "summary": "This hotfix release improves File Explorer thumbnail generation, fixes Mouse Without Borders pairing failures, and restores optional diagnostic event reporting. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.102.3101.0-x64.exe 4B4C49A31E8B7E6A36647CCD3033ACB0AD56C306595A9409E59865C3C27D1CF2 Per user - ARM64 PowerToysUserSetup-0.102.3101.0-arm64.exe E80D5E784173101BBB4BD95EDE66C",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-01T10:24:33Z",
+      "fetched_at": "2026-12-10T11:49:49.315459+00:00"
+    },
+    {
+      "id": "d6f4c4edcf7bb61d9dfea9f5b9d01777d12cb00837ca418842100216cfbb4621",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.103.3099.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3099",
+      "summary": "Dev preview v0.103.3099.0 This development preview includes Command Palette, File Explorer, Keyboard Manager and Settings improvements, together with startup, packaging and test updates since v0.103.3062 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3099.0-x64.exe 4F9935320F058E9412FA4D0FFCE43CCEB73BA56E1F938E987B9947FBAF1F90C3 Per user - ARM64 PowerToysUserSetup-0.103.3099.0-arm64.exe A8E1E29898D65FD1AD95C46C82861579939E88B9B68E98AFC50A37D666E3F03F Machi",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-11-09T04:21:42Z",
+      "fetched_at": "2026-12-10T11:49:49.315432+00:00"
+    },
+    {
+      "id": "82e1a8d156589af8b28417b2e93d65bab28f62f93b55a171ee211262e062981d",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.103.3131.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3131",
+      "summary": "Dev preview v0.103.3131.0 This development preview adds JPEG file pasting and richer Adaptive Cards, with fixes for FancyZones, File Locksmith, Keyboard Manager and ZoomIt since v0.103.3099 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3131.0-x64.exe 4AC2B54997BA57823A3FD720DCEC01C269F8C06DB2DFFC3EBE1D95EF3830C25B Per user - ARM64 PowerToysUserSetup-0.103.3131.0-arm64.exe 75E8A64CF895F440F60E0F2A4CC6BA9E6071E997A12D7613159B1575181C1B64 Machine wide - x64 ",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-11-10T15:59:48Z",
+      "fetched_at": "2026-12-10T11:49:49.315403+00:00"
+    },
+    {
+      "id": "f2a58a6ab7c3a8bc00a23a08f8ef3ea13fda9410b17cc2ed43b6c793d357a50d",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.103.3151.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3151",
+      "summary": "Dev preview v0.103.3151.0 This development preview adds an Awake lock-screen option, redesigns Command Palette's CPU card, and fixes shortcut conflict detection and Mouse Without Borders IP mappings, alongside build and test updates since v0.103.3131 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3151.0-x64.exe CB663FA04B2AAACEDE19CB35013545417A372A16D96A720C8352B411358692AB Per user - ARM64 PowerToysUserSetup-0.103.3151.0-arm64.exe 0A80468C6DC7955ADD69BB4",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-11-13T06:48:43Z",
+      "fetched_at": "2026-12-10T11:49:49.315376+00:00"
+    },
+    {
+      "id": "bc41d5aab2bf15609f848ed3fa22284a348ae9a3d3ebf8facd5c89582c471d27",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release v0.102.3290.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
+      "summary": "This patch improves upgrade reliability, fixes Mouse Without Borders IP mapping and clipboard file handling, and makes generated diagnostic reports safer to share. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.102.3290.0-x64.exe 5B65A6711D21B3AD6B44D84FE7944E1B9CD605D95F4C1533049465D31431884F Per user - ARM64 PowerToysUserSetup-0.102.3290.0-arm64.exe BA50050D5B34BA86E5902DEBB7",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-01T10:23:43Z",
+      "fetched_at": "2026-12-10T11:49:49.315340+00:00"
+    },
+    {
+      "id": "b1c51780bf461c3e4599ea5f73de9b7ba4a4c962e99e77293ebdee26b565e08c",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.1.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.1.0",
+      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.1.0 What's new PNG Tools: Compress PNG : Reduce the file size of PNG images without losing quality. Convert JPG to PNG : Easily convert JPG images to PNG format. Create Transparent PNG : Make parts of an image transparent. Change Colors in PNG : Replace specific colors in a PNG image. Text Tools: Text Splitter : Split text into multiple lines or segments. Text Joiner : Combine multiple lines of text into one. String to Morse : Convert ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2025-02-27T18:42:52Z",
+      "fetched_at": "2026-12-10T11:49:49.314848+00:00"
+    },
+    {
+      "id": "9945c325b74d738def94bf18f57c088e8c2fb710102bebeb7e162bff42b80605",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.2.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.2.0",
+      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.2.0 What's New ? 🖼️ PNG Tools Change PNG Opacity Crop Remove Background from PNG with AI 📄 PDF Tools Split PDF Rotate PDF ✍️ Text Tools Remove duplicate lines Text Replacer Repeat text Truncate text Reverse Randomize case Uppercase Extract substring Create palindrome Palindrome Quote Rotate Rot13 🎥 Video Tools Trim Video 📂 JSON Tools Validate JSON Minify JSON Stringify JSON Convert JSON to XML 📋 List Tools Wrap Truncate Duplicate 📊 CSV",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "tool"
+      ],
+      "published_at": "2025-03-28T12:50:46Z",
+      "fetched_at": "2026-12-10T11:49:49.314823+00:00"
+    },
+    {
+      "id": "d06e487c510e363da8e0926465f8b4ef1590b0d1252553bccabc5189ccb3d7b2",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.3.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.3.0",
+      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.3.0 What's New ? UI improvements Dark theme Button to go back from tool categories Improve responsiveness Image Tools (Moved from PNG tools - made it general) Resize Image Compress Image Remove Background from Image Crop Image Change Image Opacity Change Colors in Image Create Transparent PNG Image to Text (OCR) PDF Tools Compress PDF Protect PDF CSV Tools Convert CSV Rows to Columns Convert CSV to TSV Swap CSV Columns CSV to YAML Chan",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2025-04-24T01:26:59Z",
+      "fetched_at": "2026-12-10T11:49:49.314800+00:00"
+    },
+    {
+      "id": "07b0d3afb398ce757211d50e31eba5416f47b6dda5432ce2866465eba97fd6de",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.4.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.4.0",
+      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.4.0 What's New? 📄 PDF Tools Merge PDF PDF to EPUB 📹 Video Tools Flip Video Crop Video Change Video Speed 📊 CSV Tools Convert CSV to YAML Change CSV Separator Find Incomplete CSV Records Transpose CSV Insert CSV Columns 🔠 String & Text Tools Base64 Encode / Decode Text Statistics 🔄 JSON / Data Conversion Tools Convert TSV to JSON 🔢 Number & Calculation Tools Slackline Tension Calculator 🧰 Other Utilities QR Code Generator",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2025-06-05T22:39:22Z",
+      "fetched_at": "2026-12-10T11:49:49.314774+00:00"
+    },
+    {
+      "id": "4d10f2a4b56bb46735ffef5816d58cef68c534d3ace310988488c56f82543a14",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.5.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.5.0",
+      "summary": "Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.5.0 What's New? 🖼️ Image Tools Image Editor (crop, rotate, add filters, watermark, annotate and more) Rotate Image Convert Images to JPG 📄 PDF Tools PDF Editor (add text, images, signature, checkboxes) PDF to PNG 🎥 Video Tools Video to GIF 🔊 Audio Tools Extract Audio Change Speed Trim Audio Merge Audio ⏱️ Time Tools Crontab Explainer Check Leap Years 🔠 String & Text Tools Text Censor 🧾 XML Tools XML Beautifier XML Validator",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2025-07-10T20:42:58Z",
+      "fetched_at": "2026-12-10T11:49:49.314745+00:00"
+    },
+    {
+      "id": "eefabf3df192d721314f65cd6b55fd6ab7f4a7d490f941adb421946ce2127a81",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.6.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.6.0",
+      "summary": "Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.6.0 What's New? String Password Generator URL Encode URL Decode Hidden Character Detector JSON JSON Comparison Video Merge Video Number Random Port Generator Random Number Generator Time Convert Unix to Date Translations English (en) Spanish (es) French (fr) German (de) Chinese (zh) Japanese (ja) Hindi (hi) Dutch (nl) Portuguese (pt) Russian (ru) Bookmarking Click ⭐ icon to bookmark favorite tools Quick access to saved tools Persistent",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "2025-10-03T15:05:37Z",
+      "fetched_at": "2026-12-10T11:49:49.314712+00:00"
+    },
+    {
+      "id": "c23f3fb50d7aa12f6e691867606f290a7bfa8dc87a7839ddae348081384ee571",
+      "source": "OmniTools Releases",
+      "category": "开源更新",
+      "title": "v0.7.0",
+      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.7.0",
+      "summary": "This release introduces 25 new tools across converters, image processing, JSON, numbers, PDF, text, time, and video utilities. ✨ What's New 🔄 Converters Audio Converter — Convert audio files between supported formats. Convert to JPG — Convert images to JPG. Convert to WebP — Convert images to WebP. 🖼️ Image Tools Split Image — Split images into smaller sections. Watermark — Add watermarks to images. 📊 JSON Tools JSON to CSV — Convert JSON data to CSV format. JSON Sort — Sort JSON data. 🔢 Number ",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-10-21T22:40:00Z",
+      "fetched_at": "2026-12-10T11:49:49.314663+00:00"
+    },
+    {
+      "id": "076e31594d4c44b1f4787e9faf54977ebf2ebbea95b00867154ee2ce201f7468",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Life has seven secrets but I can only remember one at a time",
+      "url": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
+      "summary": "Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 367 # Comments: 126",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 16:36:12 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307142+00:00"
+    },
+    {
+      "id": "22407ea86eed673aada4637a10b287b8e8abbaa18dcc8803373bdd14b71896c5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The EU is sneaking Chat Control through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "summary": "Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 1062 # Comments: 461",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 16:59:41 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307119+00:00"
+    },
+    {
+      "id": "c4edf539eef4135c7c6a5272b594fcffb88c91daa99bfc43d74c65dc6a24a496",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "State of AI, 2026",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "summary": "Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 621 # Comments: 198",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 08 Dec 2026 17:00:16 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307098+00:00"
+    },
+    {
+      "id": "7bf182a7c57873d143276574f9c5f7d2c5712cfb2dcd3b57916ac874b82155db",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/ Comments URL: https://news.ycombinator.com/item?id=50810966 Points: 1297 # Comments: 588",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 08 Dec 2026 17:03:55 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307080+00:00"
+    },
+    {
+      "id": "f9467e42897222f6ef28a44e1a16a66554643ce639ae01965f1b779fe9310f31",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Frank Miller has died",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716",
+      "summary": "Article URL: https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/ Comments URL: https://news.ycombinator.com/item?id=50811152 Points: 343 # Comments: 152",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 17:15:28 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307045+00:00"
+    },
+    {
+      "id": "31000077b0e4cbcc7515f8e6cdfa275bc09cfa8c379c817be2465cb6a7fc7351",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
+      "summary": "Article URL: https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380 Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 588 # Comments: 347",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 18:09:27 +0000",
+      "fetched_at": "2026-12-10T11:49:49.307024+00:00"
+    },
+    {
+      "id": "939a906a9d0526a9531cc552446e80917c90c8c91f1662a3b13f7933de934f73",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I am curious about the anti-AI motivations",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "summary": "Article URL: https://twitter.com/ID_AA_Carmack/status/2130364067005251907 Comments URL: https://news.ycombinator.com/item?id=50812260 Points: 504 # Comments: 1298",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 08 Dec 2026 18:25:27 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306999+00:00"
+    },
+    {
+      "id": "8be501fd8bca355b7228e97ddef8d65afe53266655d241da39cf8abd38b7c497",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Vega",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "summary": "Article URL: https://www.nianticspatial.com/blog/vega Comments URL: https://news.ycombinator.com/item?id=50813095 Points: 494 # Comments: 130",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 19:19:10 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306979+00:00"
+    },
+    {
+      "id": "c065b1239f22ca6f3462faa1fc452fb281bfdb9bc7d516589de849184e039cac",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "summary": "Article URL: https://web.eecs.umich.edu/~paulgrub/essay.html Comments URL: https://news.ycombinator.com/item?id=50813672 Points: 499 # Comments: 207",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "llm"
+      ],
+      "published_at": "Tue, 08 Dec 2026 19:57:30 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306958+00:00"
+    },
+    {
+      "id": "81e805207dcd7f28106ffab92f810a208873a5298adb9e5815c2dd62dbc70816",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "After the Lead Detonation in Iowa",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "summary": "Article URL: https://www.science.org/content/blog-post/after-lead-detonation-iowa Comments URL: https://news.ycombinator.com/item?id=50814491 Points: 369 # Comments: 240",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 08 Dec 2026 20:58:32 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306928+00:00"
+    },
+    {
+      "id": "f95960ba7f34ef7f62a18844ff0b539b8890a74a1c21e2a3b5cbd98a0e83affc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GameStop exits its entire Bitcoin position at below purchase price",
+      "url": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+      "summary": "https://investor.gamestop.com/news-releases/news-details/202... Comments URL: https://news.ycombinator.com/item?id=50816784 Points: 304 # Comments: 210",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Wed, 09 Dec 2026 00:32:14 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306906+00:00"
+    },
+    {
+      "id": "b8c78fa40310b20a55f0ce9bf3e3e7dceb71f97d5779acd8ca49483dac3b8549",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "summary": "Article URL: https://github.com/google/anneal Comments URL: https://news.ycombinator.com/item?id=50818064 Points: 763 # Comments: 212",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "rust"
+      ],
+      "published_at": "Wed, 09 Dec 2026 03:30:24 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306881+00:00"
+    },
+    {
+      "id": "a38638e728d0df26368849071945b5083a85233b27f97354a5595d09d79a55fb",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation",
+      "summary": "Article URL: https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://news.ycombinator.com/item?id=50818663 Points: 488 # Comments: 258",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Wed, 09 Dec 2026 05:08:06 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306854+00:00"
+    },
+    {
+      "id": "624b23a927cc9374a082fb33be75dcb3764f8a4ae81f510bf8aedc374d335209",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "summary": "In this age of AI and machine-written text, it can be hard to find suitable resources and examples to learn from, when needing to improve writing technical articles for engineers, stakeholders and other more general readers. Search is no longer useful, assuming it hasn't been replaced with AI already, as many articles and examples are now AI-generated content or people using AI to edit, which poisons them towards the same problems. For anyone that doesn't want to write like Claude, and needs to ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 09 Dec 2026 10:29:58 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306829+00:00"
+    },
+    {
+      "id": "073e224170b6887666a474cbefbb08427b216fd8d5f8229220a013297337273b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Why are we taking AI executives seriously?",
+      "url": "https://news.ycombinator.com/item?id=50822944",
+      "summary": "Why when it comes to AI does it seem literally everyone is under some sort of psychosis? And not only about whether current LLMs are conscious, or figuring out things humans could never possibly figure out, or you know, fundamentally breaking the laws of physics or something. But the psychosis regarding listening to corporate executives? When in the history of capitalism in the United States has any capital owner gone all over the media and begged the government to regulate them? Do you actually",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "published_at": "Wed, 09 Dec 2026 14:23:33 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306803+00:00"
+    },
+    {
+      "id": "b5c656f20056f3c178e8e856b0e92a3291eeb53d85d1e7269b883233e592d4d0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta",
+      "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 556 # Comments: 180",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 09 Dec 2026 14:59:58 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306777+00:00"
+    },
+    {
+      "id": "f35ce9a49c7863ff29ad4d268decd99eabb6fa57416d20dd064cab0ec7c8a001",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 468 # Comments: 162",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 17:01:47 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306747+00:00"
+    },
+    {
+      "id": "dc796aba7cc00f70040468c8c1c1a3fcbba930137e1b9c6d9bbb271f816998b9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "url": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back",
+      "summary": "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item?id=50825765 Points: 528 # Comments: 369",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "windows"
+      ],
+      "published_at": "Wed, 09 Dec 2026 17:39:04 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306710+00:00"
+    },
+    {
+      "id": "65cc495b8f928125e1d8491245cca2452e25f83e31d9e4f6e679323eab570f7a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1113 # Comments: 430",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 18:16:47 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306679+00:00"
+    },
+    {
+      "id": "670ef1c5ca3b7914876e803a8f5fe0377b9fba5c785d281aa0801efe16da7ce5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 424 # Comments: 142",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 18:24:12 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306654+00:00"
+    },
+    {
+      "id": "20c6a17d423e5e3121d350ae16de1f4240ede5316e87ef4996bcb708ba97361c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 999 # Comments: 545",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 18:43:50 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306626+00:00"
+    },
+    {
+      "id": "2bd0dd0e30b9f55b96b0830bd4eac2214dd70e54188e9f9f87b4ecd2f8007211",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 585 # Comments: 228",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 19:55:07 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306598+00:00"
+    },
+    {
+      "id": "e42280f801bd704cf056cd78d0acf143c14b792eee24e5223ceae0747ad485a1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 615 # Comments: 296",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 21:16:45 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306567+00:00"
+    },
+    {
+      "id": "0bc61e53d7bf7c43e134e4853af0a1bd1c5d8c061e9d79cb37e9fce2121d5d00",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 453 # Comments: 225",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 21:29:44 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306527+00:00"
+    },
+    {
+      "id": "8f147ba9fed4a2f6276aff7ba1cd358488747daefc9525902ed629d47f89d7f4",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 349 # Comments: 248",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 10 Dec 2026 04:24:35 +0000",
+      "fetched_at": "2026-12-10T11:49:49.306120+00:00"
     }
   ]
 }
