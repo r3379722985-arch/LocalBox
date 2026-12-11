@@ -1,23 +1,15 @@
 {
-  "updated_at": "2026-12-10T11:49:49.317205+00:00",
-  "total": 52,
-  "db_total": 52,
+  "updated_at": "2026-12-11T12:34:00.462318+00:00",
+  "total": 72,
+  "db_total": 72,
   "sources": [
-    {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 25
-    },
     {
       "name": "OmniTools Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 7,
-      "added": 7
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     },
     {
       "name": "PowerToys Releases",
@@ -25,18 +17,294 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 10
+      "added": 1
     },
     {
       "name": "Stirling-PDF Releases",
       "type": "rss",
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
+    },
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
       "status": "ok",
       "message": "",
-      "fetched": 10,
-      "added": 10
+      "fetched": 25,
+      "added": 19
     }
   ],
   "items": [
+    {
+      "id": "4465c1c52823753b25946eb39277035c4f1732e4d2ffbe252c53bcdd6363feed",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 339 # Comments: 138",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 09 Dec 2026 21:03:04 +0000",
+      "fetched_at": "2026-12-11T12:34:00.460889+00:00"
+    },
+    {
+      "id": "394475ebb23c8637e4f02fd4e6fceb3a88f4e066f93eabff1029539d0aaf8934",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 332 # Comments: 222",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 02:39:35 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457259+00:00"
+    },
+    {
+      "id": "d4a88347296af20ba00bbe0f8b0d795fe72f5cad62b39802a5d0a4c9b90db375",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 516 # Comments: 183",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "android"
+      ],
+      "published_at": "Thu, 10 Dec 2026 04:39:10 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457202+00:00"
+    },
+    {
+      "id": "7421282d21c4bc208082a2865a6a2a33f208d0f24cd1efcb536686c4652ca51b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
+      "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 1163 # Comments: 708",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457160+00:00"
+    },
+    {
+      "id": "cfdcbba6f615d94a21c68af74bd74ab8bd071985512c7c5ef79f59361c6de264",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "New Danish social network Theta reaches 86k users in two days",
+      "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days",
+      "summary": "Article URL: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/ Comments URL: https://news.ycombinator.com/item?id=50836606 Points: 955 # Comments: 437",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 11:14:54 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457114+00:00"
+    },
+    {
+      "id": "9652407e7e0c585e40641a878f18a4a421f78c673e77dbb123604c14b6296ee4",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug",
+      "summary": "Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 3037 # Comments: 845",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 12:11:35 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457066+00:00"
+    },
+    {
+      "id": "5085980f99ddc5d7ba29bceb56333fab217bb0e6d3da7a0c1def036ccb24f5a2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "summary": "Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 732 # Comments: 104",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 12:50:21 +0000",
+      "fetched_at": "2026-12-11T12:34:00.457020+00:00"
+    },
+    {
+      "id": "3ac70b86c0c6f1084b9fe575d93f7800808117da48757e3dfde61b45c8b22030",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 534 # Comments: 281",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 10 Dec 2026 17:17:34 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456976+00:00"
+    },
+    {
+      "id": "331b90ad74b24329baa95c8d20be8fb5d6d7010fcb28a175845bff6d7c9199e8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care",
+      "summary": "Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 545 # Comments: 410",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 18:25:25 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456932+00:00"
+    },
+    {
+      "id": "b5d4e8f8fad73591dd81ba7cb2624246677afda879cf8a2257ce170becf7a320",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Evangelion UI",
+      "url": "https://www.ff.bio/ui/evangelion",
+      "summary": "Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 810 # Comments: 145",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 18:28:53 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456883+00:00"
+    },
+    {
+      "id": "91ae0ea2c2932b581a96bd0e2aaf5e425caa1be3ea66cc3a384ade6d291d74df",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
+      "summary": "Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 348 # Comments: 10",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 19:11:45 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456833+00:00"
+    },
+    {
+      "id": "5324fadc3be8d02d380e3ad3ac8580af83aae2f1e36eaccadc9b4f48d9435749",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The vulnerability flood is 40 years of technical debt [pdf]",
+      "url": "https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf",
+      "summary": "Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 354 # Comments: 223",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 19:17:07 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456740+00:00"
+    },
+    {
+      "id": "91d5170e7ab46327c0aeaeb7aebea4df992e2e55ed820a66c695728bf248d744",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "summary": "Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html Comments URL: https://news.ycombinator.com/item?id=50843242 Points: 671 # Comments: 386",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 19:44:36 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456643+00:00"
+    },
+    {
+      "id": "0bc835283dd7bf6f8203800e936f1ec6be6e1b4068f403b4861aeb8f867cf3af",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Attention really is all you need",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "summary": "Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 647 # Comments: 214",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 20:01:47 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456564+00:00"
+    },
+    {
+      "id": "09527622a9832279d4497b7217773a1700dc96927c3c29b619b282298a65bbe0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
+      "summary": "Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 672 # Comments: 369",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 20:13:06 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456479+00:00"
+    },
+    {
+      "id": "f436d6e8cfef1480d472c47cf3f8ee33417d9077ae6394b6bd60ddc182994727",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel",
+      "url": "https://www.bbc.com/news/articles/cvj6lg1nk2p2o",
+      "summary": "https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 425 # Comments: 341",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 20:38:34 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456356+00:00"
+    },
+    {
+      "id": "64f2a83b6da9abbf611721a8378b8f277a0c5138893caec9755b290113ccc4f8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Bring back netbooks please",
+      "url": "https://jetgirl.art/bring-back-netbooks-please",
+      "summary": "Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 454 # Comments: 444",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 10 Dec 2026 20:48:43 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456243+00:00"
+    },
+    {
+      "id": "ff5432ff1ab8b4d6e5cd3150467cc3f200b0256889434e5695fd18f2dd772836",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "summary": "Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 671 # Comments: 342",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 11 Dec 2026 02:39:54 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456136+00:00"
+    },
+    {
+      "id": "ecd1b873a8d97f04ef36d80931876c9b86bddf1425c031bbad90903058625d79",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 562 # Comments: 112",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 11 Dec 2026 05:00:21 +0000",
+      "fetched_at": "2026-12-11T12:34:00.456009+00:00"
+    },
+    {
+      "id": "1744c5472f35edac33f6c5d5686d677f9888d3f97083b7d9253429a53f092f09",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.103.3431.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3431",
+      "summary": "Dev preview v0.103.3431.0 Compared with stable v0.102.3290 , this development preview includes the main-branch improvements below. This is a stable-to-development branch comparison, not just the changes since the last development preview. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3431.0-x64.exe BE0466D1F6947CB38049A314CF32F3AE0F347C5474234E3E926A45744CEE68BB Per user - ARM64 PowerToysUserSetup-0.103.3431.0-arm64.exe F6C164413A1F572D9F108F366B8BF395",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "2026-12-11T07:30:05Z",
+      "fetched_at": "2026-12-11T12:34:00.454035+00:00"
+    },
     {
       "id": "da0f55436859b2cf7f2138cbdcfdd88e6781fc5832b0732aca56fce0d82cd780",
       "source": "Stirling-PDF Releases",

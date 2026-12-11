@@ -1,5 +1,45 @@
-# 每日情报简报 (2026-12-10)
+# 每日情报简报 (2026-12-11)
 
+- **[科技资讯]** [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) (评分 5) 
+  > Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 339 # Comments: 138
+- **[科技资讯]** [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) (评分 5) 
+  > Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 332 # Comments: 222
+- **[科技资讯]** [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) (评分 6) `#android`
+  > Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 516 # Comments: 183
+- **[科技资讯]** [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium) (评分 5) 
+  > Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 1163 # Comments: 708
+- **[科技资讯]** [New Danish social network Theta reaches 86k users in two days](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days) (评分 5) 
+  > Article URL: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/ Comments URL: https://news.ycombinator.com/item?id=5083660
+- **[科技资讯]** [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug) (评分 5) 
+  > Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 3037 # Comments: 845
+- **[科技资讯]** [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) (评分 5) 
+  > Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 732 # Comments: 104
+- **[科技资讯]** [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) (评分 6) `#ai`
+  > Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 534 # 
+- **[科技资讯]** [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) (评分 5) 
+  > Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 545 # Comments: 410
+- **[科技资讯]** [Evangelion UI](https://www.ff.bio/ui/evangelion) (评分 5) 
+  > Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 810 # Comments: 145
+- **[科技资讯]** [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10) (评分 5) 
+  > Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.co
+- **[科技资讯]** [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) (评分 5) 
+  > Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 354 # Comments: 223
+- **[科技资讯]** [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) (评分 5) 
+  > Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html Comments URL: https://news.ycombinator.com/item?id=50843242 Points: 671 # Comments: 386
+- **[科技资讯]** [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) (评分 5) 
+  > Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 647 # Comments: 214
+- **[科技资讯]** [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance) (评分 5) 
+  > Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 672 # Comments: 36
+- **[科技资讯]** [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o) (评分 5) 
+  > https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 425 # Comments: 341
+- **[科技资讯]** [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please) (评分 5) 
+  > Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 454 # Comments: 444
+- **[科技资讯]** [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) (评分 6) `#ai`
+  > Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 671 # Comments: 342
+- **[科技资讯]** [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (评分 6) `#ai`
+  > https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 562 # Comments: 112
+- **[开源更新]** [Dev preview v0.103.3431.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3431) (评分 5) 
+  > Dev preview v0.103.3431.0 Compared with stable v0.102.3290 , this development preview includes the main-branch improvements below. This is a stable-to-development branch comparison
 - **[开源更新]** [3.0.0 PDF Processor, Brand new text editor, Free OAuth and tons of new features](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.0) (评分 6) `#tool`
   > Stirling PDF V3.0 is live! With this update we are introducing a lot of exciting new changes, A brand new automation system, Free OAuth SSO for all, brand new text editor and a ton
 - **[开源更新]** [3.0.1 hotfix for windows desktop bugs](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.1) (评分 8) `#release` `#windows` `#tool`
@@ -20,43 +60,3 @@
   > A big release! Lots of changes in this release around the PDF Text Editor, such as it now works directly inside the viewer by clicking the edit text button in the top bar. Other ch
 - **[开源更新]** [3.5.0 New Conversions are Live! and Desktop reload fix and more](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0) (评分 5) 
   > Stirling Office Convert has now replaced Libreoffice in our docker containers! Along with speed increases and better quality conversions it also means our docker going forward in 3
-- **[开源更新]** [Release v0.102.3001.0](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3001) (评分 6) `#release`
-  > This hotfix release addresses crashes in File Locksmith and Quick Accent. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Des
-- **[开源更新]** [v0.103.3006](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3006) (评分 5) 
-  > CmdPal: Fix double-speed Performance Monitor histories and long GPU n…
-- **[开源更新]** [v0.103.3012](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3012) (评分 5) 
-  > FancyZones/ImageResizer CLI: report parse errors instead of crashing …
-- **[开源更新]** [v0.103.3052: Build(deps): Bump actions/setup-dotnet from 5.4.0 to 6.0.0 (#49862)](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3052) (评分 6) `#release`
-  > Bumps actions/setup-dotnet from 5.4.0 to 6.0.0. Release notes Sourced from actions/setup-dotnet's releases . v6.0.0 What's Changed Migrate to ESM and upgrade dependencies by @​priy
-- **[开源更新]** [v0.103.3062: fix(settings-ui): reject empty normalized search queries (#50531)](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3062) (评分 5) 
-  > Summary of the Pull Request Prevent Settings search from passing queries that normalize to empty or whitespace-only text into fuzzy matching, and make the shared matcher return its
-- **[开源更新]** [Release v0.102.3101.0](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101) (评分 6) `#release`
-  > This hotfix release improves File Explorer thumbnail generation, fixes Mouse Without Borders pairing failures, and restores optional diagnostic event reporting. See the v0.102.2933
-- **[开源更新]** [Dev preview v0.103.3099.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3099) (评分 5) 
-  > Dev preview v0.103.3099.0 This development preview includes Command Palette, File Explorer, Keyboard Manager and Settings improvements, together with startup, packaging and test up
-- **[开源更新]** [Dev preview v0.103.3131.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3131) (评分 5) 
-  > Dev preview v0.103.3131.0 This development preview adds JPEG file pasting and richer Adaptive Cards, with fixes for FancyZones, File Locksmith, Keyboard Manager and ZoomIt since v0
-- **[开源更新]** [Dev preview v0.103.3151.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3151) (评分 5) 
-  > Dev preview v0.103.3151.0 This development preview adds an Awake lock-screen option, redesigns Command Palette's CPU card, and fixes shortcut conflict detection and Mouse Without B
-- **[开源更新]** [Release v0.102.3290.0](https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290) (评分 6) `#release`
-  > This patch improves upgrade reliability, fixes Mouse Without Borders IP mapping and clipboard file handling, and makes generated diagnostic reports safer to share. See the v0.102.2
-- **[开源更新]** [v0.1.0](https://github.com/iib0011/omni-tools/releases/tag/v0.1.0) (评分 6) `#tool`
-  > Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.1.0 What's new PNG Tools: Compress PNG : Reduce the file size of PNG images without losing quality. Convert JPG to PNG 
-- **[开源更新]** [v0.2.0](https://github.com/iib0011/omni-tools/releases/tag/v0.2.0) (评分 7) `#ai` `#tool`
-  > Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.2.0 What's New ? 🖼️ PNG Tools Change PNG Opacity Crop Remove Background from PNG with AI 📄 PDF Tools Split PDF Rotate P
-- **[开源更新]** [v0.3.0](https://github.com/iib0011/omni-tools/releases/tag/v0.3.0) (评分 6) `#tool`
-  > Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.3.0 What's New ? UI improvements Dark theme Button to go back from tool categories Improve responsiveness Image Tools (
-- **[开源更新]** [v0.4.0](https://github.com/iib0011/omni-tools/releases/tag/v0.4.0) (评分 6) `#tool`
-  > Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.4.0 What's New? 📄 PDF Tools Merge PDF PDF to EPUB 📹 Video Tools Flip Video Crop Video Change Video Speed 📊 CSV Tools Co
-- **[开源更新]** [v0.5.0](https://github.com/iib0011/omni-tools/releases/tag/v0.5.0) (评分 6) `#tool`
-  > Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.5.0 What's New? 🖼️ Image Tools Image Editor (crop, rotate, add filters, watermark, annotate and more) Rotate Image Conv
-- **[开源更新]** [v0.6.0](https://github.com/iib0011/omni-tools/releases/tag/v0.6.0) (评分 6) `#tool`
-  > Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.6.0 What's New? String Password Generator URL Encode URL Decode Hidden Character Detector JSON JSON Comparison Video Me
-- **[开源更新]** [v0.7.0](https://github.com/iib0011/omni-tools/releases/tag/v0.7.0) (评分 7) `#release` `#tool`
-  > This release introduces 25 new tools across converters, image processing, JSON, numbers, PDF, text, time, and video utilities. ✨ What's New 🔄 Converters Audio Converter — Convert a
-- **[科技资讯]** [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) (评分 5) 
-  > Article URL: https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can Comments URL: https://news.ycombinator.com/item?id=50810573 Points: 367 # Comments: 126
-- **[科技资讯]** [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) (评分 5) 
-  > Article URL: https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance Comments URL: https://news.ycombinator.com/item?id=50810882 Points: 1062 # Comments: 461
-- **[科技资讯]** [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) (评分 6) `#ai`
-  > Article URL: https://openrouter.ai/state-of-ai/2026 Comments URL: https://news.ycombinator.com/item?id=50810899 Points: 621 # Comments: 198
