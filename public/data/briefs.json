@@ -1,26 +1,10 @@
 {
-  "updated_at": "2026-12-11T12:34:00.462318+00:00",
-  "total": 72,
-  "db_total": 72,
+  "updated_at": "2026-12-12T12:43:43.350258+00:00",
+  "total": 88,
+  "db_total": 88,
   "sources": [
     {
       "name": "OmniTools Releases",
-      "type": "rss",
-      "status": "304",
-      "message": "未变更跳过",
-      "fetched": 0,
-      "added": 0
-    },
-    {
-      "name": "PowerToys Releases",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 10,
-      "added": 1
-    },
-    {
-      "name": "Stirling-PDF Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -33,10 +17,247 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 19
+      "added": 16
+    },
+    {
+      "name": "PowerToys Releases",
+      "type": "rss",
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
+    },
+    {
+      "name": "Stirling-PDF Releases",
+      "type": "rss",
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     }
   ],
   "items": [
+    {
+      "id": "4eeefaf6e7b5dc9968ceffa13e28ac4c8032a2c00760388d49c3901ad74b0946",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "summary": "https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 526 # Comments: 285",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 01:58:35 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347560+00:00"
+    },
+    {
+      "id": "ef85f3562cd20fb90410a66d9d77c2c17135f4235a784e1b91ce1be77d0bae4d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border",
+      "summary": "Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 498 # Comments: 170",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 08:17:03 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347487+00:00"
+    },
+    {
+      "id": "bcdc7d0a0d0fb6c906facf3e0ad0968f9b57dab030d5dbaceaa842a8602d7483",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 958 # Comments: 184",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 11 Dec 2026 08:57:01 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347434+00:00"
+    },
+    {
+      "id": "6cc2f319c585910e686233223080b0f3f53bce0aae1937c6ddd33ffabab154e0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Whoops We All Relied on Microsoft and Got Burned Again",
+      "url": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again",
+      "summary": "Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 399 # Comments: 162",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 12:16:48 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347379+00:00"
+    },
+    {
+      "id": "0e6525780b25591f40c542b054ebf760daa7e0c7b8d7edc8998de94646c610e8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "summary": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 2003 # Comments: 967",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "published_at": "Fri, 11 Dec 2026 12:28:05 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347326+00:00"
+    },
+    {
+      "id": "c81598cfb837194af4f40326ae1e850de5937b3d85ec4dded21def23b3512523",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai/",
+      "summary": "Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 461 # Comments: 138",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 11 Dec 2026 13:13:34 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347273+00:00"
+    },
+    {
+      "id": "a5774a046638a59c32c9b675b74a966102ccf663bd9899d3d2434cdfed765052",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "HashiCorp hasn't updated about the breach since 44 hours",
+      "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+      "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 394 # Comments: 136",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 13:44:03 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347225+00:00"
+    },
+    {
+      "id": "cfd815f0ae8332a7523b6ce6a03f8c2efbe1b94c555ee7584da92576a9898eb7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act",
+      "summary": "Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 784 # Comments: 252",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 15:49:40 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347173+00:00"
+    },
+    {
+      "id": "8f02912c44664508e589b6377ed4d2002b5e4de74444d3488a42344d8cf5b9e3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "summary": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 458 # Comments: 318",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347112+00:00"
+    },
+    {
+      "id": "3db59cb3739112bb771d38ca28284dd46c4a65bdd9493a55d0f6bbc47d86bfcf",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "UK police are using phone-extraction technology against activists",
+      "url": "https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists",
+      "summary": "Article URL: https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/ Comments URL: https://news.ycombinator.com/item?id=50856029 Points: 381 # Comments: 281",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Fri, 11 Dec 2026 17:16:55 +0000",
+      "fetched_at": "2026-12-12T12:43:43.347049+00:00"
+    },
+    {
+      "id": "db3f53a8e992a1974667328c025e10189403775451986063c4353563accdd83d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
+      "summary": "https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL: https://news.ycombinator.com/item?id=50856761 Points: 596 # Comments: 358",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "windows"
+      ],
+      "published_at": "Fri, 11 Dec 2026 18:09:45 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346991+00:00"
+    },
+    {
+      "id": "361f547e69c98540811ef3d78c63cf7706c4da49a123d09ba6d2a7998fdc66ca",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative",
+      "summary": "Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 387 # Comments: 76",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 18:53:40 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346932+00:00"
+    },
+    {
+      "id": "c530ccf1893932c2fbedac9b46a0d4f901a4378a2b857fe3e29a786adbda1aa3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1504 # Comments: 817",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 18:57:48 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346879+00:00"
+    },
+    {
+      "id": "c5a12b9f8163b90c6532c9e42e23e6bbf9d2982122031ab8117bba764287bf58",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "summary": "Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 421 # Comments: 107",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 20:17:24 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346824+00:00"
+    },
+    {
+      "id": "a784a5303c5054c8a91f10243b9099191711dfc59166003676a0fdf2fcab18fc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "summary": "Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 427 # Comments: 195",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 11 Dec 2026 21:12:51 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346746+00:00"
+    },
+    {
+      "id": "2ae4826d00590771b7d6e73904213cb0f35906ece685b3353a2c33ccecf38973",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com/",
+      "summary": "Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 434 # Comments: 198",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 11 Dec 2026 21:32:56 +0000",
+      "fetched_at": "2026-12-12T12:43:43.346548+00:00"
+    },
     {
       "id": "4465c1c52823753b25946eb39277035c4f1732e4d2ffbe252c53bcdd6363feed",
       "source": "Hacker News Best",

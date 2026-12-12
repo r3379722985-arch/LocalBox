@@ -1,5 +1,37 @@
-# 每日情报简报 (2026-12-11)
+# 每日情报简报 (2026-12-12)
 
+- **[科技资讯]** [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) (评分 5) 
+  > https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 526 # Comments: 285
+- **[科技资讯]** [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border) (评分 5) 
+  > Article URL: https://eaton-works.com/2026/12/10/god-mode-at-the-border/ Comments URL: https://news.ycombinator.com/item?id=50850084 Points: 498 # Comments: 170
+- **[科技资讯]** [OpenFace – A permanent archive for open-source AI models](https://openface.co/) (评分 6) `#ai`
+  > Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 958 # Comments: 184
+- **[科技资讯]** [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again) (评分 5) 
+  > Article URL: https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/ Comments URL: https://news.ycombinator.com/item?id=50851912 Points: 399 # Comments: 162
+- **[科技资讯]** [Dario Amodei wants to destroy open LLMs through the TRACE Act?](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) (评分 7) `#ai` `#llm`
+  > See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=
+- **[科技资讯]** [A Statement from Cryptography Researchers](https://cryptography-letter.ai/) (评分 6) `#ai`
+  > Article URL: https://cryptography-letter.ai Comments URL: https://news.ycombinator.com/item?id=50852427 Points: 461 # Comments: 138
+- **[科技资讯]** [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563) (评分 5) 
+  > Article URL: https://twitter.com/GergelyOrosz/status/2131369752366821563 Comments URL: https://news.ycombinator.com/item?id=50852885 Points: 394 # Comments: 136
+- **[科技资讯]** [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act) (评分 5) 
+  > Article URL: https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/ Comments URL: https://news.ycombinator.com/item?id=50854703 Points: 784 # Comments: 252
+- **[科技资讯]** [Claude suspected I was removing DRM from Kindle books I own and shut itself down](https://twitter.com/jcenters/status/2131159012800626885) (评分 5) 
+  > Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 458 # Comments: 318
+- **[科技资讯]** [UK police are using phone-extraction technology against activists](https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists) (评分 6) `#tool`
+  > Article URL: https://statewatch.org/news/2026/november/uk-police-using-israeli-tools-to-scrape-devices-of-pro-palestine-activists/ Comments URL: https://news.ycombinator.com/item?i
+- **[科技资讯]** [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process) (评分 6) `#windows`
+  > https://x.com/0x0SojalSec/status/2131363096803586440 https://x.com/frenlick/status/2131201312100688370 https://cybernews.com/security/nightmare-eclipse-abdelhamid-... Comments URL:
+- **[科技资讯]** [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative) (评分 5) 
+  > Article URL: https://jank-lang.org/blog/2026-12-11-clojurenative/ Comments URL: https://news.ycombinator.com/item?id=50857365 Points: 387 # Comments: 76
+- **[科技资讯]** [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra) (评分 5) 
+  > https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1504 # Comments: 817
+- **[科技资讯]** [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642) (评分 5) 
+  > Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 421 # Comments: 107
+- **[科技资讯]** [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (评分 6) `#ai`
+  > Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 427 # Comments: 19
+- **[科技资讯]** [Portable Markdown – A PDF Alternative](https://portablemarkdown.com/) (评分 5) 
+  > Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 434 # Comments: 198
 - **[科技资讯]** [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) (评分 5) 
   > Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 339 # Comments: 138
 - **[科技资讯]** [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) (评分 5) 
@@ -28,35 +60,3 @@
   > Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html Comments URL: https://news.ycombinator.com/item?id=50843242 Points: 671 # Comments: 386
 - **[科技资讯]** [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) (评分 5) 
   > Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 647 # Comments: 214
-- **[科技资讯]** [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance) (评分 5) 
-  > Article URL: https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/ Comments URL: https://news.ycombinator.com/item?id=50843712 Points: 672 # Comments: 36
-- **[科技资讯]** [Benjamin Netanyahu ousted as Gadi Eisenkot becomes prime minister of Israel](https://www.bbc.com/news/articles/cvj6lg1nk2p2o) (评分 5) 
-  > https://www.cnn.com/world/video/netanyahu-is-ousted-as-prime... Comments URL: https://news.ycombinator.com/item?id=50844068 Points: 425 # Comments: 341
-- **[科技资讯]** [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please) (评分 5) 
-  > Article URL: https://jetgirl.art/bring-back-netbooks-please/ Comments URL: https://news.ycombinator.com/item?id=50844197 Points: 454 # Comments: 444
-- **[科技资讯]** [US govt and frontier AI labs plotting to kill off open-weight AI models?](https://twitter.com/franzbruckhoff/status/2130839147124519241) (评分 6) `#ai`
-  > Article URL: https://twitter.com/franzbruckhoff/status/2130839147124519241 Comments URL: https://news.ycombinator.com/item?id=50847856 Points: 671 # Comments: 342
-- **[科技资讯]** [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) (评分 6) `#ai`
-  > https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon... Comments URL: https://news.ycombinator.com/item?id=50848787 Points: 562 # Comments: 112
-- **[开源更新]** [Dev preview v0.103.3431.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3431) (评分 5) 
-  > Dev preview v0.103.3431.0 Compared with stable v0.102.3290 , this development preview includes the main-branch improvements below. This is a stable-to-development branch comparison
-- **[开源更新]** [3.0.0 PDF Processor, Brand new text editor, Free OAuth and tons of new features](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.0) (评分 6) `#tool`
-  > Stirling PDF V3.0 is live! With this update we are introducing a lot of exciting new changes, A brand new automation system, Free OAuth SSO for all, brand new text editor and a ton
-- **[开源更新]** [3.0.1 hotfix for windows desktop bugs](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.1) (评分 8) `#release` `#windows` `#tool`
-  > Quick hotfixes for the following windows desktop bugs: Double Windows title bar showing temp log files growth For all those interested in the big 3.0.0 release and all the cool fea
-- **[开源更新]** [3.0.2 bug fixes and dependency updates](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.2) (评分 7) `#release` `#tool`
-  > This release contains bug fixes and various other improvements Enhancements: add support for selective page cropping better tool recommendation based on user usage add visual feedb
-- **[开源更新]** [3.1.0 Stirling Sign, signature improvements, Stirling Office Convert (beta) and text editor upgrades](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.1.0) (评分 7) `#release` `#tool`
-  > Some big changes in this release yet again! Group signing (Called Stirling Sign) is moving out of alpha and is now being enabled by default for new users, with it, you can share, t
-- **[开源更新]** [3.2.0 New Multi-tool, better passworded PDFs and lots of improvements](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.0) (评分 7) `#release` `#tool`
-  > Another good release! The old multi-tool has been replaced by a completely redesigned Page Editor. It now resupports images, renaming files, and a bunch of QOL UI changes making it
-- **[开源更新]** [3.2.1 Viewer improvements and bug fixes](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.1) (评分 7) `#release` `#tool`
-  > Smaller release with some nice viewer and editor improvements and bug fixes for annotation and compression Key features are: Arrow key support for viewer Dual page view to support 
-- **[开源更新]** [3.2.2 new annotations and other minor changes and improvements](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.2) (评分 6) `#release`
-  > Another small release with some bug fixes Fix for some viewer rendering issues New auto fit to width button for viewer New annotation shape options like arrow and polyline QR code 
-- **[开源更新]** [3.3.0 Conversion upgrades, bug fixes and several minor improvements](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.3.0) (评分 6) `#tool`
-  > Stirling Office Convert (still beta) has been upgraded. You can also now pick it as the converter in lots of other tools such as Email, HTML, Markdown and ebooks to PDF plus PDF to
-- **[开源更新]** [3.4.0 Big text editor changes, OneDrive, SCIM and Accessibility checker](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.4.0) (评分 6) `#release`
-  > A big release! Lots of changes in this release around the PDF Text Editor, such as it now works directly inside the viewer by clicking the edit text button in the top bar. Other ch
-- **[开源更新]** [3.5.0 New Conversions are Live! and Desktop reload fix and more](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0) (评分 5) 
-  > Stirling Office Convert has now replaced Libreoffice in our docker containers! Along with speed increases and better quality conversions it also means our docker going forward in 3
