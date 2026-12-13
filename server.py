@@ -1,5 +1,5 @@
 """
-LocalBox v6.9 本地混合服务（零额外依赖）：
+LocalBox v6.9.3 本地混合服务（零额外依赖）：
 - 托管前端 PWA（禁用目录浏览）+ 提供联邦聚合搜索、本地文档 FTS5、离线 OCR、单页抓取、局域网共享剪贴板与流式文件快传 API
 - 默认仅绑定 127.0.0.1；--lan 模式监听 0.0.0.0 并对非本机设备按 IP 独立启用 8 位 PIN + 读写统一指数退避防爆破，并支持可选 --tls-cert/--tls-key 启用 HTTPS
 - Windows 下禁用 SO_REUSEADDR 并主动探测端口占用，确保端口冲突自动切换 100% 生效
@@ -525,7 +525,7 @@ class LocalBoxHandler(SimpleHTTPRequestHandler):
 
             payload = {
                 "local_server": True,
-                "version": "6.9",
+                "version": "6.9.3",
                 "lan_mode": self.lan_mode,
                 "auth_required": needs_pin,
                 "searxng_configured": bool(os.getenv("SEARXNG_URL", "").strip()),
@@ -861,7 +861,7 @@ def main():
         sys.exit(1)
 
     load_dotenv_local()
-    parser = argparse.ArgumentParser(description="LocalBox v6.9 本地工具箱与搜索服务")
+    parser = argparse.ArgumentParser(description="LocalBox v6.9.3 本地工具箱与搜索服务")
     parser.add_argument("--host", default="127.0.0.1", help="监听地址（默认仅本机 127.0.0.1）")
     parser.add_argument("--lan", action="store_true", help="开启局域网模式（监听 0.0.0.0 并对非本机设备启用 8 位随机 PIN）")
     parser.add_argument("--port", type=_valid_port, default=8080, help="监听端口 0-65535（默认 8080）")
@@ -933,7 +933,7 @@ def main():
         print(f"[提示] 默认端口 {args.port} 已被占用，已自动切换至空闲端口 {bound_port}", flush=True)
 
     print("========================================", flush=True)
-    print(" LocalBox v6.9 本地服务已启动", flush=True)
+    print(" LocalBox v6.9.3 本地服务已启动", flush=True)
     print(f" 电脑本机访问: {scheme}://127.0.0.1:{bound_port} (本机免 PIN)", flush=True)
     if is_lan_mode:
         if computed_lan_urls:

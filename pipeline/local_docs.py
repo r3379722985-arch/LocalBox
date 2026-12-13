@@ -1,5 +1,5 @@
 """
-LocalBox v6.9 本地文档与笔记全文检索引擎（纯 Python 标准库 + SQLite FTS5）：
+LocalBox v6.9.3 本地文档与笔记全文检索引擎（纯 Python 标准库 + SQLite FTS5）：
 - 支持通过 .env 的 LOCAL_DOCS_DIRS 配置多个本地目录（分号 ; 分隔）
 - 未配置时默认索引项目自身文档（README.md、config/、data/latest_brief.md）确保开箱可用
 - 增量扫描（mtime + size 比对），自动跳过 .git / .venv / node_modules / 二进制与超大文件

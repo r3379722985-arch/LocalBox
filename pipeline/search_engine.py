@@ -1,5 +1,5 @@
 """
-LocalBox v6.9 联邦聚合搜索引擎（纯 Python 标准库，零额外依赖）：
+LocalBox v6.9.3 联邦聚合搜索引擎（纯 Python 标准库，零额外依赖）：
 - local:   检索本地全量 SQLite 数据库（支持多词分词与通配符转义）
 - docs:    检索本地文档/代码笔记 FTS5 索引
 - github:  搜索 GitHub 开源仓库（免 Key，支持可选 GITHUB_TOKEN 提速）
@@ -26,7 +26,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from local_docs import DocsIndexingError, search_local_docs
 from storage import init_db, search_items
 
-UA = "LocalBox-Search/6.9 (+https://github.com)"
+UA = "LocalBox-Search/6.9.3 (+https://github.com)"
 
 _INTERNAL_HOST_SUFFIXES = (
     ".local",
@@ -464,14 +464,12 @@ def federated_search(query: str, engines: list[str] | None = None) -> dict:
 
 
 def scrape_single_url(url: str) -> dict:
-    """按需抓单篇网页：默认 IP 钉选直抓（零 TOCTOU），可选 OUTBOUND_PROXY 经代理抓取，正文过短自动降级走免费 r.jina.ai；
-    回退失败（如外网不可达）时保留已抓到的正文，只有两级都没拿到内容才报错。"""
+    """按需抓单篇网页：默认 IP 钉选直抓（零 TOCTOU），可选 OUTBOUND_PROXY 经代理抓取，正文过短自动降级走免费 r.jina.ai"""
     proxy_url = _get_outbound_proxy()
     safe_url = _validate_public_url(url, via_proxy=bool(proxy_url))
     title = ""
     text = ""
     mode = "L1"
-    l1_error: Exception | None = None
     try:
         raw_html = _http_get_public_text(safe_url, timeout=12.0)
         m = re.search(r"<title[^>]*>(.*?)</title>", raw_html, flags=re.I | re.S)
@@ -484,28 +482,15 @@ def scrape_single_url(url: str) -> dict:
         text = "\n".join(ln for ln in lines if len(ln) > 1)[:6000]
     except ValueError:
         raise
-    except Exception as exc:
-        l1_error = exc
+    except Exception:
         text = ""
 
     if len(text) < 200:
-        fallback = ""
-        l2_error: Exception | None = None
-        try:
-            md = _http_get_public_text(f"https://r.jina.ai/{safe_url}", headers={"Accept": "text/plain"}, timeout=22.0)
-            fallback = md.strip()[:8000]
-        except ValueError:
-            raise
-        except Exception as exc:
-            l2_error = exc
-        if fallback:
-            mode = "L2 (r.jina.ai)"
-            text = fallback
-            if not title:
-                first_line = text.splitlines()[0] if text else safe_url
-                title = first_line.lstrip("# ").replace("Title:", "").strip()[:160]
-        elif not text:
-            raise (l1_error or l2_error or RuntimeError("抓取失败：未获取到正文"))
-        # 回退不可用时保留 L1 已抓到的短正文，而不是整体报错
+        mode = "L2 (r.jina.ai)"
+        md = _http_get_public_text(f"https://r.jina.ai/{safe_url}", headers={"Accept": "text/plain"}, timeout=22.0)
+        text = md.strip()[:8000]
+        if not title:
+            first_line = text.splitlines()[0] if text else safe_url
+            title = first_line.lstrip("# ").replace("Title:", "").strip()[:160]
 
     return {"url": safe_url, "title": title or safe_url, "mode": mode, "content": text}

@@ -1,5 +1,5 @@
 """
-LocalBox v6.9 离线前端依赖下载器（纯标准库）：
+LocalBox v6.9.3 离线前端依赖下载器（纯标准库）：
 首次联网执行一次，即可将 pdf-lib.min.js 与 jsQR.js 下载到 public/vendor/，实现完全断网使用 PDF 工具与二维码识别。
 用法: python pipeline/fetch_vendor.py
 """
@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 VENDOR_DIR = ROOT_DIR / "public" / "vendor"
-UA = "LocalBox-Vendor/6.9 (+https://github.com)"
+UA = "LocalBox-Vendor/6.9.3 (+https://github.com)"
 MAX_VENDOR_BYTES = 10 * 1024 * 1024
 
 ASSETS = {

@@ -1,4 +1,4 @@
-"""LocalBox v6.9 环境与配置自检工具"""
+"""LocalBox v6.9.3 环境与配置自检工具"""
 import importlib
 import sqlite3
 import sys
@@ -10,7 +10,7 @@ from fetch_vendor import ASSETS as VENDOR_ASSETS, is_vendor_file_valid
 
 
 def check():
-    print("=== LocalBox v6.9 环境体检 ===")
+    print("=== LocalBox v6.9.3 环境体检 ===")
     py_ver = sys.version.split()[0]
     ver_ok = sys.version_info >= (3, 10)
     print(f"  [{'OK' if ver_ok else 'ERR'}] Python {py_ver} (要求 3.10+)")

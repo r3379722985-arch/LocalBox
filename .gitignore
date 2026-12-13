@@ -8,5 +8,11 @@ data/lan_share/
 data/docs_index.db
 data/*.db-wal
 data/*.db-shm
+android/.gradle/
+android/build/
+android/app/build/
+android/app/release.jks
+android/app/src/main/assets/public/
+LocalBox-android.apk
 .DS_Store
 Thumbs.db

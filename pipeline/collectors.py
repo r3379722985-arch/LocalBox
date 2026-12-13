@@ -107,7 +107,7 @@ def _httpx_client(timeout: float, follow_redirects: bool = True) -> httpx.Client
 
 def fetch_l1_rss(source: dict, retries: int = 2, cache: dict | None = None) -> list[dict]:
     """L1 轻采集：支持 ETag / Last-Modified 条件请求，304 时瞬间跳过"""
-    headers = {"User-Agent": "LocalBox-Intel/6.9 (+https://github.com)"}
+    headers = {"User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)"}
     if cache:
         if cache.get("etag"):
             headers["If-None-Match"] = cache["etag"]
@@ -157,7 +157,7 @@ def fetch_l1_rss(source: dict, retries: int = 2, cache: dict | None = None) -> l
 def fetch_l1_json_api(source: dict, retries: int = 2) -> list[dict]:
     """L1 扩展：通用公开 JSON API 采集器"""
     headers = {
-        "User-Agent": "LocalBox-Intel/6.9 (+https://github.com)",
+        "User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)",
         "Accept": "application/json",
     }
     if isinstance(source.get("headers"), dict):
@@ -243,7 +243,7 @@ def fetch_l2_dynamic(source: dict, retries: int = 2) -> list[dict]:
 def fetch_diff_monitor(source: dict, retries: int = 2, cache: dict | None = None) -> list[dict]:
     """网页变动盯盘：仅当页面提取正文哈希相对上次发生变化时，才产出一条变动简报"""
     target_url = normalize_url(source["url"])
-    headers = {"User-Agent": "LocalBox-Intel/6.9 (+https://github.com)"}
+    headers = {"User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)"}
     with _httpx_client(timeout=20.0, follow_redirects=True) as client:
         resp = _request_with_retry(client, "GET", target_url, retries=retries, headers=headers)
 

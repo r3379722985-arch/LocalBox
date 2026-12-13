@@ -14,7 +14,7 @@
   <aside class="sidebar">
     <div class="brand">
       <span>LOCALBOX</span>
-      <span class="mono muted">v6.9</span>
+      <span class="mono muted">v6.9.3</span>
     </div>
     <button class="nav-btn active" data-view="intel">情报流</button>
     <button class="nav-btn" data-view="search">聚合搜索</button>
@@ -110,6 +110,15 @@
       <section id="view-share" class="view">
         <div id="shareOfflineNotice" class="card mono muted">
           当前为静态网页模式。如需手机与电脑同 Wi-Fi 互传文件和共享剪贴板，请在电脑双击 start-lan.bat 启动本地服务。
+        </div>
+        <div id="apkLanLaunchCard" class="card" style="display:none">
+          <div class="section-title">连接电脑局域网快传（在系统浏览器打开）</div>
+          <div class="mono muted" style="margin-bottom:8px">安卓离线 APK 运行在严格 HTTPS 离线容器中，无法直连电脑明文 HTTP。请在电脑双击 start-lan.bat 后输入终端显示的地址（或直接用手机相机扫码），点击下方按钮在系统浏览器打开快传页：</div>
+          <div class="row" style="margin-bottom:6px">
+            <input id="apkLanUrlIn" type="text" placeholder="例如 http://192.168.1.10:8080" style="flex:1;min-width:200px" />
+            <button id="apkLanOpenBtn" class="btn btn-primary">系统浏览器打开</button>
+          </div>
+          <div id="apkLanStatus" class="mono muted"></div>
         </div>
         <div id="shareLocalArea" style="display:none">
           <div id="lanQrCard" class="card" style="display:none">
@@ -466,6 +475,15 @@
           <div class="section-title">运行环境状态</div>
           <div id="envStatus" class="mono muted" style="margin-bottom:8px">正在检测运行环境...</div>
           <button id="setPinBtn" class="btn" style="display:none">设置 / 更换局域网 PIN</button>
+        </div>
+
+        <div class="card">
+          <div class="section-title">远程情报同步地址（可选，供安卓独立 APK 拉取 GitHub Pages 每日更新）</div>
+          <div class="row">
+            <input id="remoteBriefsIn" type="text" placeholder="留空读本地；可填 https://<用户名>.github.io/<仓库名>/data/briefs.json" style="flex:1;min-width:220px" />
+            <button id="saveRemoteBriefsBtn" class="btn btn-primary">保存并刷新</button>
+          </div>
+          <div id="remoteBriefsStatus" class="mono muted">联网时优先拉取远程每日更新，断网自动回退至本机缓存快照。</div>
         </div>
 
         <div class="card">

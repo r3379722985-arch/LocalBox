@@ -1,4 +1,4 @@
-const CACHE_NAME = 'localbox-v6.9';
+const CACHE_NAME = 'localbox-v6.9.3';
 const ASSETS = ['./', './index.html', './app.css', './app.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 const OPTIONAL_VENDORS = ['./vendor/pdf-lib.min.js', './vendor/jsQR.js'];
 const BRIEFS_CACHE_KEY = new URL('./data/briefs.json', self.location.href).href;

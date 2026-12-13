@@ -10,11 +10,55 @@
         return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '#';
       } catch { return '#'; }
     }
+    function openExternalUrl(url) {
+      const safe = safeUrl(url);
+      if (!safe || safe === '#') return;
+      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.openExternal === 'function') {
+        window.LocalBoxAndroid.openExternal(safe);
+      } else {
+        window.open(safe, '_blank', 'noopener,noreferrer');
+      }
+    }
+    let androidSaveChain = Promise.resolve();
     function downloadBlob(blob, filename) {
+      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.beginSave === 'function') {
+        const task = androidSaveChain.then(async () => {
+          let saveId = '';
+          try {
+            saveId = window.LocalBoxAndroid.beginSave(filename, blob.type || 'application/octet-stream');
+            if (!saveId) return false;
+            const bytes = new Uint8Array(await blob.arrayBuffer());
+            const CHUNK = 48 * 1024;
+            let chunkCount = 0;
+            for (let off = 0; off < bytes.length; off += CHUNK) {
+              const slice = bytes.subarray(off, Math.min(bytes.length, off + CHUNK));
+              let bin = '';
+              for (let i = 0; i < slice.length; i++) bin += String.fromCharCode(slice[i]);
+              if (!window.LocalBoxAndroid.writeChunk(saveId, btoa(bin))) {
+                saveId = '';
+                return false;
+              }
+              chunkCount++;
+              if (chunkCount % 8 === 0) await new Promise(r => setTimeout(r, 0));
+            }
+            const ok = Boolean(window.LocalBoxAndroid.finishSave(saveId));
+            saveId = '';
+            return ok;
+          } catch {
+            if (saveId && typeof window.LocalBoxAndroid.abortSave === 'function') {
+              try { window.LocalBoxAndroid.abortSave(saveId); } catch {}
+            }
+            return false;
+          }
+        });
+        androidSaveChain = task.catch(() => false);
+        return task;
+      }
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url; a.download = filename; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 4000);
+      return Promise.resolve(true);
     }
     function utf8ToBase64(str) {
       const bytes = new TextEncoder().encode(str);
@@ -29,6 +73,9 @@
     }
     async function copyTextSafe(text) {
       if (!text) return false;
+      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.copyText === 'function') {
+        try { return Boolean(window.LocalBoxAndroid.copyText(text)); } catch {}
+      }
       if (navigator.clipboard && window.isSecureContext) {
         try { await navigator.clipboard.writeText(text); return true; } catch {}
       }
@@ -121,10 +168,24 @@
       localStorage.setItem(STORE_KEY, JSON.stringify(state));
     }
     document.documentElement.dataset.theme = state.theme;
+    function syncAndroidTheme(theme) {
+      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.setTheme === 'function') {
+        try { window.LocalBoxAndroid.setTheme(theme === 'light'); } catch {}
+      }
+    }
+    syncAndroidTheme(state.theme);
 
     // === 导航与快捷键 ===
+    let currentView = 'intel';
+    const viewHistory = [];
     const navBtns = document.querySelectorAll('.nav-btn');
-    function switchView(name) {
+    function switchView(name, pushHistory = true) {
+      if (!name || !document.getElementById('view-' + name)) return;
+      if (pushHistory && name !== currentView) {
+        viewHistory.push(currentView);
+        if (viewHistory.length > 20) viewHistory.shift();
+      }
+      currentView = name;
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
       const target = document.getElementById('view-' + name);
       if (target) target.classList.add('active');
@@ -134,12 +195,29 @@
         loadClipboard().then((ok) => { if (ok) loadLanFiles(); });
       }
     }
+    window.__localboxHandleBack = function () {
+      const cmd = document.getElementById('cmdBackdrop');
+      if (cmd && cmd.classList.contains('open')) {
+        closeCmdPalette();
+        return true;
+      }
+      if (viewHistory.length > 0) {
+        switchView(viewHistory.pop(), false);
+        return true;
+      }
+      if (currentView !== 'intel') {
+        switchView('intel', false);
+        return true;
+      }
+      return false;
+    };
     navBtns.forEach(b => b.addEventListener('click', () => switchView(b.dataset.view)));
     document.querySelectorAll('[data-view-jump]').forEach(b => b.addEventListener('click', () => switchView(b.dataset.viewJump)));
 
     document.getElementById('themeToggle').addEventListener('click', () => {
       state.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = state.theme;
+      syncAndroidTheme(state.theme);
       saveState();
     });
     window.addEventListener('keydown', (e) => {
@@ -202,12 +280,25 @@
     }
 
     function updateEnvStatus(localSrv) {
+      if (window.LocalBoxAndroid) {
+        let exportDir = 'Download/LocalBox/';
+        if (typeof window.LocalBoxAndroid.getExportDirLabel === 'function') {
+          try { exportDir = window.LocalBoxAndroid.getExportDirLabel() || exportDir; } catch {}
+        }
+        document.getElementById('envStatus').textContent = [
+          '运行形态: Android 独立离线 APK',
+          '安全上下文: HTTPS 离线容器 (AES-256-GCM 可用)',
+          `导出路径: ${exportDir}`,
+          '离线依赖包: 已内置 (pdf-lib / jsQR)'
+        ].join(' | ');
+        return;
+      }
       const secure = window.isSecureContext;
       const swOk = secure && ('serviceWorker' in navigator);
       const parts = [
         `协议上下文: ${secure ? '安全上下文 (HTTPS / localhost)' : '非安全局域网 HTTP（SHA-256/UUID/复制/QR 均已纯 JS 兼容）'}`,
         `PWA 离线安装: ${swOk ? '可用' : '需 GitHub Pages (HTTPS) 或 localhost 才支持'}`,
-        `后端服务: ${localSrv ? (localSrv.lan_mode ? '已连接 (局域网 PIN 保护)' : '已连接 (本机安全模式)') : '静态托管模式'}`,
+        `运行形态: ${localSrv ? (localSrv.lan_mode ? '本地服务 (局域网 PIN 保护)' : '本地服务 (本机安全模式)') : '静态托管 / PWA 模式'}`,
         `SearXNG: ${localSrv?.searxng_configured ? '已配置' : '未配置 (可选)'}`,
         `本地 OCR: ${localSrv ? (localSrv.ocr_available ? '已安装就绪' : '未安装 (可选)') : '需本地服务模式'}`,
         `离线依赖包: ${localSrv ? (localSrv.vendor_ready ? '已就绪 (可完全断网)' : '未下载 (可运行 fetch_vendor.py)') : '按需加载'}`
@@ -215,6 +306,32 @@
       document.getElementById('envStatus').textContent = parts.join(' | ');
     }
     updateEnvStatus(null);
+
+    if (window.LocalBoxAndroid) {
+      document.getElementById('openCmdBtn').textContent = '快捷工具';
+      document.getElementById('shareOfflineNotice').style.display = 'none';
+      document.getElementById('apkLanLaunchCard').style.display = 'block';
+      const apkLanIn = document.getElementById('apkLanUrlIn');
+      const apkLanSt = document.getElementById('apkLanStatus');
+      const APK_LAN_KEY = 'localbox_apk_lan_url';
+      apkLanIn.value = localStorage.getItem(APK_LAN_KEY) || '';
+      document.getElementById('apkLanOpenBtn').addEventListener('click', () => {
+        const raw = apkLanIn.value.trim();
+        if (!raw) { apkLanSt.textContent = '请先输入电脑终端显示的局域网地址，例如 http://192.168.1.10:8080'; return; }
+        const normalized = /^https?:\/\//i.test(raw) ? raw : ('http://' + raw);
+        const safe = safeUrl(normalized);
+        if (!safe || safe === '#') { apkLanSt.textContent = '地址格式无效，请输入合法的 http:// 或 https:// 地址。'; return; }
+        localStorage.setItem(APK_LAN_KEY, safe);
+        apkLanSt.textContent = `正在调用系统浏览器打开 ${safe} ...`;
+        openExternalUrl(safe);
+      });
+      ['docs', 'fdroid'].forEach(v => {
+        const chk = document.querySelector(`.eng-chk[value="${v}"]`);
+        if (chk) chk.checked = false;
+      });
+      document.getElementById('ocrStatus').textContent = '当前为安卓独立离线 APK；本地 RapidOCR 需在电脑运行 start.bat，或用系统浏览器打开电脑局域网地址使用。';
+      document.getElementById('pdfStatus').textContent = '离线 pdf-lib 已内置于 APK，无需联网即可合并/编辑 PDF。';
+    }
 
     const triggerBtn = document.getElementById('triggerCollectBtn');
     const banner = document.getElementById('collectBanner');
@@ -244,7 +361,7 @@
         }
       } catch {}
     }
-    detectLocalServer();
+    if (!window.LocalBoxAndroid) detectLocalServer();
 
     let bannerHideTimer = null;
     triggerBtn.addEventListener('click', async () => {
@@ -327,11 +444,62 @@
     // === 情报流 ===
     let intelItems = [];
     let currentFiltered = [];
+    const REMOTE_BRIEFS_KEY = 'localbox_remote_briefs_url';
+    const CACHED_BRIEFS_KEY = 'localbox_cached_remote_briefs';
+    const remoteBriefsIn = document.getElementById('remoteBriefsIn');
+    remoteBriefsIn.value = localStorage.getItem(REMOTE_BRIEFS_KEY) || '';
+    document.getElementById('saveRemoteBriefsBtn').addEventListener('click', () => {
+      const raw = remoteBriefsIn.value.trim();
+      const st = document.getElementById('remoteBriefsStatus');
+      if (raw) {
+        try {
+          const parsed = new URL(raw);
+          if (window.LocalBoxAndroid) {
+            if (parsed.protocol !== 'https:') {
+              st.textContent = '安卓离线 APK 仅支持 https:// 远程同步地址（如 GitHub Pages）。';
+              return;
+            }
+          } else if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+            throw new Error('protocol');
+          }
+        } catch {
+          st.textContent = '请输入合法的 http:// 或 https:// 地址。';
+          return;
+        }
+      }
+      if (raw) localStorage.setItem(REMOTE_BRIEFS_KEY, raw);
+      else localStorage.removeItem(REMOTE_BRIEFS_KEY);
+      st.textContent = raw ? '已保存远程地址，正在刷新情报...' : '已清空远程地址，改回读取本地数据。';
+      loadIntel();
+    });
+
     async function loadIntel() {
       try {
-        const res = await fetch('./data/briefs.json', { cache: 'no-cache' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const data = await res.json();
+        const remoteUrl = (localStorage.getItem(REMOTE_BRIEFS_KEY) || '').trim();
+        let data = null;
+        if (remoteUrl) {
+          try {
+            const rr = await fetch(remoteUrl, { cache: 'no-cache' });
+            if (rr.ok) {
+              data = await rr.json();
+              try { localStorage.setItem(CACHED_BRIEFS_KEY, JSON.stringify(data)); } catch {}
+              document.getElementById('remoteBriefsStatus').textContent = '已从远程地址同步最新情报。';
+            }
+          } catch {
+            try {
+              const cached = JSON.parse(localStorage.getItem(CACHED_BRIEFS_KEY) || 'null');
+              if (cached && Array.isArray(cached.items)) {
+                data = cached;
+                document.getElementById('remoteBriefsStatus').textContent = '离线模式：已加载上次同步的本地缓存快照。';
+              }
+            } catch {}
+          }
+        }
+        if (!data) {
+          const res = await fetch('./data/briefs.json', { cache: 'no-cache' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          data = await res.json();
+        }
         intelItems = Array.isArray(data.items) ? data.items.map(i => ({ ...i, category: i.category || '未分类' })) : [];
         const updated = data.updated_at ? new Date(data.updated_at).toLocaleString() : '--';
         document.getElementById('intelMeta').textContent = `${intelItems.length}/${data.db_total ?? intelItems.length} 条 · ${updated}`;
@@ -408,8 +576,16 @@
       } else if (action === 'read') {
         state.read = state.read.includes(id) ? state.read.filter(x => x !== id) : [...state.read, id];
         saveState(); renderIntel();
-      } else if (action === 'open' && !state.read.includes(id)) {
-        state.read.push(id); saveState(); renderIntel();
+      } else if (action === 'open') {
+        if (window.LocalBoxAndroid) {
+          e.preventDefault();
+          openExternalUrl(el.getAttribute('href'));
+        }
+        if (!state.read.includes(id)) {
+          state.read.push(id); saveState();
+          el.closest('.card')?.classList.add('is-read');
+          setTimeout(renderIntel, 0);
+        }
       }
     });
     document.getElementById('markAllReadBtn').addEventListener('click', () => {
@@ -444,7 +620,7 @@
       btn.addEventListener('click', () => {
         const q = document.getElementById('metaQuery').value.trim();
         if (!q) { document.getElementById('searchStatus').textContent = '请先输入搜索词。'; return; }
-        window.open(JUMP_URLS[btn.dataset.jump](q), '_blank', 'noopener,noreferrer');
+        openExternalUrl(JUMP_URLS[btn.dataset.jump](q));
       });
     });
 
@@ -576,6 +752,13 @@
     }
     document.getElementById('metaSearchBtn').addEventListener('click', () => runMetaSearch(0));
     document.getElementById('metaQuery').addEventListener('keydown', (e) => { if (e.key === 'Enter') runMetaSearch(0); });
+    document.getElementById('searchResults').addEventListener('click', (e) => {
+      if (!window.LocalBoxAndroid) return;
+      const a = e.target.closest('a[href]');
+      if (!a) return;
+      e.preventDefault();
+      openExternalUrl(a.getAttribute('href'));
+    });
 
     // === 局域网快传 & 共享剪贴板 ===
     async function loadClipboard() {
@@ -754,8 +937,9 @@
             img.onerror = () => done(reject, new Error('图片损坏或无法解码'));
             img.src = srcUrl;
           });
-          downloadBlob(blob, file.name.replace(/\.[^.]+$/, '') + '.' + ext);
-          if (selectedImages.length > 1) await new Promise(res => setTimeout(res, 100));
+          const saved = await downloadBlob(blob, file.name.replace(/\.[^.]+$/, '') + '.' + ext);
+          if (!saved) throw new Error('保存文件失败，请检查存储空间');
+          if (selectedImages.length > 1 && !window.LocalBoxAndroid) await new Promise(res => setTimeout(res, 100));
           const ratio = ((1 - blob.size / Math.max(1, file.size)) * 100).toFixed(1);
           logs.push(`[OK] ${file.name}: ${(file.size/1024).toFixed(1)}KB -> ${(blob.size/1024).toFixed(1)}KB (省 ${ratio}%)`);
         } catch (err) { logs.push(`[失败] ${file.name}: ${err.message}`); }
@@ -908,7 +1092,7 @@
           pages.forEach(p => merged.addPage(p));
         }
         const bytes = await merged.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'merged.pdf');
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'merged.pdf')) throw new Error('保存文件失败');
         status.textContent = `合并完成：${pdfQueue.length} 个文件，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '合并失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -929,7 +1113,7 @@
         const outDoc = await PDFLib.PDFDocument.create();
         (await outDoc.copyPages(srcDoc, indices)).forEach(p => outDoc.addPage(p));
         const bytes = await outDoc.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-extracted.pdf');
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-extracted.pdf')) throw new Error('保存文件失败');
         status.textContent = `提取完成：${indices.length} / ${total} 页，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '提取失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -955,7 +1139,7 @@
           outDoc.addPage(p);
         });
         const bytes = await outDoc.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-edited.pdf');
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-edited.pdf')) throw new Error('保存文件失败');
         status.textContent = `处理完成：保留 ${keepIdx.length}/${total} 页，旋转 ${deg}°，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '处理失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1271,9 +1455,9 @@
     });
 
     // === 备份与导入 ===
-    document.getElementById('exportCfgBtn').addEventListener('click', () => {
-      downloadBlob(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), 'localbox-backup.json');
-      document.getElementById('cfgStatus').textContent = '已导出 localbox-backup.json';
+    document.getElementById('exportCfgBtn').addEventListener('click', async () => {
+      const ok = await downloadBlob(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), 'localbox-backup.json');
+      document.getElementById('cfgStatus').textContent = ok ? '已导出 localbox-backup.json' : '导出失败，请检查存储空间';
     });
     document.getElementById('importCfgInput').addEventListener('change', async (e) => {
       const file = e.target.files[0];
@@ -1285,6 +1469,7 @@
         state = sanitizeState(imported);
         saveState();
         document.documentElement.dataset.theme = state.theme;
+        syncAndroidTheme(state.theme);
         renderIntel();
         document.getElementById('cfgStatus').textContent = '导入成功，状态已恢复。';
       } catch (err) { document.getElementById('cfgStatus').textContent = '导入失败: ' + err.message; }
@@ -1439,10 +1624,10 @@
       const out = document.createElement('canvas');
       out.width = r.w; out.height = r.h;
       out.getContext('2d').drawImage(cropBaseCanvas, r.x, r.y, r.w, r.h, 0, 0, r.w, r.h);
-      out.toBlob(b => {
+      out.toBlob(async b => {
         if (b) {
-          downloadBlob(b, cropFileName);
-          document.getElementById('cropStatus').textContent = `已导出 ${r.w} x ${r.h} 无 EXIF 图片。`;
+          const ok = await downloadBlob(b, cropFileName);
+          document.getElementById('cropStatus').textContent = ok ? `已导出 ${r.w} x ${r.h} 无 EXIF 图片。` : '保存失败，请检查存储空间';
         } else {
           document.getElementById('cropStatus').textContent = '导出失败：画布尺寸超出限制';
         }
@@ -1566,7 +1751,7 @@
           doc.setKeywords([]); doc.setProducer(''); doc.setCreator('');
         }
         const bytes = await doc.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-protected.pdf');
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-protected.pdf')) throw new Error('保存文件失败');
         st.textContent = `处理完成：共 ${total} 页，${(bytes.length / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '处理失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1610,7 +1795,7 @@
           }
         }
         const bytes = await outDoc.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + `-${nup}up.pdf`);
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + `-${nup}up.pdf`)) throw new Error('保存文件失败');
         st.textContent = `拼版完成：原 ${embedded.length} 页 -> ${outDoc.getPageCount()} 张 (${(bytes.length/1024).toFixed(1)} KB)`;
       } catch (e) { st.textContent = '拼版失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1816,7 +2001,7 @@
           }
         }
         const bytes = await doc.save();
-        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'images-merged.pdf');
+        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'images-merged.pdf')) throw new Error('保存文件失败');
         st.textContent = `合成完成：共 ${img2PdfQueue.length} 页，${(bytes.length / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '合成失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1858,7 +2043,7 @@
           imgs.forEach((im, idx) => { ctx.drawImage(im, x, 0, widths[idx], targetH); x += widths[idx]; });
         }
         const blob = await new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('图片尺寸过大超出浏览器画布限制')), 'image/png'));
-        downloadBlob(blob, 'stitched.png');
+        if (!await downloadBlob(blob, 'stitched.png')) throw new Error('保存文件失败');
         st.textContent = `拼接完成：${c.width}x${c.height}，${(blob.size / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '拼接失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1886,8 +2071,8 @@
             c.getContext('2d').drawImage(img, col * tw, r * th, tw, th, 0, 0, tw, th);
             const blob = await new Promise(res => c.toBlob(res, 'image/png'));
             if (blob) {
-              downloadBlob(blob, `${stem}_${r + 1}x${col + 1}.png`);
-              await new Promise(res => setTimeout(res, 120));
+              if (!await downloadBlob(blob, `${stem}_${r + 1}x${col + 1}.png`)) throw new Error(`第 ${idx} 张保存失败`);
+              if (!window.LocalBoxAndroid) await new Promise(res => setTimeout(res, 120));
             }
           }
         }
@@ -2051,7 +2236,8 @@
       st.textContent = '正在本地派生密钥并加密...';
       try {
         const enc = await aesEncryptBytes(new Uint8Array(await f.arrayBuffer()), pwd);
-        downloadBlob(new Blob([enc], { type: 'application/octet-stream' }), f.name + '.lbenc');
+        st.textContent = '正在导出加密文件...';
+        if (!await downloadBlob(new Blob([enc], { type: 'application/octet-stream' }), f.name + '.lbenc')) throw new Error('保存加密文件失败，请检查存储空间');
         st.textContent = `加密完成：已导出 ${f.name}.lbenc (${(enc.length / 1024).toFixed(1)} KB)`;
       } catch (err) { st.textContent = err.message; }
       finally { btn.disabled = false; }
@@ -2068,7 +2254,8 @@
       try {
         const plain = await aesDecryptBytes(new Uint8Array(await f.arrayBuffer()), pwd);
         const outName = f.name.endsWith('.lbenc') ? f.name.slice(0, -6) : ('decrypted_' + f.name);
-        downloadBlob(new Blob([plain], { type: 'application/octet-stream' }), outName);
+        st.textContent = '正在导出解密文件...';
+        if (!await downloadBlob(new Blob([plain], { type: 'application/octet-stream' }), outName)) throw new Error('保存解密文件失败，请检查存储空间');
         st.textContent = `解密成功：已还原 ${outName} (${(plain.length / 1024).toFixed(1)} KB)`;
       } catch (err) { st.textContent = err.message; }
       finally { btn.disabled = false; }
@@ -2111,7 +2298,7 @@
       setTimeout(() => { e.target.textContent = '复制结果'; }, 1200);
     });
 
-    if (window.isSecureContext && 'serviceWorker' in navigator) {
+    if (!window.LocalBoxAndroid && window.isSecureContext && 'serviceWorker' in navigator) {
       navigator.serviceWorker.register('./sw.js').then(() => {
         navigator.serviceWorker.ready.then((reg) => {
           if (navigator.onLine && reg.active) {
