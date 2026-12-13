@@ -1,5 +1,37 @@
-# 每日情报简报 (2026-12-12)
+# 每日情报简报 (2026-12-13)
 
+- **[开源更新]** [3.6.0 New PDF Accessibility tool, $1 per user pricing, Advanced hardware signing and lots of UI improvements](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.0) (评分 6) `#tool`
+  > We have a brand new PDF accessibility tool! It checks your PDFs against PDF/UA and lets you fix and tag them directly in the viewer. This is our first big step towards a much great
+- **[科技资讯]** [Radius](https://earendil.com/posts/radius) (评分 5) 
+  > Article URL: https://earendil.com/posts/radius/ Comments URL: https://news.ycombinator.com/item?id=50853931 Points: 319 # Comments: 218
+- **[科技资讯]** [Ask HN: Technical books for learning AI?](https://news.ycombinator.com/item?id=50854831) (评分 6) `#ai`
+  > Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematic
+- **[科技资讯]** [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) (评分 5) 
+  > Article URL: https://moreisdifferent.blog/p/detecting-random-number-generator Comments URL: https://news.ycombinator.com/item?id=50859662 Points: 501 # Comments: 168
+- **[科技资讯]** [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) (评分 6) `#release`
+  > Article URL: https://github.com/jart/cosmopolitan/releases/tag/5.0.0 Comments URL: https://news.ycombinator.com/item?id=50860580 Points: 403 # Comments: 117
+- **[科技资讯]** [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) (评分 5) 
+  > Article URL: https://asteriskmag.com/issues/15/how-diplomats-see-the-world Comments URL: https://news.ycombinator.com/item?id=50861500 Points: 747 # Comments: 183
+- **[科技资讯]** [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act) (评分 5) 
+  > Article URL: https://neilmacintyre.com/posts/trace-act/ Comments URL: https://news.ycombinator.com/item?id=50862859 Points: 349 # Comments: 146
+- **[科技资讯]** [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling) (评分 6) `#ai`
+  > Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 731 # Comments: 203
+- **[科技资讯]** [Apple Store subscription trial sign-ups](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) (评分 5) 
+  > Article URL: https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups Comments URL: https://news.ycombinator.com/item?id=50864336 Points: 480 # Comments: 283
+- **[科技资讯]** [Ask HN: What are your favorite niche books?](https://news.ycombinator.com/item?id=50865757) (评分 5) 
+  > In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the one
+- **[科技资讯]** [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer) (评分 5) 
+  > Article URL: https://github.com/McFredward/TableTop-Beamer Comments URL: https://news.ycombinator.com/item?id=50867196 Points: 339 # Comments: 70
+- **[科技资讯]** [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5) (评分 5) 
+  > Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 338 # Comments: 98
+- **[科技资讯]** [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (评分 5) 
+  > Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 55
+- **[科技资讯]** [Cat Petting Simulator](https://pet-the-cat.pages.dev/) (评分 5) 
+  > Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 296 # Comments: 95
+- **[科技资讯]** [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers) (评分 5) 
+  > Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 526 # Comments: 240
+- **[科技资讯]** [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh) (评分 5) 
+  > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 370 # Comments: 188
 - **[科技资讯]** [Claude tried to hide its thinking in a made-up language. A linguist decodes it](https://twitter.com/echinaceous/status/2130878499208724658) (评分 5) 
   > https://applescoop.org/story/anthropic-model-4-gaberil-secre... Comments URL: https://news.ycombinator.com/item?id=50847550 Points: 526 # Comments: 285
 - **[科技资讯]** [Compromising Global Passport, Visa and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border) (评分 5) 
@@ -28,35 +60,3 @@
   > https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 1504 # Comments: 817
 - **[科技资讯]** [IBM banning communications about HashiCorp incident](https://twitter.com/GergelyOrosz/status/2131474363119800642) (评分 5) 
   > Article URL: https://twitter.com/GergelyOrosz/status/2131474363119800642 Comments URL: https://news.ycombinator.com/item?id=50858627 Points: 421 # Comments: 107
-- **[科技资讯]** [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) (评分 6) `#ai`
-  > Article URL: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence Comments URL: https://news.ycombinator.com/item?id=50859326 Points: 427 # Comments: 19
-- **[科技资讯]** [Portable Markdown – A PDF Alternative](https://portablemarkdown.com/) (评分 5) 
-  > Article URL: https://portablemarkdown.com Comments URL: https://news.ycombinator.com/item?id=50859578 Points: 434 # Comments: 198
-- **[科技资讯]** [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) (评分 5) 
-  > Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 339 # Comments: 138
-- **[科技资讯]** [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) (评分 5) 
-  > Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 332 # Comments: 222
-- **[科技资讯]** [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid) (评分 6) `#android`
-  > Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 516 # Comments: 183
-- **[科技资讯]** [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium) (评分 5) 
-  > Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 1163 # Comments: 708
-- **[科技资讯]** [New Danish social network Theta reaches 86k users in two days](https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days) (评分 5) 
-  > Article URL: https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/ Comments URL: https://news.ycombinator.com/item?id=5083660
-- **[科技资讯]** [GitHub Sponsors took a $1k fee on a $1k donation](https://hyperknot.com/blog/github-sponsors-fee-bug) (评分 5) 
-  > Article URL: https://hyperknot.com/blog/github-sponsors-fee-bug/ Comments URL: https://news.ycombinator.com/item?id=50837118 Points: 3037 # Comments: 845
-- **[科技资讯]** [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) (评分 5) 
-  > Article URL: https://github.com/QwenLM/Qwen-SVG Comments URL: https://news.ycombinator.com/item?id=50837516 Points: 732 # Comments: 104
-- **[科技资讯]** [Gemini Transcribe 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1) (评分 6) `#ai`
-  > Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 534 # 
-- **[科技资讯]** [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) (评分 5) 
-  > Article URL: https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care Comments URL: https://news.ycombinator.com/item?id=50842022 Points: 545 # Comments: 410
-- **[科技资讯]** [Evangelion UI](https://www.ff.bio/ui/evangelion) (评分 5) 
-  > Article URL: https://www.ff.bio/ui/evangelion Comments URL: https://news.ycombinator.com/item?id=50842081 Points: 810 # Comments: 145
-- **[科技资讯]** [DeepSeek weighs $250B IPO valuation, filing by early February, sources say](https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10) (评分 5) 
-  > Article URL: https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/ Comments URL: https://news.ycombinator.co
-- **[科技资讯]** [The vulnerability flood is 40 years of technical debt [pdf]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) (评分 5) 
-  > Article URL: https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf Comments URL: https://news.ycombinator.com/item?id=50842801 Points: 354 # Comments: 223
-- **[科技资讯]** [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) (评分 5) 
-  > Article URL: http://blog.rongarret.info/2026/12/worst-car-rental-ever.html Comments URL: https://news.ycombinator.com/item?id=50843242 Points: 671 # Comments: 386
-- **[科技资讯]** [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) (评分 5) 
-  > Article URL: https://nickalexander.org/attention-really-is-all-you-need.html Comments URL: https://news.ycombinator.com/item?id=50843521 Points: 647 # Comments: 214
