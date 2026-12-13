@@ -1,5 +1,5 @@
 """
-LocalBox v6.9.3 本地文档与笔记全文检索引擎（纯 Python 标准库 + SQLite FTS5）：
+LocalBox v8.1 本地文档与笔记全文检索引擎（纯 Python 标准库 + SQLite FTS5）：
 - 支持通过 .env 的 LOCAL_DOCS_DIRS 配置多个本地目录（分号 ; 分隔）
 - 未配置时默认索引项目自身文档（README.md、config/、data/latest_brief.md）确保开箱可用
 - 增量扫描（mtime + size 比对），自动跳过 .git / .venv / node_modules / 二进制与超大文件
@@ -27,36 +27,6 @@ MAX_FILE_BYTES = 1024 * 1024  # 单文件最大索引 1 MB
 MAX_INDEX_FILES = 5000
 
 _INDEX_LOCK = threading.Lock()
-_BUILD_STATE_LOCK = threading.Lock()
-_BUILD_STATE: dict = {"running": False, "initial": False, "processed": 0, "error": ""}
-
-
-class DocsIndexingError(RuntimeError):
-    """本地文档索引正在后台首次构建中，供上层区分“建库中(202)”与真实错误"""
-
-    code = "indexing"
-
-    def __init__(self, processed: int = 0, message: str | None = None):
-        self.processed = max(0, int(processed))
-        if message is None:
-            if self.processed > 0:
-                message = f"本地文档正在后台首次建库（已扫描 {self.processed} 个文件），请数秒后重试"
-            else:
-                message = "本地文档正在后台首次建库，请数秒后重试"
-        super().__init__(message)
-
-
-def get_docs_index_status() -> dict:
-    with _BUILD_STATE_LOCK:
-        running = bool(_BUILD_STATE["running"])
-        processed = int(_BUILD_STATE["processed"])
-        error = str(_BUILD_STATE["error"])
-    return {
-        "indexing": running,
-        "processed": processed,
-        "ready": DOCS_DB_PATH.exists() and not running,
-        "error": error,
-    }
 
 
 def get_configured_doc_roots() -> list[Path]:
@@ -78,6 +48,9 @@ def get_configured_doc_roots() -> list[Path]:
             cand = (ROOT_DIR / rel).resolve()
             if cand.exists():
                 roots.append(cand)
+    clips_dir = (ROOT_DIR / "data" / "clips").resolve()
+    if clips_dir.is_dir() and clips_dir not in roots:
+        roots.append(clips_dir)
     return roots
 
 
@@ -188,12 +161,6 @@ def rebuild_docs_index() -> dict:
     skipped = 0
 
     with _INDEX_LOCK:
-        is_initial_build = not DOCS_DB_PATH.exists()
-        with _BUILD_STATE_LOCK:
-            _BUILD_STATE["running"] = True
-            _BUILD_STATE["initial"] = is_initial_build
-            _BUILD_STATE["processed"] = 0
-            _BUILD_STATE["error"] = ""
         conn, fts_ok = _init_docs_db()
         try:
             existing = {
@@ -201,13 +168,8 @@ def rebuild_docs_index() -> dict:
                 for row in conn.execute("SELECT path, mtime, size FROM docs").fetchall()
             }
             alive_paths: set[str] = set()
-            processed = 0
 
             for fp in _iter_doc_files(roots):
-                processed += 1
-                if processed == 1 or processed % 8 == 0:
-                    with _BUILD_STATE_LOCK:
-                        _BUILD_STATE["processed"] = processed
                 try:
                     st = fp.stat()
                 except OSError:
@@ -256,17 +218,8 @@ def rebuild_docs_index() -> dict:
 
             conn.commit()
             total = conn.execute("SELECT COUNT(*) FROM docs").fetchone()[0]
-            with _BUILD_STATE_LOCK:
-                _BUILD_STATE["processed"] = processed
-        except Exception as exc:
-            with _BUILD_STATE_LOCK:
-                _BUILD_STATE["error"] = str(exc)
-            raise
         finally:
             conn.close()
-            with _BUILD_STATE_LOCK:
-                _BUILD_STATE["running"] = False
-                _BUILD_STATE["initial"] = False
 
     return {
         "ok": True,
@@ -301,20 +254,14 @@ _BG_BUILD_EVENT: threading.Event | None = None
 _BG_BUILD_LOCK = threading.Lock()
 
 
-def _ensure_index_with_timeout(wait_sec: float = 3.0) -> None:
-    """首次检索时按需触发后台建库：限时等待完成，超时抛出 DocsIndexingError 携带实时扫描进度"""
+def _ensure_index_with_timeout(wait_sec: float = 2.5) -> bool:
+    """首次检索时按需触发后台建库：真正等待建库完成，避免半成品 DB 被提前误查"""
     global _BG_BUILD_EVENT
-    evt: threading.Event | None = None
     with _BG_BUILD_LOCK:
         if _BG_BUILD_EVENT is not None and not _BG_BUILD_EVENT.is_set():
             evt = _BG_BUILD_EVENT
         elif DOCS_DB_PATH.exists():
-            with _BUILD_STATE_LOCK:
-                initial_building = bool(_BUILD_STATE["running"] and _BUILD_STATE["initial"])
-                processed = int(_BUILD_STATE["processed"])
-            if not initial_building:
-                return
-            raise DocsIndexingError(processed=processed)
+            return True
         else:
             evt = threading.Event()
             _BG_BUILD_EVENT = evt
@@ -322,30 +269,21 @@ def _ensure_index_with_timeout(wait_sec: float = 3.0) -> None:
             def _bg():
                 try:
                     rebuild_docs_index()
-                except Exception:
-                    pass
                 finally:
                     evt.set()
 
             threading.Thread(target=_bg, name="localbox-docs-init", daemon=True).start()
-
     finished = evt.wait(timeout=wait_sec)
-    if not finished:
-        with _BUILD_STATE_LOCK:
-            processed = int(_BUILD_STATE["processed"])
-        raise DocsIndexingError(processed=processed)
-    if not DOCS_DB_PATH.exists():
-        with _BUILD_STATE_LOCK:
-            err = str(_BUILD_STATE["error"])
-        raise RuntimeError(f"本地文档索引建立失败: {err or '未知错误'}")
+    return finished and DOCS_DB_PATH.exists()
 
 
-def search_local_docs(query: str, limit: int = 20, wait_sec: float = 3.0) -> list[dict]:
+def search_local_docs(query: str, limit: int = 20) -> list[dict]:
     """全文检索本地文档；首次检索若索引不存在则在后台构建（限时等待避免大目录卡死）"""
     q = (query or "").strip()
     if not q:
         return []
-    _ensure_index_with_timeout(wait_sec)
+    if not _ensure_index_with_timeout(2.5):
+        raise RuntimeError("正在后台首次建立本地文档索引，请数秒后重新搜索")
 
     tokens = [t.strip() for t in q.split() if t.strip()][:6]
     if not tokens:

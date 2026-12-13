@@ -270,7 +270,10 @@ def prune_old_items(conn: sqlite3.Connection, max_keep: int = 2000) -> int:
     )
     conn.commit()
     if cur.rowcount > 0:
-        conn.execute("VACUUM;")
+        try:
+            conn.execute("VACUUM;")
+        except sqlite3.OperationalError:
+            pass
     return cur.rowcount
 
 

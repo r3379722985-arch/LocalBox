@@ -97,24 +97,16 @@ def _request_with_retry(
     raise last_exc
 
 
-def _httpx_client(timeout: float, follow_redirects: bool = True) -> httpx.Client:
-    proxy = os.getenv("OUTBOUND_PROXY", "").strip()
-    kwargs: dict = {"timeout": timeout, "follow_redirects": follow_redirects}
-    if proxy:
-        kwargs["proxy"] = proxy
-    return httpx.Client(**kwargs)
-
-
 def fetch_l1_rss(source: dict, retries: int = 2, cache: dict | None = None) -> list[dict]:
     """L1 轻采集：支持 ETag / Last-Modified 条件请求，304 时瞬间跳过"""
-    headers = {"User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)"}
+    headers = {"User-Agent": "LocalBox-Intel/8.1 (+https://github.com)"}
     if cache:
         if cache.get("etag"):
             headers["If-None-Match"] = cache["etag"]
         if cache.get("last_modified"):
             headers["If-Modified-Since"] = cache["last_modified"]
 
-    with _httpx_client(timeout=15.0, follow_redirects=True) as client:
+    with httpx.Client(timeout=15.0, follow_redirects=True) as client:
         resp = _request_with_retry(
             client, "GET", source["url"], retries=retries, allow_304=True, headers=headers
         )
@@ -132,7 +124,8 @@ def fetch_l1_rss(source: dict, retries: int = 2, cache: dict | None = None) -> l
     max_items = int(source.get("max_items", 25))
     items: list[dict] = []
     for entry in feed.entries[:max_items]:
-        url = normalize_url(entry.get("link", ""))
+        raw_link = (entry.get("link") or "").strip()
+        url = normalize_url(urljoin(source["url"], raw_link)) if raw_link else ""
         title = re.sub(r"\s+", " ", html.unescape(entry.get("title") or "")).strip()
         if not url or not title:
             continue
@@ -157,13 +150,13 @@ def fetch_l1_rss(source: dict, retries: int = 2, cache: dict | None = None) -> l
 def fetch_l1_json_api(source: dict, retries: int = 2) -> list[dict]:
     """L1 扩展：通用公开 JSON API 采集器"""
     headers = {
-        "User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)",
+        "User-Agent": "LocalBox-Intel/8.1 (+https://github.com)",
         "Accept": "application/json",
     }
     if isinstance(source.get("headers"), dict):
         headers.update({str(k): str(v) for k, v in source["headers"].items()})
 
-    with _httpx_client(timeout=15.0, follow_redirects=True) as client:
+    with httpx.Client(timeout=15.0, follow_redirects=True) as client:
         resp = _request_with_retry(client, "GET", source["url"], retries=retries, headers=headers)
     data = resp.json()
     raw_list = _extract_path(data, source.get("items_path", ""))
@@ -205,7 +198,7 @@ def fetch_l2_dynamic(source: dict, retries: int = 2) -> list[dict]:
     target_url = normalize_url(source["url"])
     firecrawl_key = os.getenv("FIRECRAWL_API_KEY", "").strip()
 
-    with _httpx_client(timeout=30.0, follow_redirects=True) as client:
+    with httpx.Client(timeout=30.0, follow_redirects=True) as client:
         if firecrawl_key:
             resp = _request_with_retry(
                 client,
@@ -243,8 +236,8 @@ def fetch_l2_dynamic(source: dict, retries: int = 2) -> list[dict]:
 def fetch_diff_monitor(source: dict, retries: int = 2, cache: dict | None = None) -> list[dict]:
     """网页变动盯盘：仅当页面提取正文哈希相对上次发生变化时，才产出一条变动简报"""
     target_url = normalize_url(source["url"])
-    headers = {"User-Agent": "LocalBox-Intel/6.9.3 (+https://github.com)"}
-    with _httpx_client(timeout=20.0, follow_redirects=True) as client:
+    headers = {"User-Agent": "LocalBox-Intel/8.1 (+https://github.com)"}
+    with httpx.Client(timeout=20.0, follow_redirects=True) as client:
         resp = _request_with_retry(client, "GET", target_url, retries=retries, headers=headers)
 
     raw_html = resp.text

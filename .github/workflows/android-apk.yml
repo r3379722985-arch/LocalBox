@@ -24,7 +24,7 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Fetch offline vendor libs (pdf-lib & jsQR)
+      - name: Fetch offline vendor libs (pdf-lib, pdf.js & jsQR)
         run: python -X utf8 pipeline/fetch_vendor.py
 
       - name: Sync public assets into Android project
@@ -42,19 +42,6 @@ jobs:
         with:
           gradle-version: "8.7"
 
-      - name: Cache debug keystore for consistent unsigned CI upgrades
-        uses: actions/cache@v4
-        with:
-          path: ~/.android/debug.keystore
-          key: localbox-ci-debug-keystore-v1
-
-      - name: Accept Android SDK licenses
-        run: |
-          SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
-          if [ -n "$SDK_ROOT" ] && [ -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
-            yes | "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" --licenses >/dev/null || true
-          fi
-
       - name: Build APK
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -62,15 +49,12 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
         run: |
-          set -euo pipefail
           cd android
           if [ -n "$ANDROID_KEYSTORE_BASE64" ] && [ -n "$ANDROID_KEYSTORE_PASS" ] && [ -n "$ANDROID_KEY_ALIAS" ] && [ -n "$ANDROID_KEY_PASS" ]; then
-            trap 'rm -f app/release.jks' EXIT
             printf '%s' "$ANDROID_KEYSTORE_BASE64" | tr -d '\r\n ' | base64 -d > app/release.jks
             gradle assembleRelease --no-daemon
             cp app/build/outputs/apk/release/app-release.apk ../LocalBox-android.apk
           else
-            echo "::warning::未配置 ANDROID_KEYSTORE_* Secrets，本次构建 Debug 签名包；虽已启用缓存保持近期覆盖安装兼容，但缓存 7 天无访问会失效，长期覆盖升级建议按 README 配置正式签名 Secret。"
             gradle assembleDebug --no-daemon
             cp app/build/outputs/apk/debug/app-debug.apk ../LocalBox-android.apk
           fi
@@ -88,5 +72,5 @@ jobs:
         run: |
           gh release create "${GITHUB_REF_NAME}" LocalBox-android.apk \
             --title "LocalBox ${GITHUB_REF_NAME}" \
-            --notes "LocalBox Android 离线 APK 自动构建产物（已内置 pdf-lib 与 jsQR，HTTPS 安全上下文完整支持 AES-256-GCM 加密箱）。" \
+            --notes "LocalBox Android 离线 APK 自动构建产物（已内置 pdf-lib、pdf.js、jsQR 与端侧离线 ML Kit 中英文 OCR，支持系统分享菜单直达，HTTPS 安全上下文完整支持 AES-256-GCM 加密箱）。" \
             || gh release upload "${GITHUB_REF_NAME}" LocalBox-android.apk --clobber

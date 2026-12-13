@@ -10,55 +10,44 @@
         return (u.protocol === 'http:' || u.protocol === 'https:') ? u.href : '#';
       } catch { return '#'; }
     }
-    function openExternalUrl(url) {
-      const safe = safeUrl(url);
-      if (!safe || safe === '#') return;
-      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.openExternal === 'function') {
-        window.LocalBoxAndroid.openExternal(safe);
-      } else {
-        window.open(safe, '_blank', 'noopener,noreferrer');
-      }
-    }
-    let androidSaveChain = Promise.resolve();
     function downloadBlob(blob, filename) {
       if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.beginSave === 'function') {
-        const task = androidSaveChain.then(async () => {
+        if (typeof offerRelay === 'function' && blob && blob.size > 0 && !/^localbox-(backup|intel)/i.test(filename || '')) {
+          offerRelay(blob, filename || 'output.bin');
+        }
+        (async () => {
           let saveId = '';
           try {
             saveId = window.LocalBoxAndroid.beginSave(filename, blob.type || 'application/octet-stream');
-            if (!saveId) return false;
+            if (!saveId) return;
             const bytes = new Uint8Array(await blob.arrayBuffer());
             const CHUNK = 48 * 1024;
-            let chunkCount = 0;
             for (let off = 0; off < bytes.length; off += CHUNK) {
               const slice = bytes.subarray(off, Math.min(bytes.length, off + CHUNK));
               let bin = '';
               for (let i = 0; i < slice.length; i++) bin += String.fromCharCode(slice[i]);
               if (!window.LocalBoxAndroid.writeChunk(saveId, btoa(bin))) {
                 saveId = '';
-                return false;
+                return;
               }
-              chunkCount++;
-              if (chunkCount % 8 === 0) await new Promise(r => setTimeout(r, 0));
             }
-            const ok = Boolean(window.LocalBoxAndroid.finishSave(saveId));
+            window.LocalBoxAndroid.finishSave(saveId);
             saveId = '';
-            return ok;
           } catch {
             if (saveId && typeof window.LocalBoxAndroid.abortSave === 'function') {
-              try { window.LocalBoxAndroid.abortSave(saveId); } catch {}
+              window.LocalBoxAndroid.abortSave(saveId);
             }
-            return false;
           }
-        });
-        androidSaveChain = task.catch(() => false);
-        return task;
+        })();
+        return;
+      }
+      if (typeof offerRelay === 'function' && blob && blob.size > 0 && !/^localbox-(backup|intel)/i.test(filename || '')) {
+        offerRelay(blob, filename || 'output.bin');
       }
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url; a.download = filename; a.click();
       setTimeout(() => URL.revokeObjectURL(url), 4000);
-      return Promise.resolve(true);
     }
     function utf8ToBase64(str) {
       const bytes = new TextEncoder().encode(str);
@@ -168,24 +157,10 @@
       localStorage.setItem(STORE_KEY, JSON.stringify(state));
     }
     document.documentElement.dataset.theme = state.theme;
-    function syncAndroidTheme(theme) {
-      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.setTheme === 'function') {
-        try { window.LocalBoxAndroid.setTheme(theme === 'light'); } catch {}
-      }
-    }
-    syncAndroidTheme(state.theme);
 
     // === 导航与快捷键 ===
-    let currentView = 'intel';
-    const viewHistory = [];
     const navBtns = document.querySelectorAll('.nav-btn');
-    function switchView(name, pushHistory = true) {
-      if (!name || !document.getElementById('view-' + name)) return;
-      if (pushHistory && name !== currentView) {
-        viewHistory.push(currentView);
-        if (viewHistory.length > 20) viewHistory.shift();
-      }
-      currentView = name;
+    function switchView(name) {
       document.querySelectorAll('.view').forEach(v => v.classList.remove('active'));
       const target = document.getElementById('view-' + name);
       if (target) target.classList.add('active');
@@ -195,29 +170,12 @@
         loadClipboard().then((ok) => { if (ok) loadLanFiles(); });
       }
     }
-    window.__localboxHandleBack = function () {
-      const cmd = document.getElementById('cmdBackdrop');
-      if (cmd && cmd.classList.contains('open')) {
-        closeCmdPalette();
-        return true;
-      }
-      if (viewHistory.length > 0) {
-        switchView(viewHistory.pop(), false);
-        return true;
-      }
-      if (currentView !== 'intel') {
-        switchView('intel', false);
-        return true;
-      }
-      return false;
-    };
     navBtns.forEach(b => b.addEventListener('click', () => switchView(b.dataset.view)));
     document.querySelectorAll('[data-view-jump]').forEach(b => b.addEventListener('click', () => switchView(b.dataset.viewJump)));
 
     document.getElementById('themeToggle').addEventListener('click', () => {
       state.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = state.theme;
-      syncAndroidTheme(state.theme);
       saveState();
     });
     window.addEventListener('keydown', (e) => {
@@ -261,6 +219,7 @@
         }
         cachedPin = clean;
         sessionStorage.setItem('localbox_lan_pin', cachedPin);
+        startSseStream();
       }
       return true;
     }
@@ -274,6 +233,7 @@
       if (res.status === 401) {
         cachedPin = '';
         sessionStorage.removeItem('localbox_lan_pin');
+        if (typeof stopSseStream === 'function') stopSseStream();
         return true;
       }
       return false;
@@ -281,16 +241,17 @@
 
     function updateEnvStatus(localSrv) {
       if (window.LocalBoxAndroid) {
-        let exportDir = 'Download/LocalBox/';
-        if (typeof window.LocalBoxAndroid.getExportDirLabel === 'function') {
-          try { exportDir = window.LocalBoxAndroid.getExportDirLabel() || exportDir; } catch {}
-        }
+        const hasNativeOcr = typeof window.LocalBoxAndroid.beginOcr === 'function';
         document.getElementById('envStatus').textContent = [
           '运行形态: Android 独立离线 APK',
           '安全上下文: HTTPS 离线容器 (AES-256-GCM 可用)',
-          `导出路径: ${exportDir}`,
-          '离线依赖包: 已内置 (pdf-lib / jsQR)'
+          `端侧离线 OCR: ${hasNativeOcr ? '已内置 (ML Kit 中英文，断网可用)' : '未启用'}`,
+          '导出路径: Download/LocalBox/',
+          '离线依赖包: 已内置 (pdf-lib / pdf.js / jsQR)'
         ].join(' | ');
+        if (hasNativeOcr) {
+          document.getElementById('ocrStatus').textContent = '安卓端侧离线 OCR (ML Kit 中英文) 已就绪，断网也可直接选图取字。';
+        }
         return;
       }
       const secure = window.isSecureContext;
@@ -301,43 +262,52 @@
         `运行形态: ${localSrv ? (localSrv.lan_mode ? '本地服务 (局域网 PIN 保护)' : '本地服务 (本机安全模式)') : '静态托管 / PWA 模式'}`,
         `SearXNG: ${localSrv?.searxng_configured ? '已配置' : '未配置 (可选)'}`,
         `本地 OCR: ${localSrv ? (localSrv.ocr_available ? '已安装就绪' : '未安装 (可选)') : '需本地服务模式'}`,
+        `本机 FFmpeg: ${localSrv ? (localSrv.ffmpeg_available ? '已就绪 (音视频工坊已解锁)' : '未安装 (可选)') : '需本地服务模式'}`,
         `离线依赖包: ${localSrv ? (localSrv.vendor_ready ? '已就绪 (可完全断网)' : '未下载 (可运行 fetch_vendor.py)') : '按需加载'}`
       ];
       document.getElementById('envStatus').textContent = parts.join(' | ');
     }
     updateEnvStatus(null);
 
-    if (window.LocalBoxAndroid) {
-      document.getElementById('openCmdBtn').textContent = '快捷工具';
-      document.getElementById('shareOfflineNotice').style.display = 'none';
-      document.getElementById('apkLanLaunchCard').style.display = 'block';
-      const apkLanIn = document.getElementById('apkLanUrlIn');
-      const apkLanSt = document.getElementById('apkLanStatus');
-      const APK_LAN_KEY = 'localbox_apk_lan_url';
-      apkLanIn.value = localStorage.getItem(APK_LAN_KEY) || '';
-      document.getElementById('apkLanOpenBtn').addEventListener('click', () => {
-        const raw = apkLanIn.value.trim();
-        if (!raw) { apkLanSt.textContent = '请先输入电脑终端显示的局域网地址，例如 http://192.168.1.10:8080'; return; }
-        const normalized = /^https?:\/\//i.test(raw) ? raw : ('http://' + raw);
-        const safe = safeUrl(normalized);
-        if (!safe || safe === '#') { apkLanSt.textContent = '地址格式无效，请输入合法的 http:// 或 https:// 地址。'; return; }
-        localStorage.setItem(APK_LAN_KEY, safe);
-        apkLanSt.textContent = `正在调用系统浏览器打开 ${safe} ...`;
-        openExternalUrl(safe);
-      });
-      ['docs', 'fdroid'].forEach(v => {
-        const chk = document.querySelector(`.eng-chk[value="${v}"]`);
-        if (chk) chk.checked = false;
-      });
-      document.getElementById('ocrStatus').textContent = '当前为安卓独立离线 APK；本地 RapidOCR 需在电脑运行 start.bat，或用系统浏览器打开电脑局域网地址使用。';
-      document.getElementById('pdfStatus').textContent = '离线 pdf-lib 已内置于 APK，无需联网即可合并/编辑 PDF。';
-    }
-
     const triggerBtn = document.getElementById('triggerCollectBtn');
     const banner = document.getElementById('collectBanner');
+    async function tryConsumeUrlPairCode() {
+      const qs = new URLSearchParams(window.location.search);
+      const code = (qs.get('pair') || '').trim();
+      if (!code) return false;
+      try {
+        qs.delete('pair');
+        const cleanUrl = window.location.pathname + (qs.toString() ? ('?' + qs.toString()) : '') + window.location.hash;
+        window.history.replaceState({}, '', cleanUrl);
+      } catch {}
+      try {
+        const res = await fetch('./api/pair/exchange', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-LocalBox-Action': 'pair_exchange' },
+          body: JSON.stringify({ code }),
+        });
+        const d = await res.json().catch(() => ({}));
+        if (res.ok && d.ok) {
+          if (d.pin) {
+            cachedPin = d.pin;
+            sessionStorage.setItem('localbox_lan_pin', cachedPin);
+          }
+          document.getElementById('clipStatus').textContent = '扫码免密配对成功，已自动连接。';
+          return true;
+        }
+        document.getElementById('clipStatus').textContent = d.message || '扫码配对码已失效，请重新扫码或手动输入 PIN。';
+      } catch {}
+      return false;
+    }
+
     async function detectLocalServer() {
       try {
-        const res = await fetch('./api/status', { cache: 'no-store' });
+        const paired = await tryConsumeUrlPairCode();
+        let res = await fetch('./api/status', { cache: 'no-store', headers: apiHeaders() });
+        if (res.status === 401) {
+          clearPinOn401(res);
+          res = await fetch('./api/status', { cache: 'no-store' });
+        }
         if (!res.ok) return;
         const st = await res.json();
         if (st.local_server) {
@@ -351,6 +321,9 @@
           document.getElementById('ocrStatus').textContent = st.ocr_available
             ? '本地离线 OCR 已就绪，可选择图片或在此页直接 Ctrl+V 粘贴截图。'
             : '本地服务已连接；首次使用 OCR 请运行 pip install -r requirements-ocr.txt。';
+          if (st.ffmpeg_available) {
+            document.getElementById('tool-media').style.display = 'block';
+          }
           if (st.auth_required) document.getElementById('setPinBtn').style.display = 'inline-block';
           if (st.lan_mode && Array.isArray(st.lan_urls) && st.lan_urls.length) {
             const sel = document.getElementById('lanUrlSelect');
@@ -358,6 +331,12 @@
             document.getElementById('lanQrCard').style.display = 'block';
           }
           updateEnvStatus(st);
+          if (!st.auth_required || cachedPin) {
+            startSseStream();
+          }
+          if (paired) {
+            switchView('share');
+          }
         }
       } catch {}
     }
@@ -428,10 +407,12 @@
         const data = await res.json().catch(() => ({}));
         if (clearPinOn401(res)) { meta.textContent = data.message || 'PIN 错误'; return; }
         if (!res.ok || !data.ok) { meta.textContent = '抓取失败: ' + (data.message || res.status); return; }
+        lastScrapeData = { url: data.url || url, title: data.title || url, content: data.content || '' };
         meta.textContent = `[${data.mode}] ${data.title} (${(data.content || '').length} 字)`;
         out.style.display = 'block';
         out.value = data.content || '';
         cp.style.display = 'inline-block';
+        document.getElementById('saveArchiveBtn').style.display = 'inline-block';
       } catch (err) { meta.textContent = '抓取失败: ' + err.message; }
       finally { btn.disabled = false; }
     });
@@ -576,16 +557,8 @@
       } else if (action === 'read') {
         state.read = state.read.includes(id) ? state.read.filter(x => x !== id) : [...state.read, id];
         saveState(); renderIntel();
-      } else if (action === 'open') {
-        if (window.LocalBoxAndroid) {
-          e.preventDefault();
-          openExternalUrl(el.getAttribute('href'));
-        }
-        if (!state.read.includes(id)) {
-          state.read.push(id); saveState();
-          el.closest('.card')?.classList.add('is-read');
-          setTimeout(renderIntel, 0);
-        }
+      } else if (action === 'open' && !state.read.includes(id)) {
+        state.read.push(id); saveState(); renderIntel();
       }
     });
     document.getElementById('markAllReadBtn').addEventListener('click', () => {
@@ -620,45 +593,40 @@
       btn.addEventListener('click', () => {
         const q = document.getElementById('metaQuery').value.trim();
         if (!q) { document.getElementById('searchStatus').textContent = '请先输入搜索词。'; return; }
-        openExternalUrl(JUMP_URLS[btn.dataset.jump](q));
+        const targetUrl = JUMP_URLS[btn.dataset.jump](q);
+        if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.openExternal === 'function') {
+          window.LocalBoxAndroid.openExternal(targetUrl);
+        } else {
+          window.open(targetUrl, '_blank', 'noopener,noreferrer');
+        }
       });
     });
 
-    let metaSearchSeq = 0;
-    let metaRetryTimer = null;
-    async function runMetaSearch(retryCount = 0) {
-      if (metaRetryTimer) { clearTimeout(metaRetryTimer); metaRetryTimer = null; }
-      const seq = ++metaSearchSeq;
+    async function runMetaSearch() {
       const q = document.getElementById('metaQuery').value.trim();
       const status = document.getElementById('searchStatus');
       const box = document.getElementById('searchResults');
       if (!q) { status.textContent = '请输入搜索关键词。'; return; }
       const engines = Array.from(document.querySelectorAll('.eng-chk:checked')).map(c => c.value);
       if (!engines.length) { status.textContent = '请至少勾选 1 个搜索引擎。'; return; }
-      if (serverInfo && !ensurePinIfNeeded()) return;
 
-      if (retryCount === 0) {
-        status.textContent = `正在并发搜索 [${engines.join(', ')}]...`;
-        box.innerHTML = '';
-      }
+      status.textContent = `正在并发搜索 [${engines.join(', ')}]...`;
+      box.innerHTML = '';
 
       let results = [];
       let errors = {};
-      let indexing = {};
 
       if (serverInfo) {
+        if (!ensurePinIfNeeded()) return;
         try {
           const qs = new URLSearchParams({ q, engines: engines.join(',') });
           const res = await fetch('./api/search?' + qs.toString(), { cache: 'no-store', headers: apiHeaders() });
           const data = await res.json().catch(() => ({}));
-          if (seq !== metaSearchSeq) return;
           if (clearPinOn401(res)) { status.textContent = data.error || 'PIN 错误，请重试。'; return; }
           if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
           results = data.results || [];
           errors = data.errors || {};
-          indexing = data.indexing || {};
         } catch (err) {
-          if (seq !== metaSearchSeq) return;
           status.textContent = '搜索失败: ' + err.message;
           return;
         }
@@ -710,33 +678,8 @@
         await Promise.all(tasks);
       }
 
-      if (seq !== metaSearchSeq) return;
-      const docsIdx = indexing.docs || (errors.docs === 'indexing' ? { status: 'indexing', processed: 0, message: '本地文档正在后台首次建库，请数秒后重试' } : null);
-      const errKeys = Object.keys(errors).filter(k => !(k === 'docs' && errors[k] === 'indexing'));
-      const statusParts = [`共命中 ${results.length} 条结果`];
-      if (docsIdx) {
-        const scanned = docsIdx.processed ? `（已扫描 ${docsIdx.processed} 个文件）` : '';
-        if (retryCount < 6) {
-          statusParts.push(`本地文档索引正在后台建立${scanned}，即将自动重试...`);
-          metaRetryTimer = setTimeout(() => {
-            if (seq === metaSearchSeq) runMetaSearch(retryCount + 1);
-          }, 2500);
-        } else {
-          statusParts.push(`本地文档索引仍在后台建立${scanned}，请稍后点击“聚合搜索”重试`);
-        }
-      }
-      if (errKeys.length) {
-        statusParts.push(`部分源提示: ${errKeys.map(k => `${k}(${errors[k]})`).join('; ')}`);
-      }
-      status.textContent = statusParts.join(' | ');
-      if (docsIdx) {
-        const retryBtn = document.createElement('button');
-        retryBtn.className = 'btn';
-        retryBtn.style.marginLeft = '8px';
-        retryBtn.textContent = '立即重试';
-        retryBtn.addEventListener('click', () => runMetaSearch(0));
-        status.appendChild(retryBtn);
-      }
+      const errKeys = Object.keys(errors);
+      status.textContent = `共命中 ${results.length} 条结果` + (errKeys.length ? ` | 部分源提示: ${errKeys.map(k => `${k}(${errors[k]})`).join('; ')}` : '');
       box.innerHTML = results.map(r => `
         <article class="card">
           <div class="item-meta mono">
@@ -746,19 +689,10 @@
           ${r.url ? `<a class="item-title" href="${esc(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer">${esc(r.title)}</a>` : `<div class="item-title">${esc(r.title)}</div>`}
           <div class="item-summary">${esc(r.summary || '')}</div>
         </article>
-      `).join('') || (docsIdx
-        ? '<div class="card mono">本地文档首次索引正在后台建立，完成后将自动刷新结果，也可点击上方“立即重试”。</div>'
-        : '<div class="card mono">未找到匹配结果，可尝试点击上方外链引擎直达。</div>');
+      `).join('') || '<div class="card mono">未找到匹配结果，可尝试点击上方外链引擎直达。</div>';
     }
-    document.getElementById('metaSearchBtn').addEventListener('click', () => runMetaSearch(0));
-    document.getElementById('metaQuery').addEventListener('keydown', (e) => { if (e.key === 'Enter') runMetaSearch(0); });
-    document.getElementById('searchResults').addEventListener('click', (e) => {
-      if (!window.LocalBoxAndroid) return;
-      const a = e.target.closest('a[href]');
-      if (!a) return;
-      e.preventDefault();
-      openExternalUrl(a.getAttribute('href'));
-    });
+    document.getElementById('metaSearchBtn').addEventListener('click', runMetaSearch);
+    document.getElementById('metaQuery').addEventListener('keydown', (e) => { if (e.key === 'Enter') runMetaSearch(); });
 
     // === 局域网快传 & 共享剪贴板 ===
     async function loadClipboard() {
@@ -770,6 +704,7 @@
         if (clearPinOn401(res)) { st.textContent = d.error || 'PIN 错误'; return false; }
         if (!res.ok) throw new Error(d.error || d.message || `HTTP ${res.status}`);
         document.getElementById('clipText').value = d.text || '';
+        renderClipHistory(d.history || []);
         st.textContent = d.updated_at ? `已拉取 (${new Date(d.updated_at).toLocaleTimeString()})` : '剪贴板为空';
         return true;
       } catch (e) { st.textContent = '拉取失败: ' + e.message; return false; }
@@ -792,6 +727,7 @@
         const d = await res.json().catch(() => ({}));
         if (clearPinOn401(res)) { st.textContent = d.message || 'PIN 错误'; return; }
         if (!res.ok) throw new Error(d.message || res.status);
+        if (Array.isArray(d.history)) renderClipHistory(d.history);
         st.textContent = `已同步 (${d.length} 字)`;
       } catch (e) { st.textContent = '同步失败: ' + e.message; }
     });
@@ -821,35 +757,96 @@
         `).join('') || '<div class="mono muted">暂无共享文件。</div>';
       } catch (e) { box.innerHTML = `<div class="mono muted">加载失败: ${esc(e.message)}</div>`; }
     }
+    function xhrUploadWithProgress(url, headers, blob, onProgress, responseType = 'json', timeoutMs = 180000) {
+      return new Promise((resolve, reject) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open('POST', url, true);
+        xhr.timeout = timeoutMs;
+        xhr.responseType = responseType === 'blob' ? 'blob' : 'text';
+        Object.entries(headers || {}).forEach(([k, v]) => xhr.setRequestHeader(k, v));
+        if (xhr.upload && typeof onProgress === 'function') {
+          xhr.upload.onprogress = (ev) => {
+            if (ev.lengthComputable && ev.total > 0) {
+              onProgress(Math.min(100, Math.round((ev.loaded / ev.total) * 100)), ev.loaded, ev.total);
+            }
+          };
+        }
+        xhr.onload = () => resolve({
+          status: xhr.status,
+          ok: xhr.status >= 200 && xhr.status < 300,
+          response: xhr.response,
+          getHeader: (name) => xhr.getResponseHeader(name),
+        });
+        xhr.onerror = () => reject(new Error('网络连接中断'));
+        xhr.ontimeout = () => reject(new Error('请求超时'));
+        xhr.send(blob);
+      });
+    }
+
     async function uploadLanFiles(fileList) {
       if (!serverInfo || !ensurePinIfNeeded()) return;
       const st = document.getElementById('lanUploadStatus');
+      const wrap = document.getElementById('lanUploadProgWrap');
+      const bar = document.getElementById('lanUploadProgBar');
       const files = Array.from(fileList);
       if (!files.length) return;
+      wrap.style.display = 'block';
+      bar.style.width = '0%';
       let okCnt = 0;
-      for (let idx = 0; idx < files.length; idx++) {
-        const f = files[idx];
-        if (f.size > 100 * 1024 * 1024) {
-          st.textContent = `已跳过 (${f.name}): 超过 100MB 单文件上限`;
-          continue;
+      try {
+        for (let idx = 0; idx < files.length; idx++) {
+          const f = files[idx];
+          if (f.size > 100 * 1024 * 1024) {
+            st.textContent = `已跳过 (${f.name}): 超过 100MB 单文件上限`;
+            continue;
+          }
+          bar.style.width = '0%';
+          st.textContent = `[${idx + 1}/${files.length}] 正在上传 ${f.name} (0%)...`;
+          try {
+            const res = await xhrUploadWithProgress(
+              './api/files',
+              { 'X-Filename': encodeURIComponent(f.name), ...apiHeaders('upload') },
+              f,
+              (pct, loaded, total) => {
+                bar.style.width = pct + '%';
+                st.textContent = `[${idx + 1}/${files.length}] 正在上传 ${f.name}: ${pct}% (${(loaded / 1048576).toFixed(1)}/${(total / 1048576).toFixed(1)} MB)`;
+              },
+              'text'
+            );
+            let d = {};
+            try { d = JSON.parse(res.response || '{}'); } catch {}
+            if (clearPinOn401(res)) { st.textContent = d.message || 'PIN 错误'; return; }
+            if (!res.ok) throw new Error(d.message || res.status);
+            bar.style.width = '100%';
+            okCnt += 1;
+            st.textContent = `[${idx + 1}/${files.length}] 已上传: ${d.name}`;
+          } catch (e) { st.textContent = `上传失败 (${f.name}): ${e.message}`; }
         }
-        st.textContent = `[${idx + 1}/${files.length}] 正在上传 ${f.name} (${(f.size/1024/1024).toFixed(2)} MB)...`;
-        try {
-          const res = await fetch('./api/files', {
-            method: 'POST',
-            headers: { 'X-Filename': encodeURIComponent(f.name), ...apiHeaders('upload') },
-            body: f,
-          });
-          const d = await res.json().catch(() => ({}));
-          if (clearPinOn401(res)) { st.textContent = d.message || 'PIN 错误'; return; }
-          if (!res.ok) throw new Error(d.message || res.status);
-          okCnt += 1;
-          st.textContent = `[${idx + 1}/${files.length}] 已上传: ${d.name}`;
-        } catch (e) { st.textContent = `上传失败 (${f.name}): ${e.message}`; }
+        if (okCnt > 0) st.textContent = `完成：成功上传 ${okCnt}/${files.length} 个文件`;
+        await loadLanFiles();
+      } finally {
+        setTimeout(() => { wrap.style.display = 'none'; bar.style.width = '0%'; }, 900);
       }
-      if (okCnt > 0) st.textContent = `完成：成功上传 ${okCnt}/${files.length} 个文件`;
-      await loadLanFiles();
     }
+    document.getElementById('lanZipBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const st = document.getElementById('lanUploadStatus');
+      if (!serverInfo || !ensurePinIfNeeded()) return;
+      btn.disabled = true;
+      st.textContent = '正在打包共享文件为 ZIP...';
+      try {
+        const res = await fetch('./api/files-zip', { cache: 'no-store', headers: apiHeaders() });
+        if (clearPinOn401(res)) { st.textContent = 'PIN 错误'; return; }
+        if (!res.ok) {
+          const d = await res.json().catch(() => ({}));
+          throw new Error(d.error || `HTTP ${res.status}`);
+        }
+        const blob = await res.blob();
+        downloadBlob(blob, 'localbox-share-bundle.zip');
+        st.textContent = `打包下载完成 (${(blob.size / 1024).toFixed(1)} KB)`;
+      } catch (e) { st.textContent = '打包失败: ' + e.message; }
+      finally { btn.disabled = false; }
+    });
     const lanDrop = document.getElementById('lanDrop');
     const lanInput = document.getElementById('lanFileInput');
     lanDrop.addEventListener('click', () => lanInput.click());
@@ -930,6 +927,10 @@
                 canvas.width = w; canvas.height = h;
                 const ctx = canvas.getContext('2d');
                 if (!ctx) { done(reject, new Error('Canvas 初始化失败')); return; }
+                if (fmt === 'image/jpeg') {
+                  ctx.fillStyle = '#ffffff';
+                  ctx.fillRect(0, 0, w, h);
+                }
                 ctx.drawImage(img, 0, 0, w, h);
                 canvas.toBlob(b => b ? done(resolve, b) : done(reject, new Error('编码为空')), fmt, quality);
               } catch (ex) { done(reject, ex); }
@@ -937,9 +938,8 @@
             img.onerror = () => done(reject, new Error('图片损坏或无法解码'));
             img.src = srcUrl;
           });
-          const saved = await downloadBlob(blob, file.name.replace(/\.[^.]+$/, '') + '.' + ext);
-          if (!saved) throw new Error('保存文件失败，请检查存储空间');
-          if (selectedImages.length > 1 && !window.LocalBoxAndroid) await new Promise(res => setTimeout(res, 100));
+          downloadBlob(blob, file.name.replace(/\.[^.]+$/, '') + '.' + ext);
+          if (selectedImages.length > 1) await new Promise(res => setTimeout(res, 100));
           const ratio = ((1 - blob.size / Math.max(1, file.size)) * 100).toFixed(1);
           logs.push(`[OK] ${file.name}: ${(file.size/1024).toFixed(1)}KB -> ${(blob.size/1024).toFixed(1)}KB (省 ${ratio}%)`);
         } catch (err) { logs.push(`[失败] ${file.name}: ${err.message}`); }
@@ -984,9 +984,7 @@
       canvas.style.display = 'block';
       status.textContent = `预览就绪 (${canvas.width}x${canvas.height})，可点击“下载水印图”。`;
     }
-    document.getElementById('wmInput').addEventListener('change', (e) => {
-      const f = e.target.files[0];
-      e.target.value = '';
+    function loadWatermarkFile(f) {
       if (!f) return;
       wmFileName = f.name.replace(/\.[^.]+$/, '') + '-wm.png';
       const u = URL.createObjectURL(f);
@@ -994,6 +992,11 @@
       img.onload = () => { wmImgObj = img; URL.revokeObjectURL(u); renderWatermark(); };
       img.onerror = () => { URL.revokeObjectURL(u); document.getElementById('wmStatus').textContent = '图片解码失败。'; };
       img.src = u;
+    }
+    document.getElementById('wmInput').addEventListener('change', (e) => {
+      const f = e.target.files[0];
+      e.target.value = '';
+      loadWatermarkFile(f);
     });
     document.getElementById('wmRenderBtn').addEventListener('click', renderWatermark);
     ['wmText', 'wmAlpha', 'wmSize', 'wmAngle', 'wmColor'].forEach(id => {
@@ -1092,7 +1095,7 @@
           pages.forEach(p => merged.addPage(p));
         }
         const bytes = await merged.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'merged.pdf')) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'merged.pdf');
         status.textContent = `合并完成：${pdfQueue.length} 个文件，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '合并失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1113,7 +1116,7 @@
         const outDoc = await PDFLib.PDFDocument.create();
         (await outDoc.copyPages(srcDoc, indices)).forEach(p => outDoc.addPage(p));
         const bytes = await outDoc.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-extracted.pdf')) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-extracted.pdf');
         status.textContent = `提取完成：${indices.length} / ${total} 页，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '提取失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1139,7 +1142,7 @@
           outDoc.addPage(p);
         });
         const bytes = await outDoc.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-edited.pdf')) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-edited.pdf');
         status.textContent = `处理完成：保留 ${keepIdx.length}/${total} 页，旋转 ${deg}°，${(bytes.length/1024).toFixed(1)} KB`;
       } catch (e) { status.textContent = '处理失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1147,6 +1150,7 @@
 
     // === 文本工具 + CSV↔JSON ===
     function csvToJson(csv) {
+      csv = String(csv || '').replace(/^\uFEFF/, '');
       const rows = [];
       let cur = [], field = '', inQ = false;
       for (let i = 0; i < csv.length; i++) {
@@ -1381,41 +1385,74 @@
       if (!qrReady) { document.getElementById('qrStatus').textContent = '请先点击“生成二维码”。'; return; }
       document.getElementById('qrCanvas').toBlob(b => b ? downloadBlob(b, 'localbox-qr.png') : (document.getElementById('qrStatus').textContent = '导出失败'), 'image/png');
     });
-    document.getElementById('lanQrBtn').addEventListener('click', () => {
-      const url = document.getElementById('lanUrlSelect').value;
-      if (!url) return;
+    document.getElementById('lanQrBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const baseUrl = document.getElementById('lanUrlSelect').value;
+      const hint = document.getElementById('lanQrHint');
+      if (!baseUrl) return;
+      btn.disabled = true;
+      let targetUrl = baseUrl;
+      let pairNote = '';
       try {
-        drawQrToCanvas(url, document.getElementById('lanQrCanvas'));
-        document.getElementById('lanQrHint').textContent = `扫码访问: ${url}`;
-      } catch (e) { document.getElementById('lanQrHint').textContent = '生成失败: ' + e.message; }
+        if (serverInfo && serverInfo.lan_mode && ensurePinIfNeeded()) {
+          const res = await fetch('./api/pair/issue', { method: 'POST', headers: apiHeaders('pair_issue') });
+          const d = await res.json().catch(() => ({}));
+          if (clearPinOn401(res)) {
+            hint.textContent = d.message || 'PIN 已失效，请重新点击生成扫码链接。';
+            return;
+          }
+          if (res.ok && d.ok && d.code) {
+            targetUrl = `${baseUrl}/?pair=${encodeURIComponent(d.code)}`;
+            pairNote = `（含 ${d.expires_in || 60} 秒单次免 PIN 配对码）`;
+          }
+        }
+        drawQrToCanvas(targetUrl, document.getElementById('lanQrCanvas'));
+        hint.textContent = `扫码直连: ${baseUrl} ${pairNote}`;
+      } catch (e) { hint.textContent = '生成失败: ' + e.message; }
+      finally { btn.disabled = false; }
     });
 
-    // === 行级 Diff 对比 (LCS) ===
-    document.getElementById('diffRunBtn').addEventListener('click', () => {
+    // === 行级 Diff 对比 (优先 Web Worker 后台计算，不卡主线程) ===
+    document.getElementById('diffRunBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
       const a = document.getElementById('diffA').value.split(/\r?\n/);
       const b = document.getElementById('diffB').value.split(/\r?\n/);
       const box = document.getElementById('diffOut');
       const st = document.getElementById('diffStats');
-      if (a.length > 600 || b.length > 600) { st.textContent = '单侧超过 600 行，请缩减后对比。'; return; }
-      const m = a.length, n = b.length;
-      const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
-      for (let i = m - 1; i >= 0; i--) {
-        for (let j = n - 1; j >= 0; j--) {
-          dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+      if (a.length > 1200 || b.length > 1200) { st.textContent = '单侧超过 1200 行，请缩减后对比。'; return; }
+      btn.disabled = true;
+      st.textContent = '正在后台比对差异...';
+      try {
+        let res = null;
+        try {
+          res = await runBgWorker('diff', { a, b });
+        } catch {
+          const m = a.length, n = b.length;
+          const dp = Array.from({ length: m + 1 }, () => new Uint16Array(n + 1));
+          for (let i = m - 1; i >= 0; i--) {
+            for (let j = n - 1; j >= 0; j--) {
+              dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+            }
+          }
+          const ops = [];
+          let i = 0, j = 0, added = 0, removed = 0;
+          while (i < m && j < n) {
+            if (a[i] === b[j]) { ops.push(['eq', a[i]]); i++; j++; }
+            else if (dp[i + 1][j] >= dp[i][j + 1]) { ops.push(['del', a[i]]); i++; removed++; }
+            else { ops.push(['add', b[j]]); j++; added++; }
+          }
+          while (i < m) { ops.push(['del', a[i++]]); removed++; }
+          while (j < n) { ops.push(['add', b[j++]]); added++; }
+          res = { ops, added, removed };
         }
-      }
-      const out = [];
-      let i = 0, j = 0, added = 0, removed = 0;
-      while (i < m && j < n) {
-        if (a[i] === b[j]) { out.push(`<span class="diff-eq">  ${esc(a[i])}</span>`); i++; j++; }
-        else if (dp[i + 1][j] >= dp[i][j + 1]) { out.push(`<span class="diff-del">- ${esc(a[i])}</span>`); i++; removed++; }
-        else { out.push(`<span class="diff-add">+ ${esc(b[j])}</span>`); j++; added++; }
-      }
-      while (i < m) { out.push(`<span class="diff-del">- ${esc(a[i++])}</span>`); removed++; }
-      while (j < n) { out.push(`<span class="diff-add">+ ${esc(b[j++])}</span>`); added++; }
-      st.textContent = `新增 ${added} 行 · 删除 ${removed} 行`;
-      box.style.display = 'block';
-      box.innerHTML = out.join('');
+        const out = res.ops.map(([k, line]) =>
+          k === 'eq' ? `<span class="diff-eq">  ${esc(line)}</span>`
+          : (k === 'del' ? `<span class="diff-del">- ${esc(line)}</span>` : `<span class="diff-add">+ ${esc(line)}</span>`)
+        );
+        st.textContent = `新增 ${res.added} 行 · 删除 ${res.removed} 行`;
+        box.style.display = 'block';
+        box.innerHTML = out.join('');
+      } finally { btn.disabled = false; }
     });
 
     // === 正则实时测试 ===
@@ -1427,11 +1464,20 @@
       if (!pat) { out.textContent = '请输入正则模式。'; return; }
       try {
         const re = new RegExp(pat, flags);
-        let matches = [];
-        if (flags.includes('g')) matches = Array.from(input.matchAll(re));
-        else { const m = input.match(re); if (m) matches = [m]; }
+        const matches = [];
+        let truncated = false;
+        if (flags.includes('g')) {
+          for (const m of input.matchAll(re)) {
+            if (matches.length >= 500) { truncated = true; break; }
+            matches.push(m);
+          }
+        } else {
+          const m = input.match(re);
+          if (m) matches.push(m);
+        }
         if (!matches.length) { out.textContent = '0 处匹配。'; return; }
-        out.textContent = `共 ${matches.length} 处匹配:\n` + matches.slice(0, 50).map((m, idx) =>
+        const head = truncated ? '共 500+ 处匹配 (仅展示前 50 处):\n' : `共 ${matches.length} 处匹配:\n`;
+        out.textContent = head + matches.slice(0, 50).map((m, idx) =>
           `#${idx + 1} [位置 ${m.index}]: ${m[0]}` + (m.length > 1 ? ` | 分组: ${JSON.stringify(m.slice(1))}` : '')
         ).join('\n');
       } catch (e) { out.textContent = '正则语法错误: ' + e.message; }
@@ -1455,9 +1501,9 @@
     });
 
     // === 备份与导入 ===
-    document.getElementById('exportCfgBtn').addEventListener('click', async () => {
-      const ok = await downloadBlob(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), 'localbox-backup.json');
-      document.getElementById('cfgStatus').textContent = ok ? '已导出 localbox-backup.json' : '导出失败，请检查存储空间';
+    document.getElementById('exportCfgBtn').addEventListener('click', () => {
+      downloadBlob(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }), 'localbox-backup.json');
+      document.getElementById('cfgStatus').textContent = '已导出 localbox-backup.json';
     });
     document.getElementById('importCfgInput').addEventListener('change', async (e) => {
       const file = e.target.files[0];
@@ -1469,7 +1515,6 @@
         state = sanitizeState(imported);
         saveState();
         document.documentElement.dataset.theme = state.theme;
-        syncAndroidTheme(state.theme);
         renderIntel();
         document.getElementById('cfgStatus').textContent = '导入成功，状态已恢复。';
       } catch (err) { document.getElementById('cfgStatus').textContent = '导入失败: ' + err.message; }
@@ -1486,6 +1531,7 @@
       if (cachedPin) sessionStorage.setItem('localbox_lan_pin', cachedPin);
       else sessionStorage.removeItem('localbox_lan_pin');
       document.getElementById('cfgStatus').textContent = cachedPin ? '已更新局域网 PIN。' : '已清除本地 PIN 缓存。';
+      if (cachedPin) startSseStream(); else stopSseStream();
     });
     document.getElementById('clearStateBtn').addEventListener('click', () => {
       state.read = []; saveState(); renderIntel();
@@ -1566,9 +1612,7 @@
         y: Math.max(0, Math.min(cropCanvas.height, (ev.clientY - box.top) * sy)),
       };
     }
-    document.getElementById('cropInput').addEventListener('change', (e) => {
-      const f = e.target.files[0];
-      e.target.value = '';
+    function loadCropFile(f) {
       if (!f) return;
       cropFileName = f.name.replace(/\.[^.]+$/, '') + '-crop.png';
       const u = URL.createObjectURL(f);
@@ -1585,6 +1629,11 @@
       };
       img.onerror = () => { URL.revokeObjectURL(u); document.getElementById('cropStatus').textContent = '图片加载失败。'; };
       img.src = u;
+    }
+    document.getElementById('cropInput').addEventListener('change', (e) => {
+      const f = e.target.files[0];
+      e.target.value = '';
+      loadCropFile(f);
     });
     cropCanvas.addEventListener('pointerdown', (e) => {
       if (!cropBaseCanvas) return;
@@ -1619,15 +1668,20 @@
     document.getElementById('cropExportBtn').addEventListener('click', () => {
       if (!cropBaseCanvas) { document.getElementById('cropStatus').textContent = '请先选择图片。'; return; }
       const r = (cropRect && cropRect.w > 4 && cropRect.h > 4)
-        ? cropRect
+        ? {
+            x: Math.max(0, Math.min(cropBaseCanvas.width - 1, cropRect.x)),
+            y: Math.max(0, Math.min(cropBaseCanvas.height - 1, cropRect.y)),
+            w: Math.max(1, Math.min(cropRect.w, cropBaseCanvas.width - Math.max(0, cropRect.x))),
+            h: Math.max(1, Math.min(cropRect.h, cropBaseCanvas.height - Math.max(0, cropRect.y))),
+          }
         : { x: 0, y: 0, w: cropBaseCanvas.width, h: cropBaseCanvas.height };
       const out = document.createElement('canvas');
       out.width = r.w; out.height = r.h;
       out.getContext('2d').drawImage(cropBaseCanvas, r.x, r.y, r.w, r.h, 0, 0, r.w, r.h);
-      out.toBlob(async b => {
+      out.toBlob(b => {
         if (b) {
-          const ok = await downloadBlob(b, cropFileName);
-          document.getElementById('cropStatus').textContent = ok ? `已导出 ${r.w} x ${r.h} 无 EXIF 图片。` : '保存失败，请检查存储空间';
+          downloadBlob(b, cropFileName);
+          document.getElementById('cropStatus').textContent = `已导出 ${r.w} x ${r.h} 无 EXIF 图片。`;
         } else {
           document.getElementById('cropStatus').textContent = '导出失败：画布尺寸超出限制';
         }
@@ -1637,14 +1691,74 @@
     // === 本地离线 OCR 截图取字（含 Ctrl+V 直接粘贴截图） ===
     let ocrPendingBlob = null;
     let ocrBusy = false;
+    let androidOcrResolver = null;
+    window.__onAndroidOcrResult = function(payload) {
+      if (typeof androidOcrResolver === 'function') {
+        const fn = androidOcrResolver;
+        androidOcrResolver = null;
+        fn(payload);
+      }
+    };
+
     async function executeOcr(blob) {
       const st = document.getElementById('ocrStatus');
       const out = document.getElementById('ocrOut');
       const btn = document.getElementById('ocrRunBtn');
       if (ocrBusy) { st.textContent = '上一张图片仍在识别中，请稍候...'; return; }
-      if (!serverInfo) { st.textContent = '离线 OCR 需在本地运行 start.bat / start-lan.bat。'; return; }
       if (!blob) { st.textContent = '请先选择图片或按 Ctrl+V 粘贴截图。'; return; }
       if (blob.size > 15 * 1024 * 1024) { st.textContent = '单张 OCR 图片上限 15MB。'; return; }
+
+      // 安卓 APK 端侧离线 ML Kit OCR（完全断网、不依赖电脑）
+      if (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.beginOcr === 'function') {
+        ocrBusy = true;
+        btn.disabled = true;
+        st.textContent = '正在调用安卓端侧离线 ML Kit 识别...';
+        let ocrId = '';
+        let timer = null;
+        try {
+          ocrId = window.LocalBoxAndroid.beginOcr();
+          if (!ocrId) throw new Error('无法初始化端侧 OCR 缓冲区');
+          const bytes = new Uint8Array(await blob.arrayBuffer());
+          const CHUNK = 48 * 1024;
+          for (let off = 0; off < bytes.length; off += CHUNK) {
+            const slice = bytes.subarray(off, Math.min(bytes.length, off + CHUNK));
+            let bin = '';
+            for (let i = 0; i < slice.length; i++) bin += String.fromCharCode(slice[i]);
+            if (!window.LocalBoxAndroid.writeOcrChunk(ocrId, btoa(bin))) {
+              throw new Error('传输图片至端侧 OCR 失败');
+            }
+          }
+          const result = await new Promise((resolve, reject) => {
+            androidOcrResolver = resolve;
+            timer = setTimeout(() => {
+              androidOcrResolver = null;
+              reject(new Error('端侧 OCR 识别超时'));
+            }, 35000);
+            if (!window.LocalBoxAndroid.runOcr(ocrId)) {
+              clearTimeout(timer);
+              androidOcrResolver = null;
+              reject(new Error('启动端侧 OCR 失败'));
+            }
+            ocrId = '';
+          });
+          if (!result || !result.ok) throw new Error((result && result.error) || '识别失败');
+          out.value = result.text || '';
+          st.textContent = `端侧离线识别完成：共 ${result.line_count || 0} 行，耗时 ${result.elapsed_ms || 0} ms`;
+        } catch (err) {
+          if (ocrId && typeof window.LocalBoxAndroid.abortOcr === 'function') {
+            window.LocalBoxAndroid.abortOcr(ocrId);
+          }
+          st.textContent = '端侧 OCR 失败: ' + err.message;
+        } finally {
+          if (timer) clearTimeout(timer);
+          androidOcrResolver = null;
+          ocrBusy = false;
+          btn.disabled = false;
+        }
+        return;
+      }
+
+      if (!serverInfo) { st.textContent = '离线 OCR 需在电脑运行 start.bat，或使用安卓独立 APK。'; return; }
       if (!ensurePinIfNeeded()) return;
       ocrBusy = true;
       btn.disabled = true;
@@ -1707,7 +1821,7 @@
       const _btn = ev.currentTarget; if (_btn.disabled) return; _btn.disabled = true;
       try {
       const st = document.getElementById('pdfWmStatus');
-      const file = document.getElementById('pdfWmInput').files[0];
+      const file = relayInputs.pdfWm || document.getElementById('pdfWmInput').files[0];
       if (!file) { st.textContent = '请先选择 PDF 文件。'; return; }
       try {
         await ensurePdfLib(st);
@@ -1751,7 +1865,7 @@
           doc.setKeywords([]); doc.setProducer(''); doc.setCreator('');
         }
         const bytes = await doc.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-protected.pdf')) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + '-protected.pdf');
         st.textContent = `处理完成：共 ${total} 页，${(bytes.length / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '处理失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1795,7 +1909,7 @@
           }
         }
         const bytes = await outDoc.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + `-${nup}up.pdf`)) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), file.name.replace(/\.pdf$/i, '') + `-${nup}up.pdf`);
         st.textContent = `拼版完成：原 ${embedded.length} 页 -> ${outDoc.getPageCount()} 张 (${(bytes.length/1024).toFixed(1)} KB)`;
       } catch (e) { st.textContent = '拼版失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -1828,9 +1942,7 @@
       })().finally(() => { jsQrLoadingPromise = null; });
       return jsQrLoadingPromise;
     }
-    document.getElementById('qrDecodeInput').addEventListener('change', async (e) => {
-      const f = e.target.files[0];
-      e.target.value = '';
+    async function decodeQrFile(f) {
       const out = document.getElementById('qrDecodeOut');
       if (!f) return;
       out.value = '正在识别二维码...';
@@ -1856,6 +1968,11 @@
         out.value = code ? code.data : '未检测到有效二维码。';
       } catch (err) { out.value = '识别失败: ' + err.message; }
       finally { URL.revokeObjectURL(u); }
+    }
+    document.getElementById('qrDecodeInput').addEventListener('change', (e) => {
+      const f = e.target.files[0];
+      e.target.value = '';
+      decodeQrFile(f);
     });
     document.getElementById('qrDecodeCopyBtn').addEventListener('click', async (e) => {
       const ok = await copyTextSafe(document.getElementById('qrDecodeOut').value);
@@ -1876,6 +1993,11 @@
       { label: '本地离线 OCR 截图取字 (Ctrl+V)', view: 'img', focus: 'tool-ocr', kw: 'ocr 截图 识别 文字' },
       { label: '多图一键合成 PDF', view: 'pdf', focus: 'tool-img2pdf', kw: 'image pdf 图片转pdf 合成' },
       { label: 'PDF 合并 / 拆分 / 旋转 / 水印 / N-up 拼版', view: 'pdf', kw: 'pdf merge split rotate watermark nup 合并 拆分 页码' },
+      { label: 'PDF 逐页转高清图片 (PNG / JPG)', view: 'pdf', focus: 'tool-pdf2img', kw: 'pdf image png jpg render 转图片 逐页' },
+      { label: '离线网页归档库（稍后阅读 / FTS5 检索）', view: 'intel', focus: 'scrapeCard', kw: 'archive clip read later 归档 离线 稍后阅读' },
+      { label: '本机 FFmpeg 音视频工坊（裁剪/提音频/GIF/压缩）', view: 'img', focus: 'tool-media', kw: 'ffmpeg video audio gif trim compress 视频 音频 剪辑 压缩' },
+      { label: 'AI Agent MCP 接口配置', view: 'settings', focus: 'tool-mcp', kw: 'mcp agent cursor claude antigravity 接口' },
+      { label: '纯本地离线 ZIP 打包与按需解包', view: 'crypto', focus: 'tool-zip-box', kw: 'zip archive compress unzip extract 压缩 解压 打包' },
       { label: 'JSON / CSV / Base64 / 时间戳 / 文本清洗', view: 'text', focus: 'textIn', kw: 'json csv base64 url timestamp sha256 格式化 编码' },
       { label: '纯离线二维码生成与识别', view: 'text', focus: 'qrText', kw: 'qr qrcode 二维码 生成 识别 扫码' },
       { label: '文本行级 Diff 对比 & 正则测试', view: 'text', focus: 'diffA', kw: 'diff regex 对比 正则' },
@@ -2001,7 +2123,7 @@
           }
         }
         const bytes = await doc.save();
-        if (!await downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'images-merged.pdf')) throw new Error('保存文件失败');
+        downloadBlob(new Blob([bytes], { type: 'application/pdf' }), 'images-merged.pdf');
         st.textContent = `合成完成：共 ${img2PdfQueue.length} 页，${(bytes.length / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '合成失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -2043,7 +2165,7 @@
           imgs.forEach((im, idx) => { ctx.drawImage(im, x, 0, widths[idx], targetH); x += widths[idx]; });
         }
         const blob = await new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('图片尺寸过大超出浏览器画布限制')), 'image/png'));
-        if (!await downloadBlob(blob, 'stitched.png')) throw new Error('保存文件失败');
+        downloadBlob(blob, 'stitched.png');
         st.textContent = `拼接完成：${c.width}x${c.height}，${(blob.size / 1024).toFixed(1)} KB`;
       } catch (e) { st.textContent = '拼接失败: ' + e.message; }
       } finally { _btn.disabled = false; }
@@ -2071,8 +2193,8 @@
             c.getContext('2d').drawImage(img, col * tw, r * th, tw, th, 0, 0, tw, th);
             const blob = await new Promise(res => c.toBlob(res, 'image/png'));
             if (blob) {
-              if (!await downloadBlob(blob, `${stem}_${r + 1}x${col + 1}.png`)) throw new Error(`第 ${idx} 张保存失败`);
-              if (!window.LocalBoxAndroid) await new Promise(res => setTimeout(res, 120));
+              downloadBlob(blob, `${stem}_${r + 1}x${col + 1}.png`);
+              await new Promise(res => setTimeout(res, 120));
             }
           }
         }
@@ -2154,12 +2276,21 @@
       if (file.size > 200 * 1024 * 1024) { out.value = '文件超过 200MB，为防浏览器内存溢出已跳过。'; return; }
       out.value = `正在计算 ${file.name} (${(file.size / 1024 / 1024).toFixed(2)} MB)...`;
       try {
-        const bytes = new Uint8Array(await file.arrayBuffer());
-        const sha256 = await sha256BytesHex(bytes);
-        let sha512 = '（非 HTTPS 局域网环境仅计算 SHA-256）';
-        if (window.crypto && crypto.subtle && window.isSecureContext) {
-          const b512 = await crypto.subtle.digest('SHA-512', bytes);
-          sha512 = Array.from(new Uint8Array(b512)).map(b => b.toString(16).padStart(2, '0')).join('');
+        const buf = await file.arrayBuffer();
+        let sha256 = '';
+        let sha512 = '';
+        try {
+          const wr = await runBgWorker('hash', { buffer: buf }, [buf]);
+          sha256 = wr.sha256 || '';
+          sha512 = wr.sha512 || '（非 HTTPS 局域网环境仅计算 SHA-256）';
+        } catch {
+          const bytes = new Uint8Array(await file.arrayBuffer());
+          sha256 = await sha256BytesHex(bytes);
+          sha512 = '（非 HTTPS 局域网环境仅计算 SHA-256）';
+          if (window.crypto && crypto.subtle && window.isSecureContext) {
+            const b512 = await crypto.subtle.digest('SHA-512', bytes);
+            sha512 = Array.from(new Uint8Array(b512)).map(b => b.toString(16).padStart(2, '0')).join('');
+          }
         }
         lastFileHashes = { sha256, sha512: sha512.length === 128 ? sha512 : '' };
         out.value = `文件: ${file.name} (${file.size.toLocaleString()} bytes)\nSHA-256: ${sha256}\nSHA-512: ${sha512}`;
@@ -2229,15 +2360,14 @@
       const btn = e.currentTarget;
       const st = document.getElementById('aesFileStatus');
       const pwd = document.getElementById('aesPass').value;
-      const f = document.getElementById('aesFileInput').files[0];
+      const f = relayInputs.aes || document.getElementById('aesFileInput').files[0];
       if (!pwd || !f) { st.textContent = '请填写口令并选择文件。'; return; }
       if (f.size > 60 * 1024 * 1024) { st.textContent = '单文件加密上限 60MB。'; return; }
       btn.disabled = true;
       st.textContent = '正在本地派生密钥并加密...';
       try {
         const enc = await aesEncryptBytes(new Uint8Array(await f.arrayBuffer()), pwd);
-        st.textContent = '正在导出加密文件...';
-        if (!await downloadBlob(new Blob([enc], { type: 'application/octet-stream' }), f.name + '.lbenc')) throw new Error('保存加密文件失败，请检查存储空间');
+        downloadBlob(new Blob([enc], { type: 'application/octet-stream' }), f.name + '.lbenc');
         st.textContent = `加密完成：已导出 ${f.name}.lbenc (${(enc.length / 1024).toFixed(1)} KB)`;
       } catch (err) { st.textContent = err.message; }
       finally { btn.disabled = false; }
@@ -2246,7 +2376,7 @@
       const btn = e.currentTarget;
       const st = document.getElementById('aesFileStatus');
       const pwd = document.getElementById('aesPass').value;
-      const f = document.getElementById('aesFileInput').files[0];
+      const f = relayInputs.aes || document.getElementById('aesFileInput').files[0];
       if (!pwd || !f) { st.textContent = '请填写口令并选择 .lbenc 文件。'; return; }
       if (f.size > 65 * 1024 * 1024) { st.textContent = '单文件解密上限 65MB。'; return; }
       btn.disabled = true;
@@ -2254,8 +2384,7 @@
       try {
         const plain = await aesDecryptBytes(new Uint8Array(await f.arrayBuffer()), pwd);
         const outName = f.name.endsWith('.lbenc') ? f.name.slice(0, -6) : ('decrypted_' + f.name);
-        st.textContent = '正在导出解密文件...';
-        if (!await downloadBlob(new Blob([plain], { type: 'application/octet-stream' }), outName)) throw new Error('保存解密文件失败，请检查存储空间');
+        downloadBlob(new Blob([plain], { type: 'application/octet-stream' }), outName);
         st.textContent = `解密成功：已还原 ${outName} (${(plain.length / 1024).toFixed(1)} KB)`;
       } catch (err) { st.textContent = err.message; }
       finally { btn.disabled = false; }
@@ -2296,6 +2425,859 @@
       const ok = await copyTextSafe(document.getElementById('aesTextOut').value);
       e.target.textContent = ok ? '已复制' : '失败';
       setTimeout(() => { e.target.textContent = '复制结果'; }, 1200);
+    });
+
+
+    // === 工具间内存接力 (In-Memory Tool Relay) ===
+    const relayInputs = { pdfWm: null, pdf2Img: null, aes: null, media: null };
+    document.getElementById('mediaInput').addEventListener('change', () => { relayInputs.media = null; });
+    let currentRelay = null;
+    document.getElementById('pdfWmInput').addEventListener('change', () => { relayInputs.pdfWm = null; });
+    document.getElementById('pdf2ImgInput').addEventListener('change', () => { relayInputs.pdf2Img = null; });
+    document.getElementById('aesFileInput').addEventListener('change', () => { relayInputs.aes = null; });
+
+    function offerRelay(blob, filename) {
+      if (!blob || !filename) return;
+      currentRelay = { blob, filename };
+      const bar = document.getElementById('relayBar');
+      const lbl = document.getElementById('relayLabel');
+      const acts = document.getElementById('relayActions');
+      const mime = (blob.type || '').toLowerCase();
+      const isImg = mime.startsWith('image/') || /\.(png|jpe?g|webp|bmp|gif)$/i.test(filename);
+      const isPdf = mime === 'application/pdf' || /\.pdf$/i.test(filename);
+      const isMedia = mime.startsWith('video/') || mime.startsWith('audio/') || /\.(mp4|mkv|mov|webm|mp3|wav|m4a)$/i.test(filename);
+      lbl.textContent = `接力产物: ${filename} (${(blob.size / 1024).toFixed(1)} KB) ->`;
+      const btns = [];
+      if (isImg) {
+        btns.push(['wm', '加水印'], ['crop', '裁剪旋转'], ['img2pdf', '加入多图PDF'], ['qrdec', '识别二维码']);
+        if (serverInfo || (window.LocalBoxAndroid && typeof window.LocalBoxAndroid.beginOcr === 'function')) btns.push(['ocr', 'OCR取字']);
+      } else if (isPdf) {
+        btns.push(['pdf2img', '转图片'], ['pdfmerge', '加入合并'], ['pdfwm', '加水印']);
+      } else if (isMedia && serverInfo && serverInfo.ffmpeg_available) {
+        btns.push(['media', '音视频工坊']);
+      }
+      btns.push(['aes', 'AES加密'], ['hash', '算哈希']);
+      if (serverInfo) btns.push(['lan', '局域网快传']);
+      acts.innerHTML = btns.map(([k, text]) => `<button class="btn" data-relay="${k}">${text}</button>`).join('');
+      bar.classList.add('open');
+    }
+    document.getElementById('relayCloseBtn').addEventListener('click', () => {
+      document.getElementById('relayBar').classList.remove('open');
+    });
+    document.getElementById('relayActions').addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-relay]');
+      if (!btn || !currentRelay) return;
+      const target = btn.dataset.relay;
+      const f = new File([currentRelay.blob], currentRelay.filename, { type: currentRelay.blob.type || 'application/octet-stream' });
+      if (target === 'wm') {
+        switchView('img'); loadWatermarkFile(f);
+        document.getElementById('wmText').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'crop') {
+        switchView('img'); loadCropFile(f);
+        document.getElementById('cropCanvas').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'img2pdf') {
+        switchView('pdf'); img2PdfQueue.push(f); renderImg2PdfList();
+        document.getElementById('img2PdfStatus').textContent = `已接力加入: ${f.name}（共 ${img2PdfQueue.length} 张）`;
+        document.getElementById('tool-img2pdf').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'ocr') {
+        switchView('img'); ocrPendingBlob = f;
+        document.getElementById('tool-ocr').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        executeOcr(f);
+      } else if (target === 'qrdec') {
+        switchView('text');
+        document.getElementById('qrDecodeOut').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        decodeQrFile(f);
+      } else if (target === 'pdf2img') {
+        switchView('pdf'); relayInputs.pdf2Img = f;
+        document.getElementById('pdf2ImgInput').value = '';
+        document.getElementById('pdf2ImgStatus').textContent = `已接力载入: ${f.name}，点击“导出图片”。`;
+        document.getElementById('tool-pdf2img').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'pdfmerge') {
+        switchView('pdf'); pdfQueue.push(f); renderPdfQueue();
+        document.getElementById('pdfStatus').textContent = `已接力加入: ${f.name}（共 ${pdfQueue.length} 个 PDF）`;
+      } else if (target === 'pdfwm') {
+        switchView('pdf'); relayInputs.pdfWm = f;
+        document.getElementById('pdfWmInput').value = '';
+        document.getElementById('pdfWmStatus').textContent = `已接力载入: ${f.name}，点击“生成并下载”。`;
+        document.getElementById('pdfWmText').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'aes') {
+        switchView('crypto'); relayInputs.aes = f;
+        document.getElementById('aesFileInput').value = '';
+        document.getElementById('aesFileStatus').textContent = `已接力载入: ${f.name}，填好口令即可加密/解密。`;
+        document.getElementById('tool-aes-vault').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'hash') {
+        switchView('crypto');
+        document.getElementById('tool-file-hash').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        computeFileHash(f);
+      } else if (target === 'media') {
+        switchView('img'); relayInputs.media = f;
+        document.getElementById('mediaInput').value = '';
+        document.getElementById('mediaStatus').textContent = `已接力载入: ${f.name}，选择操作后点击“开始处理”。`;
+        document.getElementById('tool-media').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } else if (target === 'lan') {
+        switchView('share');
+        uploadLanFiles([f]);
+      }
+    });
+
+    // === 离线网页归档库（稍后阅读 + 自动 FTS5 索引） ===
+    let lastScrapeData = null;
+    async function loadArchives() {
+      if (!serverInfo || !ensurePinIfNeeded()) return;
+      const box = document.getElementById('archiveList');
+      try {
+        const res = await fetch('./api/clips', { cache: 'no-store', headers: apiHeaders() });
+        const d = await res.json().catch(() => ({}));
+        if (clearPinOn401(res)) { box.innerHTML = `<div class="mono muted">${esc(d.error || 'PIN 错误')}</div>`; return; }
+        if (!res.ok) throw new Error(d.error || `HTTP ${res.status}`);
+        const list = d.clips || [];
+        box.innerHTML = list.map(c => `
+          <div class="file-row mono">
+            <span>${esc(c.title)} <span class="muted">(${(c.size/1024).toFixed(1)} KB)</span></span>
+            <div class="meta-left">
+              <button class="btn" data-arcop="view" data-name="${esc(c.name)}">查看</button>
+              <button class="btn" data-arcop="del" data-name="${esc(c.name)}">删除</button>
+            </div>
+          </div>
+        `).join('') || '<div class="mono muted">暂无离线网页归档。抓取任意网页后点“归档到本地”即可永久保存。</div>';
+      } catch (e) { box.innerHTML = `<div class="mono muted">加载失败: ${esc(e.message)}</div>`; }
+    }
+    document.getElementById('saveArchiveBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const meta = document.getElementById('scrapeMeta');
+      if (!serverInfo || !lastScrapeData || !lastScrapeData.content) { meta.textContent = '请先抓取一篇网页正文。'; return; }
+      if (!ensurePinIfNeeded()) return;
+      btn.disabled = true;
+      try {
+        const res = await fetch('./api/clips', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', ...apiHeaders('clip_archive') },
+          body: JSON.stringify(lastScrapeData),
+        });
+        const d = await res.json().catch(() => ({}));
+        if (clearPinOn401(res)) { meta.textContent = d.message || 'PIN 错误'; return; }
+        if (!res.ok || !d.ok) throw new Error(d.message || res.status);
+        meta.textContent = `已归档至离线库: ${d.name}（已自动纳入本地文档全文检索）`;
+        if (document.getElementById('archivePanel').style.display !== 'none') loadArchives();
+      } catch (e) { meta.textContent = '归档失败: ' + e.message; }
+      finally { btn.disabled = false; }
+    });
+    document.getElementById('toggleArchivesBtn').addEventListener('click', () => {
+      const panel = document.getElementById('archivePanel');
+      const opening = panel.style.display === 'none';
+      panel.style.display = opening ? 'block' : 'none';
+      if (opening) loadArchives();
+    });
+    document.getElementById('reloadArchivesBtn').addEventListener('click', loadArchives);
+    document.getElementById('archiveList').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-arcop]');
+      if (!btn || btn.disabled || !ensurePinIfNeeded()) return;
+      const { arcop, name } = btn.dataset;
+      const meta = document.getElementById('scrapeMeta');
+      const out = document.getElementById('scrapeOut');
+      btn.disabled = true;
+      try {
+        if (arcop === 'view') {
+          const res = await fetch('./api/clips/' + encodeURIComponent(name), { cache: 'no-store', headers: apiHeaders() });
+          const d = await res.json().catch(() => ({}));
+          if (clearPinOn401(res)) { meta.textContent = d.error || 'PIN 错误'; return; }
+          if (!res.ok || !d.ok) throw new Error(d.error || res.status);
+          meta.textContent = `[离线归档] ${name}`;
+          out.style.display = 'block';
+          out.value = d.content || '';
+          document.getElementById('copyScrapeBtn').style.display = 'inline-block';
+        } else if (arcop === 'del') {
+          const res = await fetch('./api/clips/' + encodeURIComponent(name), { method: 'DELETE', headers: apiHeaders('clip_delete') });
+          const d = await res.json().catch(() => ({}));
+          if (clearPinOn401(res)) { meta.textContent = d.message || 'PIN 错误'; return; }
+          if (!res.ok || !d.ok) throw new Error(d.message || res.status);
+          meta.textContent = `已删除离线归档: ${name}`;
+          await loadArchives();
+        }
+      } catch (err) { meta.textContent = '操作失败: ' + err.message; }
+      finally { btn.disabled = false; }
+    });
+
+    // === SSE 零轮询实时同步（剪贴板 / 快传文件 / 归档 / 情报自动刷新） ===
+    let sseAbort = null;
+    let sseRetryTimer = null;
+    function stopSseStream() {
+      if (sseRetryTimer) { clearTimeout(sseRetryTimer); sseRetryTimer = null; }
+      if (sseAbort) { sseAbort.abort(); sseAbort = null; }
+    }
+    async function startSseStream() {
+      if (!serverInfo || window.LocalBoxAndroid) return;
+      if (serverInfo.auth_required && !cachedPin) return;
+      stopSseStream();
+      const ac = new AbortController();
+      sseAbort = ac;
+      try {
+        const res = await fetch('./api/events', { cache: 'no-store', headers: apiHeaders(), signal: ac.signal });
+        if (clearPinOn401(res)) return;
+        if (!res.ok || !res.body) throw new Error(`HTTP ${res.status}`);
+        const reader = res.body.getReader();
+        const decoder = new TextDecoder();
+        let buf = '';
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += decoder.decode(value, { stream: true });
+          const frames = buf.split(/\r?\n\r?\n/);
+          buf = frames.pop() || '';
+          for (const frame of frames) {
+            const dataLine = frame.split(/\r?\n/).find(l => l.startsWith('data:'));
+            if (!dataLine) continue;
+            try {
+              const ev = JSON.parse(dataLine.slice(5).trim());
+              if (ev.kind === 'clip' && document.getElementById('view-share').classList.contains('active')) {
+                if (document.activeElement === document.getElementById('clipText')) {
+                  document.getElementById('clipStatus').textContent = '远端剪贴板已更新，点“拉取最新”获取。';
+                } else {
+                  loadClipboard();
+                }
+              } else if (ev.kind === 'files' && document.getElementById('view-share').classList.contains('active')) {
+                loadLanFiles();
+              } else if (ev.kind === 'clips' && document.getElementById('archivePanel').style.display !== 'none') {
+                loadArchives();
+              } else if (ev.kind === 'intel') {
+                loadIntel();
+              }
+            } catch {}
+          }
+        }
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+      if (sseAbort === ac && serverInfo && (!serverInfo.auth_required || cachedPin)) {
+        sseRetryTimer = setTimeout(startSseStream, 5000);
+      }
+    }
+    window.addEventListener('beforeunload', stopSseStream);
+
+    // === PDF 逐页转高清图片 (pdf.js 懒加载 + 离线优先) ===
+    let pdfJsLoadingPromise = null;
+    let pdfJsIsLocal = false;
+    let pdfJsWorkerUrl = '';
+    function loadScriptTag(src) {
+      return new Promise((res, rej) => {
+        const el = document.createElement('script');
+        el.src = src;
+        el.onload = res;
+        el.onerror = () => { el.remove(); rej(new Error('load failed')); };
+        document.head.appendChild(el);
+      });
+    }
+    async function ensurePdfJs(statusEl) {
+      if (window.pdfjsLib && window.pdfjsLib.GlobalWorkerOptions.workerSrc) return;
+      if (pdfJsLoadingPromise) return pdfJsLoadingPromise;
+      pdfJsLoadingPromise = (async () => {
+        const srcs = [
+          ['./vendor/pdf.min.js', './vendor/pdf.worker.min.js', true],
+          ['https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js', 'https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js', false],
+          ['https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js', 'https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js', false],
+        ];
+        for (const [s, w, isLocal] of srcs) {
+          try {
+            if (statusEl) statusEl.textContent = isLocal ? '检查本地 pdf.js...' : '正在按需加载 pdf.js...';
+            if (!window.pdfjsLib) await loadScriptTag(s);
+            if (window.pdfjsLib) {
+              pdfJsIsLocal = isLocal;
+              pdfJsWorkerUrl = w;
+              window.pdfjsLib.GlobalWorkerOptions.workerSrc = w;
+              if (!isLocal && !(window.pdfjsWorker && window.pdfjsWorker.WorkerMessageHandler)) {
+                try { await loadScriptTag(w); } catch {}
+              }
+              return;
+            }
+          } catch {}
+        }
+        throw new Error('加载 pdf.js 失败（断网请运行 python pipeline/fetch_vendor.py）');
+      })().finally(() => { pdfJsLoadingPromise = null; });
+      return pdfJsLoadingPromise;
+    }
+
+    document.getElementById('pdf2ImgBtn').addEventListener('click', async (ev) => {
+      const _btn = ev.currentTarget;
+      if (_btn.disabled) return;
+      _btn.disabled = true;
+      const st = document.getElementById('pdf2ImgStatus');
+      const file = relayInputs.pdf2Img || document.getElementById('pdf2ImgInput').files[0];
+      if (!file) { st.textContent = '请先选择 PDF 文件。'; _btn.disabled = false; return; }
+      const fmt = document.getElementById('pdf2ImgFmt').value || 'image/png';
+      const ext = fmt === 'image/jpeg' ? 'jpg' : 'png';
+      const scale = Math.min(3, Math.max(1, Number(document.getElementById('pdf2ImgScale').value) || 2));
+      const rangeExpr = document.getElementById('pdf2ImgRange').value.trim();
+      let pdfDoc = null;
+      try {
+        await ensurePdfJs(st);
+        st.textContent = '正在解析 PDF 页面...';
+        const rawBytes = new Uint8Array(await file.arrayBuffer());
+        if (pdfJsIsLocal) {
+          try {
+            pdfDoc = await window.pdfjsLib.getDocument({ data: rawBytes.slice() }).promise;
+          } catch {
+            if (!(window.pdfjsWorker && window.pdfjsWorker.WorkerMessageHandler) && pdfJsWorkerUrl) {
+              try { await loadScriptTag(pdfJsWorkerUrl); } catch {}
+            }
+            pdfDoc = await window.pdfjsLib.getDocument({ data: rawBytes.slice(), disableWorker: true }).promise;
+          }
+        } else {
+          pdfDoc = await window.pdfjsLib.getDocument({ data: rawBytes, disableWorker: true }).promise;
+        }
+        const total = pdfDoc.numPages;
+        const indices = rangeExpr
+          ? parsePageRange(rangeExpr, total)
+          : Array.from({ length: total }, (_, i) => i);
+        if (!indices.length) { st.textContent = `页码无效（原文档共 ${total} 页）。`; return; }
+        const stem = file.name.replace(/\.pdf$/i, '');
+        let firstOut = null;
+        for (let k = 0; k < indices.length; k++) {
+          const pno = indices[k] + 1;
+          st.textContent = `正在渲染第 ${pno} 页 (${k + 1}/${indices.length})...`;
+          const page = await pdfDoc.getPage(pno);
+          const vp = page.getViewport({ scale });
+          const c = document.createElement('canvas');
+          c.width = Math.round(vp.width);
+          c.height = Math.round(vp.height);
+          const ctx = c.getContext('2d');
+          if (fmt === 'image/jpeg') {
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, c.width, c.height);
+          }
+          await page.render({ canvasContext: ctx, viewport: vp }).promise;
+          const blob = await new Promise((res, rej) => c.toBlob(b => b ? res(b) : rej(new Error('画布导出失败')), fmt, 0.92));
+          c.width = 0; c.height = 0;
+          const outName = `${stem}_p${pno}.${ext}`;
+          if (!firstOut) firstOut = { blob, outName };
+          downloadBlob(blob, outName);
+          if (indices.length > 1) await new Promise(res => setTimeout(res, 120));
+        }
+        if (firstOut) offerRelay(firstOut.blob, firstOut.outName);
+        st.textContent = `导出完成：共 ${indices.length} 页 (${ext.toUpperCase()} ${scale}x)`;
+      } catch (err) {
+        st.textContent = '转换失败: ' + err.message;
+      } finally {
+        if (pdfDoc) {
+          try { await pdfDoc.destroy(); } catch {}
+        }
+        _btn.disabled = false;
+      }
+    });
+
+    // === 安卓系统「分享菜单」接入 (ACTION_SEND 文本/链接/图片) ===
+    window.__onAndroidShare = async function(payload) {
+      if (!payload || typeof payload !== 'object') return;
+      if (payload.type === 'text' && payload.text) {
+        const txt = String(payload.text).trim();
+        const urlMatch = txt.match(/https?:\/\/[^\s<>"]+/i);
+        const cleanUrl = urlMatch ? urlMatch[0].replace(/[.,;:!?)\]}'"、，。！？）】》”’]+$/, '') : '';
+        if (cleanUrl) {
+          switchView('text');
+          document.getElementById('urlCleanIn').value = cleanUrl;
+          document.getElementById('scrapeUrlIn').value = cleanUrl;
+          document.getElementById('urlCleanBtn').click();
+          document.getElementById('tool-url-jwt').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else {
+          switchView('text');
+          document.getElementById('textIn').value = txt;
+          document.getElementById('textIn').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+      } else if (payload.type === 'image' && payload.id && window.LocalBoxAndroid && typeof window.LocalBoxAndroid.readSharedChunk === 'function') {
+        try {
+          const totalSize = Number(payload.size) || 0;
+          const parts = [];
+          const CHUNK = 48 * 1024;
+          for (let off = 0; off < totalSize; off += CHUNK) {
+            const b64 = window.LocalBoxAndroid.readSharedChunk(payload.id, off, Math.min(CHUNK, totalSize - off));
+            if (!b64) break;
+            const bin = atob(b64);
+            const arr = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+            parts.push(arr);
+          }
+          window.LocalBoxAndroid.releaseShared(payload.id);
+          const blob = new Blob(parts, { type: payload.mime || 'image/png' });
+          const fname = payload.name || 'shared-image.png';
+          const f = new File([blob], fname, { type: blob.type });
+          switchView('img');
+          loadWatermarkFile(f);
+          offerRelay(blob, fname);
+        } catch {}
+      } else if (payload.type === 'pdf' && payload.id && window.LocalBoxAndroid && typeof window.LocalBoxAndroid.readSharedChunk === 'function') {
+        try {
+          const totalSize = Number(payload.size) || 0;
+          const parts = [];
+          const CHUNK = 48 * 1024;
+          for (let off = 0; off < totalSize; off += CHUNK) {
+            const b64 = window.LocalBoxAndroid.readSharedChunk(payload.id, off, Math.min(CHUNK, totalSize - off));
+            if (!b64) break;
+            const bin = atob(b64);
+            const arr = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) arr[i] = bin.charCodeAt(i);
+            parts.push(arr);
+          }
+          window.LocalBoxAndroid.releaseShared(payload.id);
+          const blob = new Blob(parts, { type: 'application/pdf' });
+          const fname = payload.name || 'shared.pdf';
+          const f = new File([blob], fname, { type: 'application/pdf' });
+          switchView('pdf');
+          relayInputs.pdf2Img = f;
+          relayInputs.pdfWm = f;
+          document.getElementById('pdf2ImgInput').value = '';
+          document.getElementById('pdfWmInput').value = '';
+          document.getElementById('pdf2ImgStatus').textContent = `已从系统分享载入: ${fname}，可直接转图片或点顶部接力栏。`;
+          offerRelay(blob, fname);
+        } catch {}
+      }
+    };
+
+
+    // === v8.0 后台 Web Worker 调度器（零卡顿哈希与 Diff） ===
+    let bgWorker = null;
+    let bgTaskSeq = 0;
+    const bgPending = new Map();
+    function runBgWorker(task, payload, transfer = []) {
+      return new Promise((resolve, reject) => {
+        if (typeof Worker === 'undefined') { reject(new Error('no worker')); return; }
+        if (!bgWorker) {
+          try {
+            bgWorker = new Worker('./worker.js');
+            bgWorker.onmessage = (ev) => {
+              const { id, ok, result, error } = ev.data || {};
+              const p = bgPending.get(id);
+              if (!p) return;
+              bgPending.delete(id);
+              if (ok) p.resolve(result);
+              else p.reject(new Error(error || '后台任务失败'));
+            };
+            bgWorker.onerror = () => {
+              bgPending.forEach(p => p.reject(new Error('worker error')));
+              bgPending.clear();
+              try { bgWorker.terminate(); } catch {}
+              bgWorker = null;
+            };
+          } catch (err) { reject(err); return; }
+        }
+        const id = ++bgTaskSeq;
+        const timer = setTimeout(() => {
+          const p = bgPending.get(id);
+          if (p) {
+            bgPending.delete(id);
+            p.reject(new Error('后台计算超时'));
+          }
+        }, 30000);
+        bgPending.set(id, {
+          resolve: (v) => { clearTimeout(timer); resolve(v); },
+          reject: (e) => { clearTimeout(timer); reject(e); },
+        });
+        try {
+          bgWorker.postMessage({ id, task, payload }, transfer);
+        } catch (err) {
+          clearTimeout(timer);
+          bgPending.delete(id);
+          reject(err);
+        }
+      });
+    }
+
+    // === v8.0 本机 FFmpeg 音视频工坊 ===
+    function syncMediaInputs() {
+      const op = document.getElementById('mediaOp').value;
+      document.getElementById('mediaStart').style.display = 'inline-block';
+      document.getElementById('mediaEnd').style.display = op === 'gif' ? 'none' : 'inline-block';
+      document.getElementById('mediaAudioFmt').style.display = op === 'audio' ? 'inline-block' : 'none';
+      document.getElementById('mediaGifDur').style.display = op === 'gif' ? 'inline-block' : 'none';
+      document.getElementById('mediaGifFps').style.display = op === 'gif' ? 'inline-block' : 'none';
+      document.getElementById('mediaWidth').style.display = (op === 'gif' || op === 'compress') ? 'inline-block' : 'none';
+      document.getElementById('mediaCrf').style.display = op === 'compress' ? 'inline-block' : 'none';
+      if (op === 'compress' && document.getElementById('mediaWidth').value === '480') {
+        document.getElementById('mediaWidth').value = '0';
+      } else if (op === 'gif' && document.getElementById('mediaWidth').value === '0') {
+        document.getElementById('mediaWidth').value = '480';
+      }
+    }
+    document.getElementById('mediaOp').addEventListener('change', syncMediaInputs);
+    syncMediaInputs();
+
+    document.getElementById('mediaRunBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const st = document.getElementById('mediaStatus');
+      const wrap = document.getElementById('mediaProgWrap');
+      const bar = document.getElementById('mediaProgBar');
+      const f = relayInputs.media || document.getElementById('mediaInput').files[0];
+      if (!serverInfo || !serverInfo.ffmpeg_available) { st.textContent = '未检测到本机 ffmpeg。'; return; }
+      if (!f) { st.textContent = '请先选择视频或音频文件。'; return; }
+      if (f.size > 100 * 1024 * 1024) { st.textContent = '单文件媒体处理上限 100MB。'; return; }
+      if (!ensurePinIfNeeded()) return;
+      btn.disabled = true;
+      wrap.style.display = 'block';
+      bar.style.width = '0%';
+      const op = document.getElementById('mediaOp').value;
+      const qs = new URLSearchParams({ op });
+      const sVal = document.getElementById('mediaStart').value.trim();
+      const eVal = document.getElementById('mediaEnd').value.trim();
+      if (sVal) qs.set('start', sVal);
+      if (op !== 'gif' && eVal) qs.set('end', eVal);
+      if (op === 'audio') qs.set('fmt', document.getElementById('mediaAudioFmt').value);
+      if (op === 'gif') {
+        qs.set('duration', document.getElementById('mediaGifDur').value || '8');
+        qs.set('fps', document.getElementById('mediaGifFps').value || '12');
+        qs.set('width', document.getElementById('mediaWidth').value || '480');
+      }
+      if (op === 'compress') {
+        qs.set('crf', document.getElementById('mediaCrf').value || '28');
+        qs.set('width', document.getElementById('mediaWidth').value || '0');
+      }
+      st.textContent = '正在上传至本机 FFmpeg 处理...';
+      try {
+        const res = await xhrUploadWithProgress(
+          './api/media?' + qs.toString(),
+          { 'X-Filename': encodeURIComponent(f.name), ...apiHeaders('media') },
+          f,
+          (pct) => {
+            bar.style.width = pct + '%';
+            st.textContent = pct < 100 ? `正在传输文件 (${pct}%)...` : '本机 FFmpeg 正在转码，请稍候...';
+          },
+          'blob'
+        );
+        if (clearPinOn401(res)) { st.textContent = 'PIN 错误，请重试。'; return; }
+        if (!res.ok) {
+          let errMsg = `处理失败 (${res.status})`;
+          try {
+            const txt = (res.response && typeof res.response.text === 'function') ? await res.response.text() : '';
+            const d = JSON.parse(txt);
+            if (d.message) errMsg = d.message;
+          } catch {}
+          throw new Error(errMsg);
+        }
+        const outBlob = res.response;
+        const rawName = res.getHeader('X-Output-Filename') || ('localbox_' + op + '.bin');
+        let outName = rawName;
+        try { outName = decodeURIComponent(rawName); } catch {}
+        downloadBlob(outBlob, outName);
+        st.textContent = `处理完成：已输出 ${outName} (${(outBlob.size / 1024).toFixed(1)} KB)`;
+      } catch (err) {
+        st.textContent = '处理失败: ' + err.message;
+      } finally {
+        btn.disabled = false;
+        setTimeout(() => { wrap.style.display = 'none'; bar.style.width = '0%'; }, 900);
+      }
+    });
+
+    // === v8.0 复制 MCP 配置 ===
+    document.getElementById('copyMcpBtn').addEventListener('click', async (ev) => {
+      const ok = await copyTextSafe(document.getElementById('mcpConfigOut').value);
+      ev.currentTarget.textContent = ok ? '已复制' : '失败';
+      setTimeout(() => { ev.currentTarget.textContent = '复制 MCP 配置'; }, 1200);
+    });
+
+
+    // === v8.1 跨端共享剪贴板历史（20 条环状记忆） ===
+    let clipHistoryCache = [];
+    function renderClipHistory(list) {
+      clipHistoryCache = Array.isArray(list) ? list : [];
+      const wrap = document.getElementById('clipHistWrap');
+      const box = document.getElementById('clipHistoryList');
+      if (!clipHistoryCache.length) {
+        wrap.style.display = 'none';
+        box.innerHTML = '';
+        return;
+      }
+      wrap.style.display = 'block';
+      box.innerHTML = clipHistoryCache.map((item, idx) => {
+        const preview = String(item.text || '').replace(/\s+/g, ' ').slice(0, 72);
+        const tstr = item.ts ? new Date(item.ts).toLocaleTimeString() : '';
+        return `
+          <div class="file-row mono">
+            <span title="${esc(item.text || '')}">${esc(preview)}${(item.text || '').length > 72 ? '...' : ''} <span class="muted">(${esc(tstr)})</span></span>
+            <div class="meta-left">
+              <button class="btn" data-cliphist="copy" data-idx="${idx}">复制</button>
+              <button class="btn" data-cliphist="use" data-idx="${idx}">回填</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+    document.getElementById('clipHistoryList').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-cliphist]');
+      if (!btn) return;
+      const item = clipHistoryCache[Number(btn.dataset.idx)];
+      if (!item) return;
+      if (btn.dataset.cliphist === 'copy') {
+        const ok = await copyTextSafe(item.text || '');
+        btn.textContent = ok ? '已复制' : '失败';
+        setTimeout(() => { btn.textContent = '复制'; }, 1000);
+      } else if (btn.dataset.cliphist === 'use') {
+        document.getElementById('clipText').value = item.text || '';
+        document.getElementById('clipStatus').textContent = '已回填历史记录到编辑框。';
+      }
+    });
+    document.getElementById('clipHistClearBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const st = document.getElementById('clipStatus');
+      if (!serverInfo || !ensurePinIfNeeded()) return;
+      btn.disabled = true;
+      try {
+        const res = await fetch('./api/clip/history', { method: 'DELETE', headers: apiHeaders('clip_clear') });
+        if (clearPinOn401(res)) { st.textContent = 'PIN 错误'; return; }
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        renderClipHistory([]);
+        st.textContent = '已清空剪贴板历史。';
+      } catch (e) { st.textContent = '清空失败: ' + e.message; }
+      finally { btn.disabled = false; }
+    });
+
+    // === v8.1 纯本地零依赖 ZIP 打包与按需解包 (CRC32 + 原生 Deflate-Raw) ===
+    const ZIP_CRC_TABLE = (() => {
+      const t = new Uint32Array(256);
+      for (let i = 0; i < 256; i++) {
+        let c = i;
+        for (let k = 0; k < 8; k++) c = (c & 1) ? (0xedb88320 ^ (c >>> 1)) : (c >>> 1);
+        t[i] = c >>> 0;
+      }
+      return t;
+    })();
+    function zipCrc32(bytes) {
+      let crc = 0xffffffff;
+      for (let i = 0; i < bytes.length; i++) crc = ZIP_CRC_TABLE[(crc ^ bytes[i]) & 0xff] ^ (crc >>> 8);
+      return (crc ^ 0xffffffff) >>> 0;
+    }
+    async function zipStreamTransform(bytes, StreamCtor) {
+      const ds = new StreamCtor('deflate-raw');
+      const writer = ds.writable.getWriter();
+      const reader = ds.readable.getReader();
+      const writePromise = (async () => {
+        try {
+          await writer.write(bytes);
+          await writer.close();
+        } catch {}
+      })();
+      const chunks = [];
+      let total = 0;
+      try {
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          chunks.push(value);
+          total += value.length;
+        }
+      } finally {
+        await writePromise;
+      }
+      const out = new Uint8Array(total);
+      let off = 0;
+      for (const ch of chunks) { out.set(ch, off); off += ch.length; }
+      return out;
+    }
+    function toDosDateTime(ms) {
+      const d = new Date(ms || Date.now());
+      const year = Math.max(1980, Math.min(2107, d.getFullYear()));
+      const dosTime = ((d.getHours() & 31) << 11) | ((d.getMinutes() & 63) << 5) | ((d.getSeconds() >> 1) & 31);
+      const dosDate = (((year - 1980) & 127) << 9) | (((d.getMonth() + 1) & 15) << 5) | (d.getDate() & 31);
+      return { dosTime, dosDate };
+    }
+    function decodeZipEntryName(rawBytes, utf8Flag) {
+      if (utf8Flag) return new TextDecoder('utf-8').decode(rawBytes);
+      try {
+        return new TextDecoder('utf-8', { fatal: true }).decode(rawBytes);
+      } catch {
+        try {
+          return new TextDecoder('gb18030').decode(rawBytes);
+        } catch {
+          return new TextDecoder('utf-8').decode(rawBytes);
+        }
+      }
+    }
+    async function buildZipBlob(files) {
+      const enc = new TextEncoder();
+      const localParts = [];
+      const centralParts = [];
+      const usedNames = new Set();
+      let offset = 0;
+      const canDeflate = typeof CompressionStream === 'function';
+      for (const f of files) {
+        const raw = new Uint8Array(await f.arrayBuffer());
+        let entryName = (f.name || 'file.bin').replace(/^[\\/]+/, '') || 'file.bin';
+        if (usedNames.has(entryName.toLowerCase())) {
+          const dot = entryName.lastIndexOf('.');
+          const stem = dot > 0 ? entryName.slice(0, dot) : entryName;
+          const ext = dot > 0 ? entryName.slice(dot) : '';
+          let seq = 2;
+          while (usedNames.has(`${stem}_${seq}${ext}`.toLowerCase())) seq++;
+          entryName = `${stem}_${seq}${ext}`;
+        }
+        usedNames.add(entryName.toLowerCase());
+        const nameBytes = enc.encode(entryName);
+        const { dosTime, dosDate } = toDosDateTime(f.lastModified);
+        const crc = zipCrc32(raw);
+        let method = 0;
+        let comp = raw;
+        if (canDeflate && raw.length > 64) {
+          try {
+            const def = await zipStreamTransform(raw, CompressionStream);
+            if (def.length < raw.length) { comp = def; method = 8; }
+          } catch {}
+        }
+        const lh = new ArrayBuffer(30);
+        const ldv = new DataView(lh);
+        ldv.setUint32(0, 0x04034b50, true);
+        ldv.setUint16(4, 20, true);
+        ldv.setUint16(6, 0x0800, true);
+        ldv.setUint16(8, method, true);
+        ldv.setUint16(10, dosTime, true);
+        ldv.setUint16(12, dosDate, true);
+        ldv.setUint32(14, crc, true);
+        ldv.setUint32(18, comp.length, true);
+        ldv.setUint32(22, raw.length, true);
+        ldv.setUint16(26, nameBytes.length, true);
+        localParts.push(new Uint8Array(lh), nameBytes, comp);
+
+        const ch = new ArrayBuffer(46);
+        const cdv = new DataView(ch);
+        cdv.setUint32(0, 0x02014b50, true);
+        cdv.setUint16(4, 20, true);
+        cdv.setUint16(6, 20, true);
+        cdv.setUint16(8, 0x0800, true);
+        cdv.setUint16(10, method, true);
+        cdv.setUint16(12, dosTime, true);
+        cdv.setUint16(14, dosDate, true);
+        cdv.setUint32(16, crc, true);
+        cdv.setUint32(20, comp.length, true);
+        cdv.setUint32(24, raw.length, true);
+        cdv.setUint16(28, nameBytes.length, true);
+        cdv.setUint32(42, offset, true);
+        centralParts.push(new Uint8Array(ch), nameBytes);
+
+        offset += 30 + nameBytes.length + comp.length;
+      }
+      const cdSize = centralParts.reduce((s, p) => s + p.length, 0);
+      const eocd = new ArrayBuffer(22);
+      const edv = new DataView(eocd);
+      edv.setUint32(0, 0x06054b50, true);
+      edv.setUint16(8, files.length, true);
+      edv.setUint16(10, files.length, true);
+      edv.setUint32(12, cdSize, true);
+      edv.setUint32(16, offset, true);
+      return new Blob([...localParts, ...centralParts, new Uint8Array(eocd)], { type: 'application/zip' });
+    }
+    function parseZipEntries(bytes) {
+      const dv = new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
+      let eocdPos = -1;
+      const minPos = Math.max(0, bytes.length - 65557);
+      for (let i = bytes.length - 22; i >= minPos; i--) {
+        if (dv.getUint32(i, true) === 0x06054b50) { eocdPos = i; break; }
+      }
+      if (eocdPos < 0) throw new Error('不是有效的 ZIP 压缩包');
+      const count = dv.getUint16(eocdPos + 10, true);
+      const cdOff = dv.getUint32(eocdPos + 16, true);
+      if (count === 0xffff || cdOff === 0xffffffff) throw new Error('暂不支持 ZIP64 超大压缩包');
+      const entries = [];
+      let pos = cdOff;
+      for (let i = 0; i < count; i++) {
+        if (pos + 46 > bytes.length || dv.getUint32(pos, true) !== 0x02014b50) break;
+        const flags = dv.getUint16(pos + 8, true);
+        const method = dv.getUint16(pos + 10, true);
+        const crc = dv.getUint32(pos + 16, true);
+        const compSize = dv.getUint32(pos + 20, true);
+        const uncompSize = dv.getUint32(pos + 24, true);
+        const nameLen = dv.getUint16(pos + 28, true);
+        const extraLen = dv.getUint16(pos + 30, true);
+        const cmtLen = dv.getUint16(pos + 32, true);
+        const lhOff = dv.getUint32(pos + 42, true);
+        if (compSize === 0xffffffff || uncompSize === 0xffffffff || lhOff === 0xffffffff) {
+          throw new Error('暂不支持 ZIP64 超大压缩包');
+        }
+        if (pos + 46 + nameLen > bytes.length) break;
+        const name = decodeZipEntryName(bytes.subarray(pos + 46, pos + 46 + nameLen), (flags & 0x0800) !== 0);
+        pos += 46 + nameLen + extraLen + cmtLen;
+        if (name.endsWith('/') || name.endsWith('\\')) continue;
+        entries.push({ name, method, crc, compSize, uncompSize, lhOff, encrypted: (flags & 1) !== 0 });
+      }
+      return entries;
+    }
+    let loadedZipBytes = null;
+    let loadedZipEntries = [];
+    document.getElementById('zipPackBtn').addEventListener('click', async (ev) => {
+      const btn = ev.currentTarget;
+      const st = document.getElementById('zipBoxStatus');
+      const files = Array.from(document.getElementById('zipPackInput').files || []);
+      if (!files.length) { st.textContent = '请先选择至少 1 个待打包文件。'; return; }
+      const total = files.reduce((s, f) => s + f.size, 0);
+      if (total > 120 * 1024 * 1024) { st.textContent = '本地打包总大小上限 120MB。'; return; }
+      btn.disabled = true;
+      st.textContent = `正在本地压缩打包 ${files.length} 个文件...`;
+      try {
+        const blob = await buildZipBlob(files);
+        downloadBlob(blob, `localbox-pack-${Date.now()}.zip`);
+        st.textContent = `打包完成：共 ${files.length} 个文件 (${(blob.size / 1024).toFixed(1)} KB)`;
+      } catch (err) { st.textContent = '打包失败: ' + err.message; }
+      finally { btn.disabled = false; }
+    });
+    document.getElementById('zipUnpackInput').addEventListener('change', async (e) => {
+      const f = e.target.files[0];
+      e.target.value = '';
+      const st = document.getElementById('zipBoxStatus');
+      const box = document.getElementById('zipEntryList');
+      if (!f) return;
+      if (f.size > 120 * 1024 * 1024) { st.textContent = '单次解包 ZIP 上限 120MB。'; return; }
+      try {
+        loadedZipBytes = new Uint8Array(await f.arrayBuffer());
+        loadedZipEntries = parseZipEntries(loadedZipBytes);
+        st.textContent = `已解析 ${f.name}：共 ${loadedZipEntries.length} 个文件，点击任意条目按需提取。`;
+        box.innerHTML = loadedZipEntries.map((ent, idx) => `
+          <div class="file-row mono">
+            <span>${esc(ent.name)} <span class="muted">(${(ent.uncompSize / 1024).toFixed(1)} KB${ent.encrypted ? ' · 加密' : ''})</span></span>
+            <button class="btn" data-zipext="${idx}" ${ent.encrypted ? 'disabled' : ''}>提取</button>
+          </div>
+        `).join('') || '<div class="mono muted">该 ZIP 内没有可提取的文件。</div>';
+      } catch (err) {
+        loadedZipBytes = null; loadedZipEntries = []; box.innerHTML = '';
+        st.textContent = '解析失败: ' + err.message;
+      }
+    });
+    document.getElementById('zipEntryList').addEventListener('click', async (e) => {
+      const btn = e.target.closest('[data-zipext]');
+      if (!btn || btn.disabled || !loadedZipBytes) return;
+      const ent = loadedZipEntries[Number(btn.dataset.zipext)];
+      const st = document.getElementById('zipBoxStatus');
+      if (!ent) return;
+      btn.disabled = true;
+      try {
+        const dv = new DataView(loadedZipBytes.buffer, loadedZipBytes.byteOffset, loadedZipBytes.byteLength);
+        if (ent.lhOff + 30 > loadedZipBytes.length || dv.getUint32(ent.lhOff, true) !== 0x04034b50) throw new Error('压缩条目头损坏');
+        const nLen = dv.getUint16(ent.lhOff + 26, true);
+        const eLen = dv.getUint16(ent.lhOff + 28, true);
+        const dataStart = ent.lhOff + 30 + nLen + eLen;
+        if (dataStart + ent.compSize > loadedZipBytes.length) throw new Error('压缩包数据截断或已损坏');
+        const compSlice = loadedZipBytes.subarray(dataStart, dataStart + ent.compSize);
+        let outBytes;
+        if (ent.method === 0) {
+          outBytes = compSlice;
+        } else if (ent.method === 8) {
+          if (typeof DecompressionStream !== 'function') throw new Error('当前浏览器不支持原生 Deflate 解压');
+          outBytes = await zipStreamTransform(compSlice, DecompressionStream);
+        } else {
+          throw new Error(`不支持的压缩算法 (${ent.method})`);
+        }
+        if (zipCrc32(outBytes) !== ent.crc) throw new Error('文件 CRC32 校验失败，压缩包可能已损坏');
+        const baseName = ent.name.split(/[\\/]/).pop() || 'extracted.bin';
+        const lowName = baseName.toLowerCase();
+        const mime = lowName.endsWith('.pdf') ? 'application/pdf'
+          : (lowName.endsWith('.png') ? 'image/png'
+          : ((lowName.endsWith('.jpg') || lowName.endsWith('.jpeg')) ? 'image/jpeg'
+          : (lowName.endsWith('.webp') ? 'image/webp'
+          : (lowName.endsWith('.gif') ? 'image/gif'
+          : (lowName.endsWith('.mp4') ? 'video/mp4'
+          : (lowName.endsWith('.mp3') ? 'audio/mpeg'
+          : (lowName.endsWith('.wav') ? 'audio/wav'
+          : (lowName.endsWith('.m4a') ? 'audio/mp4'
+          : ((lowName.endsWith('.txt') || lowName.endsWith('.md')) ? 'text/plain;charset=utf-8'
+          : (lowName.endsWith('.json') ? 'application/json' : 'application/octet-stream'))))))))));
+        const blob = new Blob([outBytes], { type: mime });
+        downloadBlob(blob, baseName);
+        st.textContent = `已提取: ${baseName} (${(outBytes.length / 1024).toFixed(1)} KB)`;
+      } catch (err) { st.textContent = '提取失败: ' + err.message; }
+      finally { btn.disabled = false; }
     });
 
     if (!window.LocalBoxAndroid && window.isSecureContext && 'serviceWorker' in navigator) {

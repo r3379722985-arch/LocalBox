@@ -70,7 +70,7 @@ def run_pipeline(only_source: str = "", dry_run: bool = False, no_ai: bool = Fal
             print(f"[WARN] 未匹配到名称包含 '{only_source}' 的信息源")
             return {"new": 0, "dropped": 0, "sources": []}
 
-    max_workers = int(settings.get("max_workers", 6))
+    max_workers = max(1, int(settings.get("max_workers", 6)))
     retries = int(settings.get("http_retries", 2))
     ai_max = int(settings.get("ai_max_items_per_run", 20))
     ai_used = 0
@@ -118,7 +118,7 @@ def run_pipeline(only_source: str = "", dry_run: bool = False, no_ai: bool = Fal
                 })
                 continue
 
-            if src.get("type") == "auth" and src.get("local_only", True) and os.getenv("CI", "").lower() == "true":
+            if str(src.get("type", "rss")).lower() == "auth" and src.get("local_only", True) and os.getenv("CI", "").lower() == "true":
                 source_status.append({
                     "name": src["name"],
                     "type": "auth",
@@ -209,6 +209,10 @@ def run_pipeline(only_source: str = "", dry_run: bool = False, no_ai: bool = Fal
             notify_high_value(all_new_items)
             if pruned > 0:
                 print(f"[CLEAN] 已清理 {pruned} 条过期历史记录")
+            try:
+                conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+            except Exception:
+                pass
     finally:
         conn.close()
 

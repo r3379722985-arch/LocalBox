@@ -14,7 +14,7 @@
   <aside class="sidebar">
     <div class="brand">
       <span>LOCALBOX</span>
-      <span class="mono muted">v6.9.3</span>
+      <span class="mono muted">v8.1</span>
     </div>
     <button class="nav-btn active" data-view="intel">情报流</button>
     <button class="nav-btn" data-view="search">聚合搜索</button>
@@ -39,6 +39,11 @@
     </header>
 
     <main class="content">
+      <div id="relayBar" class="relay-bar">
+        <span id="relayLabel" class="relay-title mono"></span>
+        <div id="relayActions" class="meta-left"></div>
+        <button id="relayCloseBtn" class="btn" style="margin-left:auto">关闭</button>
+      </div>
       <!-- 1. 情报流 + 单页即抓 -->
       <section id="view-intel" class="view active">
         <div class="row">
@@ -65,9 +70,18 @@
             <input id="scrapeUrlIn" type="text" placeholder="贴入任意公网网页链接，一键去噪提取纯文本/Markdown..." style="flex:1;min-width:220px" />
             <button id="scrapeBtn" class="btn btn-primary">抓取单篇</button>
             <button id="copyScrapeBtn" class="btn" style="display:none">复制正文</button>
+            <button id="saveArchiveBtn" class="btn" style="display:none">归档到本地</button>
+            <button id="toggleArchivesBtn" class="btn">离线归档库</button>
           </div>
           <div id="scrapeMeta" class="mono muted"></div>
           <textarea id="scrapeOut" rows="6" readonly style="display:none;margin-top:6px"></textarea>
+          <div id="archivePanel" style="display:none;border-top:1px solid var(--border);margin-top:10px;padding-top:10px">
+            <div class="row" style="margin-bottom:6px">
+              <span class="mono muted">已归档离线网页（自动纳入「本地文档/笔记」全文检索，原网页 404 也不丢）</span>
+              <button id="reloadArchivesBtn" class="btn" style="margin-left:auto">刷新</button>
+            </div>
+            <div id="archiveList"></div>
+          </div>
         </div>
 
         <div id="collectBanner" class="card mono" style="display:none"></div>
@@ -111,27 +125,18 @@
         <div id="shareOfflineNotice" class="card mono muted">
           当前为静态网页模式。如需手机与电脑同 Wi-Fi 互传文件和共享剪贴板，请在电脑双击 start-lan.bat 启动本地服务。
         </div>
-        <div id="apkLanLaunchCard" class="card" style="display:none">
-          <div class="section-title">连接电脑局域网快传（在系统浏览器打开）</div>
-          <div class="mono muted" style="margin-bottom:8px">安卓离线 APK 运行在严格 HTTPS 离线容器中，无法直连电脑明文 HTTP。请在电脑双击 start-lan.bat 后输入终端显示的地址（或直接用手机相机扫码），点击下方按钮在系统浏览器打开快传页：</div>
-          <div class="row" style="margin-bottom:6px">
-            <input id="apkLanUrlIn" type="text" placeholder="例如 http://192.168.1.10:8080" style="flex:1;min-width:200px" />
-            <button id="apkLanOpenBtn" class="btn btn-primary">系统浏览器打开</button>
-          </div>
-          <div id="apkLanStatus" class="mono muted"></div>
-        </div>
         <div id="shareLocalArea" style="display:none">
           <div id="lanQrCard" class="card" style="display:none">
             <div class="section-title">手机同 Wi-Fi 扫码直连</div>
             <div class="row">
               <select id="lanUrlSelect" style="width:auto;min-width:220px"></select>
               <button id="lanQrBtn" class="btn btn-primary">生成扫码链接</button>
-              <span id="lanQrHint" class="mono muted">手机扫码直接打开，无需手动输入局域网 IP。</span>
+              <span id="lanQrHint" class="mono muted">手机扫码自动配对免手输 8 位 PIN（60 秒单次有效）。</span>
             </div>
             <canvas id="lanQrCanvas" class="preview"></canvas>
           </div>
           <div class="card">
-            <div class="section-title">跨端共享剪贴板（电脑 / 手机实时同步文字与链接，上限 512KB）</div>
+            <div class="section-title">跨端共享剪贴板（电脑 / 手机实时同步文字与链接）</div>
             <textarea id="clipText" rows="5" placeholder="在这里粘贴长文本或链接，点同步后另一台设备刷新即得..."></textarea>
             <div class="row" style="margin-top:8px;margin-bottom:0">
               <button id="clipSaveBtn" class="btn btn-primary">同步到局域网</button>
@@ -139,13 +144,22 @@
               <button id="clipCopyBtn" class="btn">复制内容</button>
               <span id="clipStatus" class="mono muted"></span>
             </div>
+            <div id="clipHistWrap" style="display:none;margin-top:10px;border-top:1px solid var(--border);padding-top:8px">
+              <div class="row" style="margin-bottom:6px">
+                <span class="mono muted">最近剪贴板历史（最多 20 条，点复制或回填，MCP Agent 也可读写）</span>
+                <button id="clipHistClearBtn" class="btn" style="margin-left:auto">清空历史</button>
+              </div>
+              <div id="clipHistoryList"></div>
+            </div>
           </div>
           <div class="card">
             <div class="section-title">局域网免登录文件快传（单文件上限 100MB，存至 data/lan_share）</div>
             <div id="lanDrop" class="dropzone mono">点击选择或拖入文件上传（原图 / 安装包 / 文档不压缩）</div>
             <input type="file" id="lanFileInput" multiple style="display:none" />
+            <div id="lanUploadProgWrap" class="prog-wrap"><div id="lanUploadProgBar" class="prog-bar"></div></div>
             <div class="row">
               <button id="lanRefreshBtn" class="btn">刷新文件列表</button>
+              <button id="lanZipBtn" class="btn">打包全部为 ZIP</button>
               <span id="lanUploadStatus" class="mono muted"></span>
             </div>
             <div id="lanFileList"></div>
@@ -247,6 +261,35 @@
           </div>
           <textarea id="ocrOut" rows="6" readonly placeholder="OCR 识别结果..."></textarea>
         </div>
+
+        <div class="card" id="tool-media" style="display:none">
+          <div class="section-title">本机 FFmpeg 音视频工坊（无损裁剪 / 提取音频 / 转高清 GIF / 视频压缩）</div>
+          <div class="row">
+            <input type="file" id="mediaInput" accept="video/*,audio/*" style="width:auto" />
+            <select id="mediaOp" style="width:auto">
+              <option value="trim">无损裁剪 (保留原画质)</option>
+              <option value="audio">提取音频 (MP3/WAV/M4A)</option>
+              <option value="gif">视频转高清 GIF</option>
+              <option value="compress">H.264 视频压缩瘦身</option>
+            </select>
+            <button id="mediaRunBtn" class="btn btn-primary">开始处理</button>
+          </div>
+          <div class="row">
+            <input type="text" id="mediaStart" placeholder="起始如 00:00:02 (可选)" style="width:165px" />
+            <input type="text" id="mediaEnd" placeholder="结束如 00:00:15 (可选)" style="width:165px" />
+            <select id="mediaAudioFmt" style="width:auto;display:none">
+              <option value="mp3">输出 MP3</option>
+              <option value="wav">输出 WAV</option>
+              <option value="m4a">输出 M4A (AAC)</option>
+            </select>
+            <input type="number" id="mediaGifDur" value="8" min="1" max="30" style="width:86px;display:none" title="GIF时长(秒)" />
+            <input type="number" id="mediaGifFps" value="12" min="5" max="25" style="width:86px;display:none" title="GIF帧率" />
+            <input type="number" id="mediaWidth" value="480" min="0" max="1920" step="40" style="width:105px;display:none" title="输出宽度(0原尺寸)" />
+            <input type="number" id="mediaCrf" value="28" min="18" max="36" style="width:88px;display:none" title="压缩等级CRF(越大越小)" />
+          </div>
+          <div id="mediaProgWrap" class="prog-wrap"><div id="mediaProgBar" class="prog-bar"></div></div>
+          <div id="mediaStatus" class="mono muted">已检测到本机 ffmpeg；所有处理均在本机完成，产物自动进入顶部接力栏。</div>
+        </div>
       </section>
 
       <!-- 5. PDF 本地合并、拆分、旋转与删页 -->
@@ -330,6 +373,25 @@
             <button id="pdfNupBtn" class="btn btn-primary">拼版并下载</button>
           </div>
           <div id="pdfNupStatus" class="mono muted">纯本地 pdf-lib 矢量无损缩放拼版，文件不上传服务器。</div>
+        </div>
+
+        <div class="card" id="tool-pdf2img">
+          <div class="section-title">PDF 逐页转高清图片（PNG / JPG，补齐图片↔PDF 双向闭环）</div>
+          <div class="row">
+            <input type="file" id="pdf2ImgInput" accept="application/pdf" style="width:auto" />
+            <input type="text" id="pdf2ImgRange" placeholder="页码如 1-3,5（留空转全部）" style="width:190px" />
+            <select id="pdf2ImgFmt" style="width:auto">
+              <option value="image/png">高清 PNG</option>
+              <option value="image/jpeg">轻量 JPG</option>
+            </select>
+            <select id="pdf2ImgScale" style="width:auto">
+              <option value="1.5">1.5x 标准</option>
+              <option value="2" selected>2x 高清</option>
+              <option value="3">3x 超清</option>
+            </select>
+            <button id="pdf2ImgBtn" class="btn btn-primary">导出图片</button>
+          </div>
+          <div id="pdf2ImgStatus" class="mono muted">纯本地 pdf.js 渲染；转换后可直接通过顶部接力栏送去 OCR 取字或加水印。</div>
         </div>
       </section>
 
@@ -467,6 +529,17 @@
             <textarea id="aesTextOut" rows="4" readonly placeholder="加密/解密结果..."></textarea>
           </div>
         </div>
+
+        <div class="card" id="tool-zip-box">
+          <div class="section-title">纯本地离线 ZIP 打包与按需解包（零外链依赖，支持中文文件名与单文件提取接力）</div>
+          <div class="row">
+            <input type="file" id="zipPackInput" multiple style="width:auto" />
+            <button id="zipPackBtn" class="btn btn-primary">打包选中文件为 ZIP</button>
+            <input type="file" id="zipUnpackInput" accept=".zip,application/zip" style="width:auto" />
+            <span id="zipBoxStatus" class="mono muted">浏览器原生 Deflate 压缩/解压，不上传服务器；解包出的单文件自动进入顶部接力栏。</span>
+          </div>
+          <div id="zipEntryList"></div>
+        </div>
       </section>
 
       <!-- 7. 运行环境、源状态与本地备份 -->
@@ -484,6 +557,22 @@
             <button id="saveRemoteBriefsBtn" class="btn btn-primary">保存并刷新</button>
           </div>
           <div id="remoteBriefsStatus" class="mono muted">联网时优先拉取远程每日更新，断网自动回退至本机缓存快照。</div>
+        </div>
+
+        <div class="card" id="tool-mcp">
+          <div class="section-title">AI Agent MCP 接口配置（接入本地情报 / 笔记 FTS5 / 归档 / OCR）</div>
+          <div class="row">
+            <span class="mono muted">将下方配置填入支持 MCP 的 AI 客户端（如 Antigravity / Cursor / Claude Desktop），替换路径即可直接调用：</span>
+            <button id="copyMcpBtn" class="btn" style="margin-left:auto">复制 MCP 配置</button>
+          </div>
+          <textarea id="mcpConfigOut" rows="6" readonly class="mono">{
+  "mcpServers": {
+    "localbox": {
+      "command": "python",
+      "args": ["-X", "utf8", "<LocalBox目录>/pipeline/mcp_server.py"]
+    }
+  }
+}</textarea>
         </div>
 
         <div class="card">

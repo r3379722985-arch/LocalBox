@@ -7,16 +7,18 @@ import android.content.ContentResolver;
 import android.content.ContentValues;
 import android.content.Context;
 import android.content.Intent;
+import android.database.Cursor;
+import android.graphics.Bitmap;
+import android.graphics.BitmapFactory;
+import android.media.ExifInterface;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
 import android.os.Environment;
 import android.provider.MediaStore;
+import android.provider.OpenableColumns;
 import android.util.Base64;
-import android.view.View;
 import android.view.ViewGroup;
-import android.view.Window;
-import android.view.WindowInsetsController;
 import android.webkit.JavascriptInterface;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -30,27 +32,45 @@ import android.widget.Toast;
 
 import androidx.webkit.WebViewAssetLoader;
 
+import com.google.mlkit.vision.common.InputImage;
+import com.google.mlkit.vision.text.Text;
+import com.google.mlkit.vision.text.TextRecognition;
+import com.google.mlkit.vision.text.TextRecognizer;
+import com.google.mlkit.vision.text.chinese.ChineseTextRecognizerOptions;
+
+import org.json.JSONObject;
+
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileOutputStream;
+import java.io.InputStream;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicReference;
 
 public class MainActivity extends Activity {
     private static final int REQ_FILE_CHOOSER = 1001;
+    private static final int MAX_SHARE_IMAGE_BYTES = 15 * 1024 * 1024;
+    private static final int MAX_SHARE_PDF_BYTES = 30 * 1024 * 1024;
+    private static final int MAX_OCR_IMAGE_BYTES = 15 * 1024 * 1024;
     private static final String ASSET_HOST = "appassets.androidplatform.net";
     private static final String ENTRY_URL = "https://" + ASSET_HOST + "/assets/public/index.html";
-    private static final int DARK_BG_COLOR = 0xFF111214;
-    private static final int LIGHT_BG_COLOR = 0xFFF5F6F8;
 
-    private LinearLayout rootLayout;
     private WebView webView;
     private ValueCallback<Uri[]> filePathCallback;
-    private long lastBackPressMs = 0L;
     private final Map<String, SaveSession> saveSessions = new ConcurrentHashMap<>();
+    private final Map<String, byte[]> sharedPayloads = new ConcurrentHashMap<>();
+    private final Map<String, ByteArrayOutputStream> ocrBuffers = new ConcurrentHashMap<>();
+    private final Object ocrLock = new Object();
+    private TextRecognizer textRecognizer;
+    private volatile boolean pageReady = false;
+    private final AtomicReference<String> pendingShareJson = new AtomicReference<>(null);
 
     private static final class SaveSession {
         final OutputStream out;
@@ -70,18 +90,18 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        rootLayout = new LinearLayout(this);
-        rootLayout.setOrientation(LinearLayout.VERTICAL);
-        rootLayout.setFitsSystemWindows(true);
-        rootLayout.setBackgroundColor(DARK_BG_COLOR);
+        LinearLayout root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setFitsSystemWindows(true);
+        root.setBackgroundColor(0xFF111214);
 
         webView = new WebView(this);
-        webView.setBackgroundColor(DARK_BG_COLOR);
-        rootLayout.addView(webView, new LinearLayout.LayoutParams(
+        webView.setBackgroundColor(0xFF111214);
+        root.addView(webView, new LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
                 ViewGroup.LayoutParams.MATCH_PARENT
         ));
-        setContentView(rootLayout);
+        setContentView(root);
 
         final WebViewAssetLoader assetLoader = new WebViewAssetLoader.Builder()
                 .addPathHandler("/assets/", new WebViewAssetLoader.AssetsPathHandler(this))
@@ -114,6 +134,13 @@ public class MainActivity extends Activity {
                 }
                 return true;
             }
+
+            @Override
+            public void onPageFinished(WebView view, String url) {
+                super.onPageFinished(view, url);
+                pageReady = true;
+                flushPendingShare();
+            }
         });
 
         webView.setWebChromeClient(new WebChromeClient() {
@@ -138,9 +165,11 @@ public class MainActivity extends Activity {
                         if (t == null) {
                             continue;
                         }
-                        String trimmed = t.trim().toLowerCase();
-                        if ("application/json".equals(trimmed) || "*/*".equals(trimmed)) {
-                            // 部分安卓文件管理器对 application/json 过滤过严导致备份文件灰显不可选，统一放开 */*
+                        String trimmed = t.trim().toLowerCase(Locale.ROOT);
+                        if ("application/json".equals(trimmed)
+                                || "application/zip".equals(trimmed)
+                                || ".zip".equals(trimmed)
+                                || "*/*".equals(trimmed)) {
                             forceAnyMime = true;
                         } else if (trimmed.contains("/")) {
                             validMimes.add(trimmed);
@@ -169,46 +198,182 @@ public class MainActivity extends Activity {
             }
         });
 
+        handleIncomingIntent(getIntent());
         webView.loadUrl(ENTRY_URL);
     }
 
-    @SuppressWarnings("deprecation")
-    private void applySystemBarTheme(boolean isLight) {
-        int bg = isLight ? LIGHT_BG_COLOR : DARK_BG_COLOR;
-        if (rootLayout != null) {
-            rootLayout.setBackgroundColor(bg);
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        handleIncomingIntent(intent);
+    }
+
+    private TextRecognizer getOcrRecognizer() {
+        synchronized (ocrLock) {
+            if (textRecognizer == null) {
+                textRecognizer = TextRecognition.getClient(
+                        new ChineseTextRecognizerOptions.Builder().build()
+                );
+            }
+            return textRecognizer;
         }
-        if (webView != null) {
-            webView.setBackgroundColor(bg);
+    }
+
+    private static String escapeJsJson(String json) {
+        if (json == null) {
+            return "null";
         }
-        Window window = getWindow();
-        if (window == null) {
+        return json.replace(String.valueOf((char) 0x2028), "\\u2028")
+                .replace(String.valueOf((char) 0x2029), "\\u2029");
+    }
+
+    private void emitOcrResult(final JSONObject payload) {
+        final String json = escapeJsJson(payload.toString());
+        runOnUiThread(() -> {
+            if (webView != null && !isFinishing() && !isDestroyed()) {
+                webView.evaluateJavascript("window.__onAndroidOcrResult && window.__onAndroidOcrResult(" + json + ");", null);
+            }
+        });
+    }
+
+    private void dispatchShareJson(final String json) {
+        if (json == null || json.isEmpty()) {
             return;
         }
-        window.setStatusBarColor(bg);
-        window.setNavigationBarColor(bg);
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) {
-            WindowInsetsController ctrl = window.getInsetsController();
-            if (ctrl != null) {
-                int mask = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS
-                        | WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS;
-                ctrl.setSystemBarsAppearance(isLight ? mask : 0, mask);
+        pendingShareJson.set(json);
+        if (pageReady) {
+            flushPendingShare();
+        }
+    }
+
+    private void flushPendingShare() {
+        if (webView == null || isFinishing() || isDestroyed()) {
+            return;
+        }
+        final String json = pendingShareJson.getAndSet(null);
+        if (json == null) {
+            return;
+        }
+        final String safeJson = escapeJsJson(json);
+        runOnUiThread(() -> {
+            if (webView != null && !isFinishing() && !isDestroyed()) {
+                webView.evaluateJavascript("window.__onAndroidShare && window.__onAndroidShare(" + safeJson + ");", null);
             }
-        } else {
-            View decor = window.getDecorView();
-            int flags = decor.getSystemUiVisibility();
-            if (isLight) {
-                flags |= View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    flags |= View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+        });
+    }
+
+    private String queryDisplayName(Uri uri, String defaultExt) {
+        String name = null;
+        try (Cursor cursor = getContentResolver().query(uri, new String[]{OpenableColumns.DISPLAY_NAME}, null, null, null)) {
+            if (cursor != null && cursor.moveToFirst()) {
+                int idx = cursor.getColumnIndex(OpenableColumns.DISPLAY_NAME);
+                if (idx >= 0) {
+                    name = cursor.getString(idx);
                 }
+            }
+        } catch (Exception ignored) {
+        }
+        String fallbackExt = (defaultExt == null || defaultExt.isEmpty()) ? ".bin" : defaultExt;
+        boolean hasName = name != null && !name.trim().isEmpty();
+        return sanitizeName(hasName ? name : ("shared_" + System.currentTimeMillis() + fallbackExt));
+    }
+
+    private static String normalizeMime(String raw) {
+        if (raw == null) {
+            return "";
+        }
+        String m = raw.trim().toLowerCase(Locale.ROOT);
+        int semi = m.indexOf(';');
+        if (semi >= 0) {
+            m = m.substring(0, semi).trim();
+        }
+        return m;
+    }
+
+    private void handleIncomingIntent(Intent intent) {
+        if (intent == null || !Intent.ACTION_SEND.equals(intent.getAction())) {
+            return;
+        }
+        String baseType = normalizeMime(intent.getType());
+        if (baseType.isEmpty()) {
+            return;
+        }
+        if ("text/plain".equals(baseType)) {
+            String text = intent.getStringExtra(Intent.EXTRA_TEXT);
+            if (text != null && !text.trim().isEmpty()) {
+                if (text.length() > 200_000) {
+                    text = text.substring(0, 200_000);
+                }
+                try {
+                    JSONObject obj = new JSONObject();
+                    obj.put("type", "text");
+                    obj.put("text", text);
+                    dispatchShareJson(obj.toString());
+                } catch (Exception ignored) {
+                }
+            }
+        } else if (baseType.startsWith("image/") || "application/pdf".equals(baseType)) {
+            Uri uri = Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU
+                    ? intent.getParcelableExtra(Intent.EXTRA_STREAM, Uri.class)
+                    : intent.getParcelableExtra(Intent.EXTRA_STREAM);
+            if (uri == null && intent.getClipData() != null && intent.getClipData().getItemCount() > 0) {
+                uri = intent.getClipData().getItemAt(0).getUri();
+            }
+            if (uri == null) {
+                return;
+            }
+            final Uri streamUri = uri;
+            String resolved = "";
+            try {
+                resolved = normalizeMime(getContentResolver().getType(streamUri));
+            } catch (Exception ignored) {
+            }
+            final boolean isPdf = "application/pdf".equals(baseType) || "application/pdf".equals(resolved);
+            final int maxBytes = isPdf ? MAX_SHARE_PDF_BYTES : MAX_SHARE_IMAGE_BYTES;
+            final String mime;
+            if (!resolved.isEmpty() && !resolved.endsWith("/*")) {
+                mime = resolved;
+            } else if (!baseType.endsWith("/*")) {
+                mime = baseType;
             } else {
-                flags &= ~View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR;
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                    flags &= ~View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
-                }
+                mime = isPdf ? "application/pdf" : "image/png";
             }
-            decor.setSystemUiVisibility(flags);
+            final String defaultExt = isPdf ? ".pdf" : ".png";
+            new Thread(() -> {
+                try (InputStream is = getContentResolver().openInputStream(streamUri)) {
+                    if (is == null) {
+                        return;
+                    }
+                    ByteArrayOutputStream baos = new ByteArrayOutputStream();
+                    byte[] buf = new byte[32768];
+                    int total = 0;
+                    int n;
+                    while ((n = is.read(buf)) > 0) {
+                        total += n;
+                        if (total > maxBytes) {
+                            final String limitMsg = isPdf ? "分享 PDF 超过 30MB 上限" : "分享图片超过 15MB 上限";
+                            runOnUiThread(() -> Toast.makeText(MainActivity.this, limitMsg, Toast.LENGTH_SHORT).show());
+                            return;
+                        }
+                        baos.write(buf, 0, n);
+                    }
+                    byte[] bytes = baos.toByteArray();
+                    String id = UUID.randomUUID().toString();
+                    sharedPayloads.clear();
+                    sharedPayloads.put(id, bytes);
+
+                    JSONObject obj = new JSONObject();
+                    obj.put("type", isPdf ? "pdf" : "image");
+                    obj.put("id", id);
+                    obj.put("name", queryDisplayName(streamUri, defaultExt));
+                    obj.put("mime", mime);
+                    obj.put("size", bytes.length);
+                    dispatchShareJson(obj.toString());
+                } catch (Exception e) {
+                    runOnUiThread(() -> Toast.makeText(MainActivity.this, "读取分享文件失败", Toast.LENGTH_SHORT).show());
+                }
+            }).start();
         }
     }
 
@@ -216,8 +381,7 @@ public class MainActivity extends Activity {
         try {
             Intent intent = new Intent(Intent.ACTION_VIEW, uri);
             startActivity(intent);
-        } catch (Exception e) {
-            Toast.makeText(this, "未找到可用的外部浏览器", Toast.LENGTH_SHORT).show();
+        } catch (Exception ignored) {
         }
     }
 
@@ -243,35 +407,27 @@ public class MainActivity extends Activity {
     }
 
     @Override
-    @SuppressWarnings("deprecation")
     public void onBackPressed() {
-        if (webView == null) {
-            finish();
-            return;
+        if (webView != null && webView.canGoBack()) {
+            webView.goBack();
+        } else {
+            super.onBackPressed();
         }
-        webView.evaluateJavascript(
-                "(function(){return typeof window.__localboxHandleBack==='function'?Boolean(window.__localboxHandleBack()):false;})()",
-                value -> {
-                    if ("true".equals(value)) {
-                        return;
-                    }
-                    if (webView != null && webView.canGoBack()) {
-                        webView.goBack();
-                        return;
-                    }
-                    long now = System.currentTimeMillis();
-                    if (now - lastBackPressMs < 2000L) {
-                        finish();
-                    } else {
-                        lastBackPressMs = now;
-                        Toast.makeText(MainActivity.this, "再按一次返回退出 LocalBox", Toast.LENGTH_SHORT).show();
-                    }
-                }
-        );
     }
 
     @Override
     protected void onDestroy() {
+        sharedPayloads.clear();
+        ocrBuffers.clear();
+        synchronized (ocrLock) {
+            if (textRecognizer != null) {
+                try {
+                    textRecognizer.close();
+                } catch (Exception ignored) {
+                }
+                textRecognizer = null;
+            }
+        }
         for (String id : new ArrayList<>(saveSessions.keySet())) {
             cleanupSession(id, true);
         }
@@ -289,14 +445,23 @@ public class MainActivity extends Activity {
             name = name.substring(slash + 1);
         }
         name = name.replaceAll("[<>:\"/\\\\|?*\\x00-\\x1f]", "_").trim();
-        while (name.startsWith(".")) {
+        while (name.startsWith(".") || name.startsWith(" ")) {
             name = name.substring(1);
+        }
+        while (name.endsWith(".") || name.endsWith(" ")) {
+            name = name.substring(0, name.length() - 1);
         }
         if (name.isEmpty()) {
             name = "localbox_" + System.currentTimeMillis() + ".bin";
         }
         if (name.length() > 120) {
-            name = name.substring(0, 120);
+            int dot = name.lastIndexOf('.');
+            if (dot > 0 && name.length() - dot <= 16) {
+                String ext = name.substring(dot);
+                name = name.substring(0, 120 - ext.length()) + ext;
+            } else {
+                name = name.substring(0, 120);
+            }
         }
         return name;
     }
@@ -325,18 +490,6 @@ public class MainActivity extends Activity {
 
     private final class AndroidBridge {
         @JavascriptInterface
-        public String getExportDirLabel() {
-            return Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
-                    ? "Download/LocalBox/"
-                    : "Android/data/com.localbox.app/files/Download/";
-        }
-
-        @JavascriptInterface
-        public void setTheme(final boolean isLight) {
-            runOnUiThread(() -> applySystemBarTheme(isLight));
-        }
-
-        @JavascriptInterface
         public String beginSave(String rawName, String mimeType) {
             String safeName = sanitizeName(rawName);
             String mime = mimeType == null ? "" : mimeType.trim();
@@ -361,13 +514,11 @@ public class MainActivity extends Activity {
                     ContentResolver resolver = getContentResolver();
                     mediaUri = resolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, cv);
                     if (mediaUri == null) {
-                        runOnUiThread(() -> Toast.makeText(MainActivity.this, "保存文件失败，请检查存储空间", Toast.LENGTH_SHORT).show());
                         return "";
                     }
                     out = resolver.openOutputStream(mediaUri);
                     if (out == null) {
                         resolver.delete(mediaUri, null, null);
-                        runOnUiThread(() -> Toast.makeText(MainActivity.this, "保存文件失败，无法打开输出流", Toast.LENGTH_SHORT).show());
                         return "";
                     }
                 } else {
@@ -425,7 +576,7 @@ public class MainActivity extends Activity {
                 }
                 final String msg = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q
                         ? ("已保存: Download/LocalBox/" + s.displayName)
-                        : ("已保存至应用下载目录: " + s.displayName);
+                        : ("已保存: " + s.displayName);
                 runOnUiThread(() -> Toast.makeText(MainActivity.this, msg, Toast.LENGTH_SHORT).show());
                 return true;
             } catch (Exception e) {
@@ -446,6 +597,180 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void abortSave(String id) {
             cleanupSession(id, true);
+        }
+
+        @JavascriptInterface
+        public String beginOcr() {
+            ocrBuffers.clear();
+            String id = UUID.randomUUID().toString();
+            ocrBuffers.put(id, new ByteArrayOutputStream());
+            return id;
+        }
+
+        @JavascriptInterface
+        public boolean writeOcrChunk(String id, String base64Chunk) {
+            ByteArrayOutputStream baos = ocrBuffers.get(id);
+            if (baos == null || base64Chunk == null) {
+                return false;
+            }
+            try {
+                byte[] data = Base64.decode(base64Chunk, Base64.DEFAULT);
+                if (baos.size() + data.length > MAX_OCR_IMAGE_BYTES) {
+                    ocrBuffers.remove(id);
+                    return false;
+                }
+                baos.write(data);
+                return true;
+            } catch (Exception e) {
+                ocrBuffers.remove(id);
+                return false;
+            }
+        }
+
+        @JavascriptInterface
+        public void abortOcr(String id) {
+            if (id != null) {
+                ocrBuffers.remove(id);
+            }
+        }
+
+        @JavascriptInterface
+        public boolean runOcr(String id) {
+            final ByteArrayOutputStream baos = ocrBuffers.remove(id);
+            if (baos == null) {
+                return false;
+            }
+            final byte[] imgBytes = baos.toByteArray();
+            if (imgBytes.length == 0) {
+                return false;
+            }
+            new Thread(() -> {
+                final long t0 = System.currentTimeMillis();
+                Bitmap decoded = null;
+                boolean handedOff = false;
+                try {
+                    BitmapFactory.Options bounds = new BitmapFactory.Options();
+                    bounds.inJustDecodeBounds = true;
+                    BitmapFactory.decodeByteArray(imgBytes, 0, imgBytes.length, bounds);
+                    if (bounds.outWidth <= 0 || bounds.outHeight <= 0) {
+                        JSONObject err = new JSONObject();
+                        err.put("ok", false);
+                        err.put("error", "无法解码图片格式");
+                        emitOcrResult(err);
+                        return;
+                    }
+                    int sample = 1;
+                    while ((bounds.outWidth / sample) > 2400 || (bounds.outHeight / sample) > 2400) {
+                        sample *= 2;
+                    }
+                    BitmapFactory.Options decOpts = new BitmapFactory.Options();
+                    decOpts.inSampleSize = sample;
+                    decoded = BitmapFactory.decodeByteArray(imgBytes, 0, imgBytes.length, decOpts);
+                    if (decoded == null) {
+                        JSONObject err = new JSONObject();
+                        err.put("ok", false);
+                        err.put("error", "图片解码失败或内存不足");
+                        emitOcrResult(err);
+                        return;
+                    }
+                    int rotationDegrees = 0;
+                    try (ByteArrayInputStream exifIn = new ByteArrayInputStream(imgBytes)) {
+                        ExifInterface exif = new ExifInterface(exifIn);
+                        int orient = exif.getAttributeInt(ExifInterface.TAG_ORIENTATION, ExifInterface.ORIENTATION_NORMAL);
+                        if (orient == ExifInterface.ORIENTATION_ROTATE_90) {
+                            rotationDegrees = 90;
+                        } else if (orient == ExifInterface.ORIENTATION_ROTATE_180) {
+                            rotationDegrees = 180;
+                        } else if (orient == ExifInterface.ORIENTATION_ROTATE_270) {
+                            rotationDegrees = 270;
+                        }
+                    } catch (Exception ignored) {
+                    }
+                    final Bitmap bmp = decoded;
+                    InputImage image = InputImage.fromBitmap(bmp, rotationDegrees);
+                    getOcrRecognizer().process(image)
+                            .addOnSuccessListener(result -> {
+                                if (!bmp.isRecycled()) {
+                                    bmp.recycle();
+                                }
+                                try {
+                                    int lineCount = 0;
+                                    for (Text.TextBlock block : result.getTextBlocks()) {
+                                        lineCount += block.getLines().size();
+                                    }
+                                    JSONObject ok = new JSONObject();
+                                    ok.put("ok", true);
+                                    ok.put("text", result.getText());
+                                    ok.put("line_count", lineCount);
+                                    ok.put("elapsed_ms", System.currentTimeMillis() - t0);
+                                    emitOcrResult(ok);
+                                } catch (Exception ex) {
+                                    try {
+                                        JSONObject err = new JSONObject();
+                                        err.put("ok", false);
+                                        err.put("error", "组装识别结果失败");
+                                        emitOcrResult(err);
+                                    } catch (Exception ignored) {
+                                    }
+                                }
+                            })
+                            .addOnFailureListener(e -> {
+                                if (!bmp.isRecycled()) {
+                                    bmp.recycle();
+                                }
+                                try {
+                                    JSONObject err = new JSONObject();
+                                    err.put("ok", false);
+                                    err.put("error", e.getMessage() != null ? e.getMessage() : "ML Kit 识别失败");
+                                    emitOcrResult(err);
+                                } catch (Exception ignored) {
+                                }
+                            })
+                            .addOnCanceledListener(() -> {
+                                if (!bmp.isRecycled()) {
+                                    bmp.recycle();
+                                }
+                                try {
+                                    JSONObject err = new JSONObject();
+                                    err.put("ok", false);
+                                    err.put("error", "端侧 OCR 任务已取消");
+                                    emitOcrResult(err);
+                                } catch (Exception ignored) {
+                                }
+                            });
+                    handedOff = true;
+                } catch (Throwable e) {
+                    try {
+                        JSONObject err = new JSONObject();
+                        err.put("ok", false);
+                        err.put("error", e.getMessage() != null ? e.getMessage() : "端侧 OCR 异常");
+                        emitOcrResult(err);
+                    } catch (Exception ignored) {
+                    }
+                } finally {
+                    if (!handedOff && decoded != null && !decoded.isRecycled()) {
+                        decoded.recycle();
+                    }
+                }
+            }).start();
+            return true;
+        }
+
+        @JavascriptInterface
+        public String readSharedChunk(String id, int offset, int length) {
+            byte[] data = sharedPayloads.get(id);
+            if (data == null || offset < 0 || offset >= data.length || length <= 0) {
+                return "";
+            }
+            int len = Math.min(length, data.length - offset);
+            return Base64.encodeToString(data, offset, len, Base64.NO_WRAP);
+        }
+
+        @JavascriptInterface
+        public void releaseShared(String id) {
+            if (id != null) {
+                sharedPayloads.remove(id);
+            }
         }
 
         @JavascriptInterface

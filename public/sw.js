@@ -1,13 +1,7 @@
-const CACHE_NAME = 'localbox-v6.9.3';
-const ASSETS = ['./', './index.html', './app.css', './app.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
-const OPTIONAL_VENDORS = ['./vendor/pdf-lib.min.js', './vendor/jsQR.js'];
+const CACHE_NAME = 'localbox-v8.1';
+const ASSETS = ['./', './index.html', './app.css', './app.js', './worker.js', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
+const OPTIONAL_VENDORS = ['./vendor/pdf-lib.min.js', './vendor/jsQR.js', './vendor/pdf.min.js', './vendor/pdf.worker.min.js'];
 const BRIEFS_CACHE_KEY = new URL('./data/briefs.json', self.location.href).href;
-
-function isLikelyJsResponse(res) {
-  if (!res || !res.ok) return false;
-  const ct = (res.headers.get('content-type') || '').toLowerCase();
-  return !ct.includes('text/html');
-}
 
 async function syncOptionalVendors(cache) {
   await Promise.all(
@@ -16,7 +10,8 @@ async function syncOptionalVendors(cache) {
         const hit = await cache.match(v);
         if (hit) return;
         const res = await fetch(v, { cache: 'no-cache' });
-        if (isLikelyJsResponse(res)) await cache.put(v, res.clone());
+        const ct = (res && res.headers.get('content-type') || '').toLowerCase();
+        if (res && res.ok && !ct.includes('text/html')) await cache.put(v, res.clone());
       } catch {}
     })
   );
@@ -83,7 +78,8 @@ self.addEventListener('fetch', (e) => {
         if (cached) return cached;
         try {
           const res = await fetch(e.request);
-          if (isLikelyJsResponse(res)) {
+          const ct = (res && res.headers.get('content-type') || '').toLowerCase();
+          if (res && res.ok && !ct.includes('text/html')) {
             const cache = await caches.open(CACHE_NAME);
             await cache.put(e.request, res.clone());
           }
@@ -101,6 +97,7 @@ self.addEventListener('fetch', (e) => {
     || url.pathname.endsWith('/')
     || url.pathname.endsWith('.html')
     || url.pathname.endsWith('/app.js')
+    || url.pathname.endsWith('/worker.js')
     || url.pathname.endsWith('/app.css');
   if (isCore) {
     e.respondWith(

@@ -1,5 +1,5 @@
 """
-LocalBox v6.9.3 联邦聚合搜索引擎（纯 Python 标准库，零额外依赖）：
+LocalBox v8.1 联邦聚合搜索引擎（纯 Python 标准库，零额外依赖）：
 - local:   检索本地全量 SQLite 数据库（支持多词分词与通配符转义）
 - docs:    检索本地文档/代码笔记 FTS5 索引
 - github:  搜索 GitHub 开源仓库（免 Key，支持可选 GITHUB_TOKEN 提速）
@@ -7,8 +7,10 @@ LocalBox v6.9.3 联邦聚合搜索引擎（纯 Python 标准库，零额外依�
 - hn:      搜索 Hacker News Algolia 全文索引
 - searxng: 可选接入自建/自定义 SearXNG JSON API（配置 SEARXNG_URL）
 """
+import gzip
 import html
 import http.client
+import io
 import ipaddress
 import json
 import os
@@ -23,51 +25,10 @@ from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from local_docs import DocsIndexingError, search_local_docs
+from local_docs import search_local_docs
 from storage import init_db, search_items
 
-UA = "LocalBox-Search/6.9.3 (+https://github.com)"
-
-_INTERNAL_HOST_SUFFIXES = (
-    ".local",
-    ".localhost",
-    ".internal",
-    ".lan",
-    ".home.arpa",
-    ".corp",
-    ".intranet",
-)
-_FAKE_IP_NET = ipaddress.ip_network("198.18.0.0/15")
-
-
-def _mask_proxy_creds(text: str) -> str:
-    return re.sub(r"(https?://)[^/@\s]+@", r"\1***@", text)
-
-
-def _get_outbound_proxy() -> str | None:
-    """读取显式出网代理配置 OUTBOUND_PROXY（默认留空走安全直连 IP 钉选）"""
-    raw = os.getenv("OUTBOUND_PROXY", "").strip()
-    if not raw:
-        return None
-    parts = urllib.parse.urlsplit(raw)
-    if parts.scheme.lower() not in {"http", "https"} or not parts.hostname:
-        raise ValueError("OUTBOUND_PROXY 配置无效，仅支持合法的 http:// 或 https:// 代理地址")
-    return raw
-
-
-def _is_local_or_private_host(host: str) -> bool:
-    h = (host or "").strip().lower().rstrip(".")
-    if not h or h in {"localhost", "127.0.0.1", "::1", "0.0.0.0"} or any(
-        h.endswith(sfx) for sfx in _INTERNAL_HOST_SUFFIXES
-    ):
-        return True
-    try:
-        ip = ipaddress.ip_address(h)
-        mapped = getattr(ip, "ipv4_mapped", None)
-        check_ip = mapped if mapped is not None else ip
-        return not check_ip.is_global
-    except ValueError:
-        return "." not in h
+UA = "LocalBox-Search/8.1 (+https://github.com)"
 
 
 def _check_public_ip(ip_str: str) -> None:
@@ -86,66 +47,35 @@ def _check_public_ip(ip_str: str) -> None:
         raise ValueError("禁止抓取内网或保留网段地址")
 
 
-def _validate_public_hostname(host: str) -> str:
+def _resolve_and_validate_public(host: str, port: int) -> list[tuple]:
+    """解析并校验全部 DNS 记录均为公网地址，返回可直接用于 socket.connect 的解析列表"""
     h = (host or "").strip().lower().rstrip(".")
-    if not h or h in {"localhost", "127.0.0.1", "::1", "0.0.0.0"} or any(
-        h.endswith(sfx) for sfx in _INTERNAL_HOST_SUFFIXES
+    if (
+        not h
+        or h in {"localhost", "127.0.0.1", "::1", "0.0.0.0"}
+        or h.endswith(".local")
+        or h.endswith(".localhost")
+        or h.endswith(".internal")
     ):
         raise ValueError("禁止抓取本机或内网域名")
     try:
-        ipaddress.ip_address(h)
-    except ValueError:
-        if "." not in h:
-            raise ValueError("禁止抓取本机或内网域名")
-        last_label = h.rsplit(".", 1)[-1]
-        if last_label.isdigit() or re.fullmatch(r"0x[0-9a-f]+", last_label):
-            raise ValueError("禁止使用非标准数字 IP 地址")
-    else:
-        _check_public_ip(h)
-    return h
-
-
-def _resolve_and_validate_public(
-    host: str,
-    port: int,
-    allow_unresolved_for_proxy: bool = False,
-) -> list[tuple]:
-    """解析并校验全部 DNS 记录均为公网地址，返回可直接用于 socket.connect 的解析列表"""
-    h = _validate_public_hostname(host)
-    try:
         infos = socket.getaddrinfo(h, port, 0, socket.SOCK_STREAM)
-    except socket.gaierror as exc:
-        if allow_unresolved_for_proxy:
-            return []
-        raise ValueError(f"域名解析失败: {exc}") from exc
     except Exception as exc:
         raise ValueError(f"域名解析失败: {exc}") from exc
     if not infos:
-        if allow_unresolved_for_proxy:
-            return []
         raise ValueError("域名无有效解析记录")
-    # 兼容 Clash/Mihomo 等 TUN Fake-IP (198.18.0.0/15) DNS：
-    # - IP 字面量 198.18.x.x 已在 _validate_public_hostname 中无条件拦截
-    # - 域名在显式 OUTBOUND_PROXY 模式下放行给代理远端解析；直连模式下拒绝并给出清晰配置提示
-    resolved_ips = [ipaddress.ip_address(info[4][0]) for info in infos]
-    if all(ip.version == 4 and ip in _FAKE_IP_NET for ip in resolved_ips):
-        if allow_unresolved_for_proxy:
-            return []
-        raise ValueError(
-            "检测到域名解析为代理 Fake-IP (198.18.x.x)；若正在使用 TUN/代理软件，请在 .env 配置 OUTBOUND_PROXY=http://127.0.0.1:端口 后重试"
-        )
     for info in infos:
         _check_public_ip(info[4][0])
     return infos
 
 
-def _validate_public_url(url: str, via_proxy: bool = False) -> str:
-    """SSRF 前置校验：只允许公网 http/https，拒绝回环、内网、CGNAT、链路本地、保留与未指定 IP"""
+def _validate_public_url(url: str) -> str:
+    """SSRF 前置校验：只允许公网 http/https，拒绝回环、内网、链路本地、保留与未指定 IP"""
     parts = urllib.parse.urlsplit((url or "").strip())
     if parts.scheme.lower() not in {"http", "https"} or not parts.hostname:
         raise ValueError("仅支持合法的 http / https 网址")
     port = parts.port or (443 if parts.scheme.lower() == "https" else 80)
-    _resolve_and_validate_public(parts.hostname, port, allow_unresolved_for_proxy=via_proxy)
+    _resolve_and_validate_public(parts.hostname, port)
     return parts.geturl()
 
 
@@ -203,31 +133,19 @@ class _PinnedPublicHTTPSHandler(urllib.request.HTTPSHandler):
 class _SafePublicRedirectHandler(urllib.request.HTTPRedirectHandler):
     """每次 3xx 重定向都重新校验目标协议与域名，配合 IP 钉选连接彻底堵住 SSRF"""
 
-    def __init__(self, via_proxy: bool = False):
-        super().__init__()
-        self.via_proxy = via_proxy
-
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         resolved = urllib.parse.urljoin(req.full_url, newurl)
-        _validate_public_url(resolved, via_proxy=self.via_proxy)
+        _validate_public_url(resolved)
         return super().redirect_request(req, fp, code, msg, headers, resolved)
 
 
-def _build_public_opener(proxy_url: str | None = None):
-    if proxy_url:
-        # 显式代理模式：仅放行已通过公网目标校验的请求与重定向，防止经代理解析绕回内网
-        return urllib.request.build_opener(
-            urllib.request.ProxyHandler({"http": proxy_url, "https": proxy_url}),
-            urllib.request.HTTPHandler(),
-            urllib.request.HTTPSHandler(context=ssl.create_default_context()),
-            _SafePublicRedirectHandler(via_proxy=True),
-        )
-    # 默认直连模式：显式禁用环境代理，防止本机代理导致 IP 钉选直连误拦截或代理绕过 SSRF
+def _build_public_opener():
+    # 显式禁用环境代理，防止本机代理 (127.0.0.1:7890 等) 导致 IP 钉选直连误拦截或代理绕过 SSRF
     return urllib.request.build_opener(
         urllib.request.ProxyHandler({}),
         _PinnedPublicHTTPHandler(),
         _PinnedPublicHTTPSHandler(),
-        _SafePublicRedirectHandler(via_proxy=False),
+        _SafePublicRedirectHandler(),
     )
 
 
@@ -236,59 +154,66 @@ def _http_get_json(
     headers: dict | None = None,
     timeout: float = 10.0,
     enforce_public: bool = False,
-    bypass_proxy: bool = False,
 ) -> dict | list:
     req_headers = {"User-Agent": UA, "Accept": "application/json"}
     if headers:
         req_headers.update(headers)
-    proxy_url = None if bypass_proxy else _get_outbound_proxy()
     if enforce_public:
-        url = _validate_public_url(url, via_proxy=bool(proxy_url))
-        opener = _build_public_opener(proxy_url=proxy_url)
+        url = _validate_public_url(url)
+        opener = _build_public_opener()
         req = urllib.request.Request(url, headers=req_headers)
-        try:
-            with opener.open(req, timeout=timeout) as resp:
-                raw = resp.read(2 * 1024 * 1024).decode("utf-8", errors="replace")
-                return json.loads(raw)
-        except urllib.error.URLError as exc:
-            if proxy_url:
-                raise RuntimeError(_mask_proxy_creds(f"经代理访问失败: {exc.reason}")) from exc
-            raise
-    req = urllib.request.Request(url, headers=req_headers)
-    if bypass_proxy:
-        opener = urllib.request.build_opener(urllib.request.ProxyHandler({}))
-    elif proxy_url:
-        opener = urllib.request.build_opener(
-            urllib.request.ProxyHandler({"http": proxy_url, "https": proxy_url})
-        )
-    else:
-        opener = None
-    try:
-        ctx_resp = opener.open(req, timeout=timeout) if opener is not None else urllib.request.urlopen(req, timeout=timeout)
-        with ctx_resp as resp:
+        with opener.open(req, timeout=timeout) as resp:
             raw = resp.read(2 * 1024 * 1024).decode("utf-8", errors="replace")
             return json.loads(raw)
-    except urllib.error.URLError as exc:
-        if proxy_url:
-            raise RuntimeError(_mask_proxy_creds(f"经代理访问失败: {exc.reason}")) from exc
-        raise
+    req = urllib.request.Request(url, headers=req_headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        raw = resp.read(2 * 1024 * 1024).decode("utf-8", errors="replace")
+        return json.loads(raw)
+
+
+def _decode_web_bytes(raw: bytes, header_charset: str | None = None) -> str:
+    """按响应头 charset、HTML meta charset、UTF-8、GB18030 顺序解码，避免中文站乱码"""
+    candidates: list[str] = []
+    if header_charset:
+        candidates.append(header_charset.strip())
+    head = raw[:4096]
+    m = re.search(br'charset\s*=\s*["\']?([A-Za-z0-9._-]+)', head, flags=re.I)
+    if m:
+        meta_cs = m.group(1).decode("ascii", errors="ignore").strip()
+        if meta_cs:
+            candidates.append(meta_cs)
+    candidates.extend(["utf-8", "gb18030"])
+    tried: set[str] = set()
+    for enc in candidates:
+        key = enc.lower()
+        if key in tried:
+            continue
+        tried.add(key)
+        if key in {"gbk", "gb2312"}:
+            enc = "gb18030"
+        try:
+            return raw.decode(enc)
+        except (LookupError, UnicodeDecodeError):
+            continue
+    return raw.decode("utf-8", errors="replace")
 
 
 def _http_get_public_text(url: str, headers: dict | None = None, timeout: float = 15.0) -> str:
-    proxy_url = _get_outbound_proxy()
-    safe_url = _validate_public_url(url, via_proxy=bool(proxy_url))
+    safe_url = _validate_public_url(url)
     req_headers = {"User-Agent": UA, "Accept": "text/plain, text/html;q=0.9"}
     if headers:
         req_headers.update(headers)
-    opener = _build_public_opener(proxy_url=proxy_url)
+    opener = _build_public_opener()
     req = urllib.request.Request(safe_url, headers=req_headers)
-    try:
-        with opener.open(req, timeout=timeout) as resp:
-            return resp.read(1024 * 1024).decode("utf-8", errors="replace")
-    except urllib.error.URLError as exc:
-        if proxy_url:
-            raise RuntimeError(_mask_proxy_creds(f"经代理访问失败: {exc.reason}")) from exc
-        raise
+    with opener.open(req, timeout=timeout) as resp:
+        raw = resp.read(1024 * 1024)
+        if (resp.headers.get("Content-Encoding") or "").strip().lower() == "gzip" or raw[:2] == b"\x1f\x8b":
+            try:
+                with gzip.GzipFile(fileobj=io.BytesIO(raw)) as gz:
+                    raw = gz.read(2 * 1024 * 1024)
+            except OSError:
+                pass
+        return _decode_web_bytes(raw, resp.headers.get_content_charset())
 
 
 def search_local(query: str, limit: int = 40) -> list[dict]:
@@ -381,26 +306,19 @@ def search_searxng(query: str, limit: int = 15) -> list[dict]:
     if not base:
         raise RuntimeError("未配置 SEARXNG_URL（请在 .env 中填入启用了 format=json 的 SearXNG 地址）")
     allow_local = os.getenv("SEARXNG_ALLOW_LOCAL", "").strip().lower() == "true"
-    parsed_base = urllib.parse.urlsplit(base)
-    proxy_url = _get_outbound_proxy()
     if allow_local:
+        parsed_base = urllib.parse.urlsplit(base)
         if parsed_base.scheme.lower() not in {"http", "https"} or not parsed_base.hostname:
             raise RuntimeError("SEARXNG_URL 必须是合法的 http:// 或 https:// 地址")
     else:
         try:
-            _validate_public_url(base, via_proxy=bool(proxy_url))
+            _validate_public_url(base)
         except ValueError as exc:
             raise RuntimeError(
                 f"SEARXNG_URL 安全校验未通过 ({exc})；若为本机/内网自建实例，请在 .env 显式设置 SEARXNG_ALLOW_LOCAL=true"
             ) from exc
     qs = urllib.parse.urlencode({"q": query, "format": "json"})
-    bypass_proxy = allow_local and _is_local_or_private_host(parsed_base.hostname or "")
-    data = _http_get_json(
-        f"{base}/search?{qs}",
-        timeout=12.0,
-        enforce_public=(not allow_local),
-        bypass_proxy=bypass_proxy,
-    )
+    data = _http_get_json(f"{base}/search?{qs}", timeout=12.0, enforce_public=(not allow_local))
     rows = data.get("results", []) if isinstance(data, dict) else []
     out = []
     for r in rows[:limit]:
@@ -427,46 +345,30 @@ ENGINE_MAP = {
 def federated_search(query: str, engines: list[str] | None = None) -> dict:
     q = (query or "").strip()[:200]
     if not q:
-        return {"query": "", "engines": [], "total": 0, "results": [], "errors": {}, "indexing": {}}
+        return {"query": "", "results": [], "errors": {}}
     selected = [e for e in (engines or ["local", "github", "fdroid", "hn"]) if e in ENGINE_MAP]
     if not selected:
         selected = ["local"]
 
     results: list[dict] = []
     errors: dict[str, str] = {}
-    indexing: dict[str, dict] = {}
     with ThreadPoolExecutor(max_workers=min(5, len(selected))) as pool:
         fmap = {pool.submit(ENGINE_MAP[e], q): e for e in selected}
         for fut in as_completed(fmap):
             eng = fmap[fut]
             try:
                 results.extend(fut.result())
-            except DocsIndexingError as exc:
-                errors[eng] = exc.code
-                indexing[eng] = {
-                    "status": exc.code,
-                    "processed": exc.processed,
-                    "message": str(exc),
-                }
             except Exception as exc:
-                errors[eng] = _mask_proxy_creds(str(exc))[:140]
+                errors[eng] = str(exc)[:140]
 
     order = {e: idx for idx, e in enumerate(selected)}
     results.sort(key=lambda r: order.get(r["engine"], 99))
-    return {
-        "query": q,
-        "engines": selected,
-        "total": len(results),
-        "results": results,
-        "errors": errors,
-        "indexing": indexing,
-    }
+    return {"query": q, "engines": selected, "total": len(results), "results": results, "errors": errors}
 
 
 def scrape_single_url(url: str) -> dict:
-    """按需抓单篇网页：默认 IP 钉选直抓（零 TOCTOU），可选 OUTBOUND_PROXY 经代理抓取，正文过短自动降级走免费 r.jina.ai"""
-    proxy_url = _get_outbound_proxy()
-    safe_url = _validate_public_url(url, via_proxy=bool(proxy_url))
+    """按需抓单篇网页：IP 钉选直抓（零 TOCTOU），正文过短自动降级走免费 r.jina.ai"""
+    safe_url = _validate_public_url(url)
     title = ""
     text = ""
     mode = "L1"
@@ -475,8 +377,10 @@ def scrape_single_url(url: str) -> dict:
         m = re.search(r"<title[^>]*>(.*?)</title>", raw_html, flags=re.I | re.S)
         if m:
             title = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m.group(1)))).strip()
-        cleaned = re.sub(r"<script[^>]*>.*?</script>", " ", raw_html, flags=re.I | re.S)
+        cleaned = re.sub(r"<!--.*?-->", " ", raw_html, flags=re.S)
+        cleaned = re.sub(r"<script[^>]*>.*?</script>", " ", cleaned, flags=re.I | re.S)
         cleaned = re.sub(r"<style[^>]*>.*?</style>", " ", cleaned, flags=re.I | re.S)
+        cleaned = re.sub(r"<(svg|noscript)[^>]*>.*?</\1>", " ", cleaned, flags=re.I | re.S)
         cleaned = html.unescape(re.sub(r"<[^>]+>", "\n", cleaned))
         lines = [re.sub(r"[ \t]+", " ", ln).strip() for ln in cleaned.splitlines()]
         text = "\n".join(ln for ln in lines if len(ln) > 1)[:6000]
@@ -486,11 +390,17 @@ def scrape_single_url(url: str) -> dict:
         text = ""
 
     if len(text) < 200:
-        mode = "L2 (r.jina.ai)"
-        md = _http_get_public_text(f"https://r.jina.ai/{safe_url}", headers={"Accept": "text/plain"}, timeout=22.0)
-        text = md.strip()[:8000]
-        if not title:
-            first_line = text.splitlines()[0] if text else safe_url
-            title = first_line.lstrip("# ").replace("Title:", "").strip()[:160]
+        try:
+            md = _http_get_public_text(f"https://r.jina.ai/{safe_url}", headers={"Accept": "text/plain"}, timeout=22.0)
+            md_clean = md.strip()[:8000]
+            if md_clean:
+                mode = "L2 (r.jina.ai)"
+                text = md_clean
+                if not title:
+                    first_line = text.splitlines()[0] if text else safe_url
+                    title = first_line.lstrip("# ").replace("Title:", "").strip()[:160]
+        except Exception:
+            if not text:
+                raise
 
     return {"url": safe_url, "title": title or safe_url, "mode": mode, "content": text}

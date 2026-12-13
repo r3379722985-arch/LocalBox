@@ -5,6 +5,7 @@ venv/
 .env
 data/auth/
 data/lan_share/
+data/clips/
 data/docs_index.db
 data/*.db-wal
 data/*.db-shm
