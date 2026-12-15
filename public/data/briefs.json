@@ -1,15 +1,23 @@
 {
-  "updated_at": "2026-12-14T11:18:12.801975+00:00",
-  "total": 52,
-  "db_total": 52,
+  "updated_at": "2026-12-15T17:19:56.818358+00:00",
+  "total": 74,
+  "db_total": 74,
   "sources": [
     {
-      "name": "OmniTools Releases",
+      "name": "Hacker News Best",
       "type": "rss",
       "status": "ok",
       "message": "",
-      "fetched": 7,
-      "added": 7
+      "fetched": 25,
+      "added": 21
+    },
+    {
+      "name": "Stirling-PDF Releases",
+      "type": "rss",
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     },
     {
       "name": "PowerToys Releases",
@@ -17,26 +25,314 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 10
+      "added": 1
     },
     {
-      "name": "Stirling-PDF Releases",
+      "name": "OmniTools Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 10,
-      "added": 10
-    },
-    {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 25
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     }
   ],
   "items": [
+    {
+      "id": "a04bb1549bd0620d30244e68a442cf3401f7154e291464b56d2ea7d4e4eea1ae",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release preview v0.103.3481.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3481",
+      "summary": "Compared with Dev preview v0.103.3431.0 , this release preview is built from stable and includes the targeted 0.103 fixes below. Because this build transitions from main to stable , seven main -only changes from the previous development preview are not included and are listed under Differences from the previous preview . Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3481.0-x64.exe A6DCAE98DAC325DC3F6FF15A6A88182546EA5B04D137E0E3B7A5D3B30C39550C Per use",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-14T12:50:20Z",
+      "fetched_at": "2026-12-15T17:19:56.816993+00:00"
+    },
+    {
+      "id": "085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 533 # Comments: 226",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 10:40:24 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812348+00:00"
+    },
+    {
+      "id": "4c16f203507daadadf6b5b8c7d49452d48a7dab4f681778df1832c90bdeea6da",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid",
+      "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1741 # Comments: 276",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 11:52:31 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812315+00:00"
+    },
+    {
+      "id": "f7e4c71be154cc589de0cac0053085c657d2047f3c63650aafd20c9208fae60e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates",
+      "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 2289 # Comments: 970",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 12:40:17 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812284+00:00"
+    },
+    {
+      "id": "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com/",
+      "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 697 # Comments: 428",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 12:58:59 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812254+00:00"
+    },
+    {
+      "id": "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 14 Dec 2026 14:50:12 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812222+00:00"
+    },
+    {
+      "id": "f61b2fba93882b229ad348c35da384582a0d94d03211a4be755b7918816db0b3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Service Degradation on Microsoft 365",
+      "url": "https://status.cloud.microsoft/",
+      "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 318 # Comments: 129",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 15:21:29 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812191+00:00"
+    },
+    {
+      "id": "4ef0eadb664c32ed3dc12a63f08d5ac268d368510243342358a4184613a32529",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell Congress: No ID Checks for Open Models",
+      "url": "https://osaidefense.org/campaigns/stop-the-trace-act",
+      "summary": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/ Comments URL: https://news.ycombinator.com/item?id=50892409 Points: 526 # Comments: 114",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 16:32:17 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812162+00:00"
+    },
+    {
+      "id": "300e45c3aa4c8ab1fa28521d0bd20f81a6a30ec55d6cfded8e0ecc5ac64cc275",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent",
+      "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 601 # Comments: 296",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "agent"
+      ],
+      "published_at": "Mon, 14 Dec 2026 17:12:31 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812134+00:00"
+    },
+    {
+      "id": "05df2747ae82b495bfc4e5c9cd22ba428a8ce9f86c4948b7fc8242f83330d2bc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits",
+      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 293 # Comments: 30",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 17:30:31 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812107+00:00"
+    },
+    {
+      "id": "e7c6aca4bd314530a0194fde1d46417c968f8a48c3e76182612624901013e93f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I cut GTA Online loading times by 70% (2021)",
+      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
+      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 392 # Comments: 173",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 18:00:33 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812075+00:00"
+    },
+    {
+      "id": "ad70d2d6cb67e6510b890693f22877363b45d2b5601a8da26bb2b84baac18296",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home",
+      "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 513 # Comments: 207",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 18:15:13 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812045+00:00"
+    },
+    {
+      "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 284 # Comments: 448",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 14 Dec 2026 18:25:33 +0000",
+      "fetched_at": "2026-12-15T17:19:56.812017+00:00"
+    },
+    {
+      "id": "691a0bc5e8f4fbd8c3496acfddf6cc97fd20d36d67d197d4391f6385e5af0fe1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214",
+      "summary": "Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 906 # Comments: 106",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 18:28:49 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811985+00:00"
+    },
+    {
+      "id": "e4fc83576ffb85d57323976649ba9c5403cc94c918d3649430d3427a46331466",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Simulating iOS and Android",
+      "url": "https://peachsim.com/why",
+      "summary": "Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 244 # Comments: 32",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "android"
+      ],
+      "published_at": "Mon, 14 Dec 2026 18:45:56 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811947+00:00"
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28c6e31197ea47fc5450a04575c2b0304c9ec3c30e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "summary": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1591 # Comments: 1362",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 19:02:44 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811915+00:00"
+    },
+    {
+      "id": "501879353eb15e537bdfcf1c1f87477db48ec4ac56c2c8cc715d6ff83a2a122a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I got hacked and now treat local security with more care",
+      "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
+      "summary": "Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 392 # Comments: 177",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 19:14:50 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811884+00:00"
+    },
+    {
+      "id": "3f43d82ac2e19c500579e99807142d7c928653732b1f4fc925cf3c80c488a0d7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Technical Review at Oxide",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "summary": "Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 469 # Comments: 154",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 19:25:33 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811813+00:00"
+    },
+    {
+      "id": "706c871b252b9b078845cc7e11fca1fd9d946ba647ba43a386bc66654ad12930",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "summary": "Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 429 # Comments: 138",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 20:43:21 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811779+00:00"
+    },
+    {
+      "id": "dae535219ed16de3622c8b53ee3f2c9d8968bdb2eef0dd10723a2fa53dbcd324",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Unauthorized access to the information system of France's Ministry of Finance",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
+      "summary": "Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=50897197 Points: 288 # Comments: 72",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 14 Dec 2026 21:12:33 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811739+00:00"
+    },
+    {
+      "id": "36f69b9bba569b8009a09041d569d3b45dd778e8f4834ab1f443049e765b8940",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
+      "summary": "Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 809 # Comments: 380",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 15 Dec 2026 00:41:50 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811686+00:00"
+    },
+    {
+      "id": "f06994123d4382f1317974d80410d199b5fb5ac3ca7825bb8e04a20246abb7d0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering",
+      "summary": "Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 334 # Comments: 206",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 15 Dec 2026 11:35:41 +0000",
+      "fetched_at": "2026-12-15T17:19:56.811498+00:00"
+    },
     {
       "id": "02592788b837243f28ca0db87ad6e80dbcc53035b0a27e975c1b0cb8079659c2",
       "source": "Hacker News Best",
