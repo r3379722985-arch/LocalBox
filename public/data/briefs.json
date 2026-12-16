@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-15T17:19:56.818358+00:00",
-  "total": 74,
-  "db_total": 74,
+  "updated_at": "2026-12-16T10:27:38.639419+00:00",
+  "total": 84,
+  "db_total": 84,
   "sources": [
     {
-      "name": "Hacker News Best",
+      "name": "OmniTools Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 21
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     },
     {
       "name": "Stirling-PDF Releases",
@@ -20,15 +20,15 @@
       "added": 0
     },
     {
-      "name": "PowerToys Releases",
+      "name": "Hacker News Best",
       "type": "rss",
       "status": "ok",
       "message": "",
-      "fetched": 10,
-      "added": 1
+      "fetched": 25,
+      "added": 10
     },
     {
-      "name": "OmniTools Releases",
+      "name": "PowerToys Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -37,6 +37,149 @@
     }
   ],
   "items": [
+    {
+      "id": "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 439 # Comments: 153",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "llm"
+      ],
+      "published_at": "Tue, 15 Dec 2026 14:53:47 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637340+00:00"
+    },
+    {
+      "id": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
+      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.ycombinator.com/item?id=50906074 Points: 613 # Comments: 442",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "agent"
+      ],
+      "published_at": "Tue, 15 Dec 2026 15:26:14 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637313+00:00"
+    },
+    {
+      "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2192 # Comments: 1090",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637276+00:00"
+    },
+    {
+      "id": "8e04437908413bf00a75a5716830b60102e141cbd06e4d60fedefd78ea545a95",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Tue, 15 Dec 2026 18:02:09 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637242+00:00"
+    },
+    {
+      "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0",
+      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 874 # Comments: 313",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 15 Dec 2026 19:14:36 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637206+00:00"
+    },
+    {
+      "id": "aac0e6565cdfb04ab0860617c0fe7e73f653291589967b25235b0a0c2adbdd28",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 372 # Comments: 106",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 15 Dec 2026 20:48:44 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637181+00:00"
+    },
+    {
+      "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 428 # Comments: 122",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 15 Dec 2026 22:07:20 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637147+00:00"
+    },
+    {
+      "id": "1331141b491dc77296cd713446c88877ae2fa232f6ebd03dadb8ba7fd29f8192",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 686 # Comments: 170",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 00:26:59 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637115+00:00"
+    },
+    {
+      "id": "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models",
+      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 806 # Comments: 274",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 00:36:57 +0000",
+      "fetched_at": "2026-12-16T10:27:38.637072+00:00"
+    },
+    {
+      "id": "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I figured out how to handle cell phones in my classroom",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 342 # Comments: 250",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 04:54:00 +0000",
+      "fetched_at": "2026-12-16T10:27:38.636935+00:00"
+    },
     {
       "id": "a04bb1549bd0620d30244e68a442cf3401f7154e291464b56d2ea7d4e4eea1ae",
       "source": "PowerToys Releases",

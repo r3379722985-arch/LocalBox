@@ -1,5 +1,25 @@
-# 每日情报简报 (2026-12-15)
+# 每日情报简报 (2026-12-16)
 
+- **[科技资讯]** [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) (评分 6) `#llm`
+  > Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 439 # Comments: 153
+- **[科技资讯]** [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) (评分 7) `#ai` `#agent`
+  > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and c
+- **[科技资讯]** [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) (评分 6) `#release`
+  > Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2192 # Comments: 1090
+- **[科技资讯]** [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326) (评分 6) `#tool`
+  > I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like "here's where y
+- **[科技资讯]** [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0) (评分 6) `#ai`
+  > Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 874 # Comments: 313
+- **[科技资讯]** [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) (评分 5) 
+  > Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 372 # Comments: 106
+- **[科技资讯]** [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) (评分 6) `#ai`
+  > https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 428 # Comments: 122
+- **[科技资讯]** [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) (评分 5) 
+  > Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 686 # Comments: 170
+- **[科技资讯]** [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (评分 5) 
+  > https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 806 # Comments: 274
+- **[科技资讯]** [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) (评分 5) 
+  > Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 342 # Comments: 250
 - **[开源更新]** [Release preview v0.103.3481.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3481) (评分 6) `#release`
   > Compared with Dev preview v0.103.3431.0 , this release preview is built from stable and includes the targeted 0.103 fixes below. Because this build transitions from main to stable 
 - **[科技资讯]** [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) (评分 5) 
@@ -40,23 +60,3 @@
   > Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 429 # Comments: 138
 - **[科技资讯]** [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor) (评分 5) 
   > Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=5089719
-- **[科技资讯]** [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast) (评分 5) 
-  > Article URL: https://simonwillison.net/2026/Dec/13/astra-is-a-beast/ Comments URL: https://news.ycombinator.com/item?id=50899404 Points: 809 # Comments: 380
-- **[科技资讯]** [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering) (评分 5) 
-  > Article URL: https://jonathannen.com/principles-of-loop-engineering/ Comments URL: https://news.ycombinator.com/item?id=50903585 Points: 334 # Comments: 206
-- **[科技资讯]** [The abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) (评分 5) 
-  > Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 62
-- **[科技资讯]** [Cat Petting Simulator](https://pet-the-cat.pages.dev/) (评分 5) 
-  > Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 525 # Comments: 156
-- **[科技资讯]** [AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors](https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models) (评分 7) `#ai` `#agent`
-  > Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Poi
-- **[科技资讯]** [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers) (评分 5) 
-  > Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 738 # Comments: 323
-- **[科技资讯]** [The extended Riemann hypothesis](https://math.mit.edu/~drew/erh) (评分 5) 
-  > Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 478 # Comments: 294
-- **[科技资讯]** [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps) (评分 6) `#windows`
-  > Article URL: https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/ Comments URL: https://news.ycombinator.com/item?id=50871407 
-- **[科技资讯]** [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) (评分 5) 
-  > Article URL: https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceili
-- **[科技资讯]** [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) (评分 5) 
-  > I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://www.edge.org/annual-quest
