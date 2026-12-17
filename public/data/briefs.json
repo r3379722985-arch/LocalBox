@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T10:27:38.639419+00:00",
-  "total": 84,
-  "db_total": 84,
+  "updated_at": "2026-12-17T03:43:22.611661+00:00",
+  "total": 103,
+  "db_total": 103,
   "sources": [
     {
       "name": "OmniTools Releases",
@@ -20,23 +20,290 @@
       "added": 0
     },
     {
+      "name": "PowerToys Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 10,
+      "added": 1
+    },
+    {
       "name": "Hacker News Best",
       "type": "rss",
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 10
-    },
-    {
-      "name": "PowerToys Releases",
-      "type": "rss",
-      "status": "304",
-      "message": "未变更跳过",
-      "fetched": 0,
-      "added": 0
+      "added": 18
     }
   ],
   "items": [
+    {
+      "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
+      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 388 # Comments: 439",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 15 Dec 2026 21:57:34 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610672+00:00"
+    },
+    {
+      "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 502 # Comments: 288",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "tool"
+      ],
+      "published_at": "Wed, 16 Dec 2026 03:26:39 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610627+00:00"
+    },
+    {
+      "id": "742f67c6839b5996decec3b069141e72fe32dfdb1066d9d7dcb7c940c939c83e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
+      "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 329 # Comments: 222",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 09:09:48 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610594+00:00"
+    },
+    {
+      "id": "11a94563aec9dbf180cf5b0338493a1a4afa4c71c757720c92f4e6c9f4c765aa",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app/",
+      "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 448 # Comments: 86",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 10:14:21 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610559+00:00"
+    },
+    {
+      "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 560 # Comments: 339",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 16 Dec 2026 11:02:32 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610529+00:00"
+    },
+    {
+      "id": "aee78a7f3426cb346de704d01c990ef5b5d53300dfdd052092cbf163b8cc0a4f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
+      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
+      "summary": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 405 # Comments: 406",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 12:26:54 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610492+00:00"
+    },
+    {
+      "id": "0b6e5d3e649f98fdb7cac19a503a6be6334a13995a50afbfa8c0683b6fe15956",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
+      "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 438 # Comments: 199",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 14:29:14 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610459+00:00"
+    },
+    {
+      "id": "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 444 # Comments: 117",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 15:19:06 +0000",
+      "fetched_at": "2026-12-17T03:43:22.610425+00:00"
+    },
+    {
+      "id": "f7f4a3d730b912835dfdab597f940151dfe8c5442380b0e36be7091f60aa3c82",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
+      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 565 # Comments: 225",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 16 Dec 2026 15:54:59 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609570+00:00"
+    },
+    {
+      "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 648 # Comments: 306",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 16 Dec 2026 16:03:28 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609541+00:00"
+    },
+    {
+      "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 434 # Comments: 335",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "tool"
+      ],
+      "published_at": "Wed, 16 Dec 2026 16:22:03 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609513+00:00"
+    },
+    {
+      "id": "d1d50c1b2152b1e2c1b8a195ac0bd0617c5209ed51f0bbb894d76dbebacd1e7a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 387 # Comments: 176",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 16 Dec 2026 16:23:17 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609475+00:00"
+    },
+    {
+      "id": "032180f87f6f4ed6ce9ae7b3948aa4fb18685c495c0757a57244ba39cb41b86c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Internet Friends",
+      "url": "https://xkcd.com/3338",
+      "summary": "Article URL: https://xkcd.com/3338/ Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 346 # Comments: 67",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 18:53:47 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609445+00:00"
+    },
+    {
+      "id": "49d8d1c64edea6bf2b0327754a2908b652d0393e40cd0f9954faa1a83e50e818",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2475 # Comments: 602",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 18:58:40 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609416+00:00"
+    },
+    {
+      "id": "9c46253e50615a91af0b087904a46aaf6b6c6e909bdeb6adb579fafb2712ff09",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
+      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 352 # Comments: 100",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 19:19:40 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609367+00:00"
+    },
+    {
+      "id": "0155ff50ce9293894d8899d9b9bab1fbf66c5d3ec5ee33542dcab92180aff035",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 753 # Comments: 237",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 19:58:25 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609323+00:00"
+    },
+    {
+      "id": "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I don't want your goddamn Claude output",
+      "url": "https://news.ycombinator.com/item?id=50927814",
+      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conve",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 23:28:40 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609287+00:00"
+    },
+    {
+      "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Wed, 16 Dec 2026 23:44:46 +0000",
+      "fetched_at": "2026-12-17T03:43:22.609204+00:00"
+    },
+    {
+      "id": "0d59af392dec596cc035a151a1af22fce36da6ca2850f8eb9213a8fd949fa7b3",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release preview v0.103.3501.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3501",
+      "summary": "Compared with Release preview v0.103.3481.0 , this stable -branch release preview includes four targeted 0.103 fixes for localization and dialog stability. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3501.0-x64.exe CFC316B6598D8327E0177B086D190EA6B3391B49A1B34A0FF049140E64ED6300 Per user - ARM64 PowerToysUserSetup-0.103.3501.0-arm64.exe D27E0C9B46EEBB2582175246B7960B781D2FA0E6AF894F6D5DD2FC020EF33A03 Machine wide - x64 PowerToysSetup-0.103.3501.0-x64",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-16T13:25:44Z",
+      "fetched_at": "2026-12-17T03:43:22.607915+00:00"
+    },
     {
       "id": "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
       "source": "Hacker News Best",

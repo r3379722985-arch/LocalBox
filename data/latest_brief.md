@@ -1,5 +1,43 @@
-# 每日情报简报 (2026-12-16)
+# 每日情报简报 (2026-12-17)
 
+- **[科技资讯]** [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it) (评分 6) `#ai`
+  > Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 388 # Comments: 439
+- **[科技资讯]** [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) (评分 7) `#ai` `#tool`
+  > Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 502 # Com
+- **[科技资讯]** [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775) (评分 5) 
+  > Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/i
+- **[科技资讯]** [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app/) (评分 5) 
+  > Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 448 # Comments: 86
+- **[科技资讯]** [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports) (评分 6) `#ai`
+  > Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 5
+- **[科技资讯]** [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b) (评分 5) 
+  > Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 405 # Comments: 406
+- **[科技资讯]** [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory) (评分 5) 
+  > Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Point
+- **[科技资讯]** [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) (评分 5) 
+  > Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 444 # Comments: 117
+- **[科技资讯]** [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16) (评分 6) `#ai`
+  > Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=5092142
+- **[科技资讯]** [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) (评分 6) `#ai`
+  > Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=5092
+- **[科技资讯]** [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) (评分 7) `#ai` `#tool`
+  > Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 434 # Comments: 335
+- **[科技资讯]** [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding) (评分 6) `#ai`
+  > Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 387 # Comments: 176
+- **[科技资讯]** [Internet Friends](https://xkcd.com/3338) (评分 5) 
+  > Article URL: https://xkcd.com/3338/ Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 346 # Comments: 67
+- **[科技资讯]** [The end of Anna's Archive](https://annas-archive.gl/) (评分 5) 
+  > Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2475 # Comments: 602
+- **[科技资讯]** [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass) (评分 5) 
+  > Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 352 # Comments: 100
+- **[科技资讯]** [Own Your Phone](https://www.ownyourphone.org/) (评分 5) 
+  > Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 753 # Comments: 237
+- **[科技资讯]** [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) (评分 5) 
+  > Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or
+- **[科技资讯]** [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) (评分 6) `#tool`
+  > According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to 
+- **[开源更新]** [Release preview v0.103.3501.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3501) (评分 6) `#release`
+  > Compared with Release preview v0.103.3481.0 , this stable -branch release preview includes four targeted 0.103 fixes for localization and dialog stability. Installer Hashes Descrip
 - **[科技资讯]** [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) (评分 6) `#llm`
   > Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 439 # Comments: 153
 - **[科技资讯]** [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) (评分 7) `#ai` `#agent`
@@ -22,41 +60,3 @@
   > Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 342 # Comments: 250
 - **[开源更新]** [Release preview v0.103.3481.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3481) (评分 6) `#release`
   > Compared with Dev preview v0.103.3431.0 , this release preview is built from stable and includes the targeted 0.103 fixes below. Because this build transitions from main to stable 
-- **[科技资讯]** [Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log](https://github.com/google-antigravity/antigravity-cli/issues/1641) (评分 5) 
-  > Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 533 # Comments: 226
-- **[科技资讯]** [GitHub Sponsors is still not paying thousands of dollars to open source devs](https://tadhglewis.dev/github-sponsors-not-paid) (评分 5) 
-  > Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1741 # Comments: 276
-- **[科技资讯]** [DeepSeek-v4.1-Flash-1214](https://api-docs.deepseek.com/zh-cn/updates) (评分 5) 
-  > Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 2289 # Comments: 970
-- **[科技资讯]** [HashiCorp HCP Terraform is still down after the weekend](https://status.hashicorp.com/) (评分 5) 
-  > Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 697 # Comments: 428
-- **[科技资讯]** [Ask HN: How do you deal with AI anxiety?](https://news.ycombinator.com/item?id=50890747) (评分 6) `#ai`
-  > The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfi
-- **[科技资讯]** [Service Degradation on Microsoft 365](https://status.cloud.microsoft/) (评分 5) 
-  > Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 318 # Comments: 129
-- **[科技资讯]** [Tell Congress: No ID Checks for Open Models](https://osaidefense.org/campaigns/stop-the-trace-act) (评分 5) 
-  > Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/ Comments URL: https://news.ycombinator.com/item?id=50892409 Points: 526 # Comments: 114
-- **[科技资讯]** [Gemini Agent](https://gemini.google/overview/agent) (评分 6) `#agent`
-  > Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 601 # Comments: 296
-- **[科技资讯]** [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits) (评分 5) 
-  > Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 293 # Comments: 30
-- **[科技资讯]** [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70) (评分 5) 
-  > Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 392 # Comments: 173
-- **[科技资讯]** [No home](https://ethanmarcotte.com/wrote/no-home) (评分 5) 
-  > Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 513 # Comments: 207
-- **[科技资讯]** [Wait till AI turns its attention to papers in the humanities and social sciences](https://twitter.com/paulg/status/2132515722815316160) (评分 6) `#ai`
-  > Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 284 # Comments: 448
-- **[科技资讯]** [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214) (评分 5) 
-  > Article URL: https://arm.jonpalmisc.com/?date=20261214 Comments URL: https://news.ycombinator.com/item?id=50894458 Points: 906 # Comments: 106
-- **[科技资讯]** [Simulating iOS and Android](https://peachsim.com/why) (评分 6) `#android`
-  > Article URL: https://peachsim.com/why Comments URL: https://news.ycombinator.com/item?id=50894740 Points: 244 # Comments: 32
-- **[科技资讯]** [Skydive](https://openai.com/index/meet-skydive) (评分 5) 
-  > Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 1591 # Comments: 1362
-- **[科技资讯]** [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment) (评分 5) 
-  > Article URL: https://mrlokans.work/posts/towards-a-more-secure-local-environment/ Comments URL: https://news.ycombinator.com/item?id=50895210 Points: 392 # Comments: 177
-- **[科技资讯]** [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801) (评分 5) 
-  > Article URL: https://rfd.shared.oxide.computer/rfd/0801 Comments URL: https://news.ycombinator.com/item?id=50895419 Points: 469 # Comments: 154
-- **[科技资讯]** [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor) (评分 5) 
-  > Article URL: https://github.com/ds-kimi/keytremor Comments URL: https://news.ycombinator.com/item?id=50896804 Points: 429 # Comments: 138
-- **[科技资讯]** [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor) (评分 5) 
-  > Article URL: https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/ Comments URL: https://news.ycombinator.com/item?id=5089719
