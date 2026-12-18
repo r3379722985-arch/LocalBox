@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T03:43:22.611661+00:00",
-  "total": 103,
-  "db_total": 103,
+  "updated_at": "2026-12-18T02:57:22.175559+00:00",
+  "total": 117,
+  "db_total": 117,
   "sources": [
     {
       "name": "OmniTools Releases",
@@ -12,7 +12,7 @@
       "added": 0
     },
     {
-      "name": "Stirling-PDF Releases",
+      "name": "PowerToys Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -20,23 +20,217 @@
       "added": 0
     },
     {
-      "name": "PowerToys Releases",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 10,
-      "added": 1
-    },
-    {
       "name": "Hacker News Best",
       "type": "rss",
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 18
+      "added": 13
+    },
+    {
+      "name": "Stirling-PDF Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 10,
+      "added": 1
     }
   ],
   "items": [
+    {
+      "id": "635af770add21fe63656a06507a732c8a76d51591bc3359cff109cbf039784eb",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "Accessibility editor upgrades, reworked repair, and bug fixes",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2",
+      "summary": "This release is mostly reading order customisation for PDF/UA and minor improvements and fixes across the app! The accessibility editor from 3.6.0 got some good additions: New Embed Fonts fix, so PDFs with missing fonts can now pass the PDF/UA font check right from the editor Accessibility and signature validation reports now render properly in every language (Arabic, Chinese, Japanese, Korean, Thai, Hindi etc), including right-to-left layouts An early version of Reading order mode, to see and r",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-18T01:36:37Z",
+      "fetched_at": "2026-12-18T02:57:22.173888+00:00"
+    },
+    {
+      "id": "cf4107bac858f0f404cf236bd68d26581f11f5f233aa28c549404f0f1e019ff3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Hebrew Wikipedia's Erasure of Palestinians",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
+      "summary": "Article URL: https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869 Comments URL: https://news.ycombinator.com/item?id=50923220 Points: 421 # Comments: 110",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 17:57:20 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172717+00:00"
+    },
+    {
+      "id": "1b120732bd2e080f5d992432c1ef89283191dc8d7aa9dc3a74b7f86e8101d456",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
+      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 424 # Comments: 104",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 18:45:47 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172689+00:00"
+    },
+    {
+      "id": "5dd1f0f219cfe4eb8c8bd241c20f91cd023428f52e5d26caaa798fc75bd88742",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada",
+      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 858 # Comments: 179",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 16 Dec 2026 22:05:48 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172637+00:00"
+    },
+    {
+      "id": "0779379bd84fb704f3d3a842fc48e97df3b97cb0dd06758bdf4bdb020cb45278",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 16 Dec 2026 23:02:25 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172608+00:00"
+    },
+    {
+      "id": "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 639 # Comments: 281",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 00:04:32 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172558+00:00"
+    },
+    {
+      "id": "1562478d0af338d46dabd74715e1f4f2100bd43e903ea92f493d7ace2ba4dc84",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 437 # Comments: 151",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 04:44:07 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172523+00:00"
+    },
+    {
+      "id": "3d4c372f002b19166cc00f5f020cba006e61df794e44cf075a29f9a82580a04d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends",
+      "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 439 # Comments: 311",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 05:55:27 +0000",
+      "fetched_at": "2026-12-18T02:57:22.172483+00:00"
+    },
+    {
+      "id": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com/item?id=50933107 Points: 713 # Comments: 326",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 17 Dec 2026 09:18:12 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171305+00:00"
+    },
+    {
+      "id": "2d5691fa8074f8568579dc713e3e8b6e37da57291a3471dee1adeeb8d6d73bc2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Thu, 17 Dec 2026 14:24:41 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171266+00:00"
+    },
+    {
+      "id": "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1282 # Comments: 358",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 14:24:52 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171223+00:00"
+    },
+    {
+      "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 815 # Comments: 472",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 17 Dec 2026 15:01:06 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171182+00:00"
+    },
+    {
+      "id": "699859a80f98f8df18d0871c03745804832c967d50ecf70d7d9160cebfca7a1b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 495 # Comments: 289",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171143+00:00"
+    },
+    {
+      "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 987 # Comments: 267",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 17 Dec 2026 18:33:57 +0000",
+      "fetched_at": "2026-12-18T02:57:22.171035+00:00"
+    },
     {
       "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
       "source": "Hacker News Best",

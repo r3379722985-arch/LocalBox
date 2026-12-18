@@ -1,5 +1,33 @@
-# 每日情报简报 (2026-12-17)
+# 每日情报简报 (2026-12-18)
 
+- **[开源更新]** [Accessibility editor upgrades, reworked repair, and bug fixes](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) (评分 6) `#release`
+  > This release is mostly reading order customisation for PDF/UA and minor improvements and fixes across the app! The accessibility editor from 3.6.0 got some good additions: New Embe
+- **[科技资讯]** [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869) (评分 5) 
+  > Article URL: https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869 Comments URL: https://news.ycombinator.com/item?id=50923220 Points: 421 # Comments: 110
+- **[科技资讯]** [Redis confirms breach: 8.4 MB of backups from 26 customer databases taken](https://redis.io/blog/security-incident-redis-development-systems-122026) (评分 5) 
+  > Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 424 # Comments: 104
+- **[科技资讯]** [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada) (评分 5) 
+  > Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 858 # Comments: 179
+- **[科技资讯]** [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) (评分 6) `#ai`
+  > Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi
+- **[科技资讯]** [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) (评分 5) 
+  > https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 639 # Comments: 281
+- **[科技资讯]** [Unshredding the Epstein Files](https://thijs.net/posts/epstein-files-unshredded) (评分 5) 
+  > https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 437 # Comments: 151
+- **[科技资讯]** [Reflections on xkcd's “Internet Friends”](https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends) (评分 5) 
+  > Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 439 # Comments: 311
+- **[科技资讯]** [Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models](https://news.ycombinator.com/item?id=50933107) (评分 6) `#ai`
+  > My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers a
+- **[科技资讯]** [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) (评分 6) `#tool`
+  > Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google.
+- **[科技资讯]** [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) (评分 5) 
+  > See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - 
+- **[科技资讯]** [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) (评分 6) `#ai`
+  > Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 815 # Comments: 472
+- **[科技资讯]** [Claude Conjectures](https://www.anthropic.com/conjectures) (评分 5) 
+  > Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 495 # Comments: 289
+- **[科技资讯]** [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5) (评分 6) `#ai`
+  > Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 987 # Comments: 267
 - **[科技资讯]** [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it) (评分 6) `#ai`
   > Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 388 # Comments: 439
 - **[科技资讯]** [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) (评分 7) `#ai` `#tool`
@@ -32,31 +60,3 @@
   > Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 352 # Comments: 100
 - **[科技资讯]** [Own Your Phone](https://www.ownyourphone.org/) (评分 5) 
   > Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 753 # Comments: 237
-- **[科技资讯]** [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) (评分 5) 
-  > Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or
-- **[科技资讯]** [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) (评分 6) `#tool`
-  > According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to 
-- **[开源更新]** [Release preview v0.103.3501.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3501) (评分 6) `#release`
-  > Compared with Release preview v0.103.3481.0 , this stable -branch release preview includes four targeted 0.103 fixes for localization and dialog stability. Installer Hashes Descrip
-- **[科技资讯]** [Go Contributions in the LLM Era](https://go.dev/blog/llm-era) (评分 6) `#llm`
-  > Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 439 # Comments: 153
-- **[科技资讯]** [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) (评分 7) `#ai` `#agent`
-  > I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and c
-- **[科技资讯]** [Researcher releases iOS zero-day after no response from Apple](https://github.com/lostfnm/hotd0g) (评分 6) `#release`
-  > Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2192 # Comments: 1090
-- **[科技资讯]** [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326) (评分 6) `#tool`
-  > I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like "here's where y
-- **[科技资讯]** [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0) (评分 6) `#ai`
-  > Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 874 # Comments: 313
-- **[科技资讯]** [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) (评分 5) 
-  > Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 372 # Comments: 106
-- **[科技资讯]** [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2) (评分 6) `#ai`
-  > https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 428 # Comments: 122
-- **[科技资讯]** [Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]](https://www.youtube.com/watch?v=1Lka-hNXP74) (评分 5) 
-  > Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 686 # Comments: 170
-- **[科技资讯]** [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models) (评分 5) 
-  > https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 806 # Comments: 274
-- **[科技资讯]** [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) (评分 5) 
-  > Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 342 # Comments: 250
-- **[开源更新]** [Release preview v0.103.3481.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3481) (评分 6) `#release`
-  > Compared with Dev preview v0.103.3431.0 , this release preview is built from stable and includes the targeted 0.103 fixes below. Because this build transitions from main to stable 
