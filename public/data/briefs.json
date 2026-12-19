@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-18T02:57:22.175559+00:00",
-  "total": 117,
-  "db_total": 117,
+  "updated_at": "2026-12-19T02:53:26.277336+00:00",
+  "total": 137,
+  "db_total": 137,
   "sources": [
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 20
+    },
     {
       "name": "OmniTools Releases",
       "type": "rss",
@@ -20,23 +28,281 @@
       "added": 0
     },
     {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 13
-    },
-    {
       "name": "Stirling-PDF Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 10,
-      "added": 1
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     }
   ],
   "items": [
+    {
+      "id": "dd1509c139eb8ef6d7d50aa9e7afbc2f90e8d013866b6d52cbef5219ac361a92",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "summary": "Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 451 # Comments: 529",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 12:12:01 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272642+00:00"
+    },
+    {
+      "id": "095028da83b4b782b94ef6072b02379626a0621608690e60c837b9307f07fd6c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 456 # Comments: 198",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 16:45:43 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272573+00:00"
+    },
+    {
+      "id": "293e9cf8213772efeeceba0c7ac1c5b28b7452cad6628eef63f351981240a559",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "summary": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 567 # Comments: 282",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 17:43:42 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272534+00:00"
+    },
+    {
+      "id": "5b36d5beb01f796dfb20c177dd64a6063b8c1d220bd4f5420ee8ae2d9b8f2f4f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello",
+      "summary": "Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 526 # Comments: 76",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 20:30:57 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272494+00:00"
+    },
+    {
+      "id": "2ea3de41600aa85702b35f28e15627f28bbaa5956bea4f93caac386e908e4729",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "summary": "https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 471 # Comments: 146",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 20:44:55 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272463+00:00"
+    },
+    {
+      "id": "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 # Comments: 251",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 17 Dec 2026 22:46:08 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272434+00:00"
+    },
+    {
+      "id": "455fac982e70169e417043d92a4b719be44da877b9aa30ff9a856a3815465262",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen",
+      "summary": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 323 # Comments: 130",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 03:26:32 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272405+00:00"
+    },
+    {
+      "id": "174b9762978ab635754ec528c185a7fb9b4d05c14a288279477690f1fd0c61ec",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn/",
+      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 823 # Comments: 283",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 04:55:30 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272374+00:00"
+    },
+    {
+      "id": "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 667 # Comments: 178",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 05:40:48 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272335+00:00"
+    },
+    {
+      "id": "259b49d0f833a9c134c3d34eacbedcbdf0391daaeeaab70e79bdcef26b42dbb0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks",
+      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 490 # Comments: 175",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 18 Dec 2026 08:44:07 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272293+00:00"
+    },
+    {
+      "id": "cdad49cf9370fcc80d8b193ed4d59b046592ce24e8ccb338f3e8d49655c94509",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 455 # Comments: 355",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 11:30:32 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272256+00:00"
+    },
+    {
+      "id": "90a75c5a4b98b0383adda22f5e7dda5ca4d33cd80942e8bcbc5abd34c1d49073",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 802 # Comments: 475",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 12:24:05 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272216+00:00"
+    },
+    {
+      "id": "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Should HN have its own /meet page?",
+      "url": "https://news.ycombinator.com/item?id=50950472",
+      "summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part o",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 18 Dec 2026 12:25:18 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272171+00:00"
+    },
+    {
+      "id": "bdbba28bb48c81ebef8b0b75b8ef256de1a9832d94cb81fb7bef24ec980b4d7a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Long Live Anna's Archive",
+      "url": "https://murugappan.com/long-live-annas-archive",
+      "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1153 # Comments: 309",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 13:33:32 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272115+00:00"
+    },
+    {
+      "id": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 405 # Comments: 174",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 16:04:39 +0000",
+      "fetched_at": "2026-12-19T02:53:26.272045+00:00"
+    },
+    {
+      "id": "496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 583 # Comments: 363",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "fetched_at": "2026-12-19T02:53:26.246174+00:00"
+    },
+    {
+      "id": "bbc9f70e777a5d3f8d06111446e26bf1546bf7ef56c81e07383bff1960beda53",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 622 # Comments: 493",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "fetched_at": "2026-12-19T02:53:26.246138+00:00"
+    },
+    {
+      "id": "35137318e647d85871d3474c65b0a51fef28cbbd46f61580df6d6b4dc4fa159c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 897 # Comments: 278",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "fetched_at": "2026-12-19T02:53:26.246099+00:00"
+    },
+    {
+      "id": "dac1308081e24a48a6c3f9294740d3152ae2b57a237e5bbad8611b9ac404f610",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 372 # Comments: 73",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "fetched_at": "2026-12-19T02:53:26.246053+00:00"
+    },
+    {
+      "id": "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 320 # Comments: 100",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "fetched_at": "2026-12-19T02:53:26.245925+00:00"
+    },
     {
       "id": "635af770add21fe63656a06507a732c8a76d51591bc3359cff109cbf039784eb",
       "source": "Stirling-PDF Releases",

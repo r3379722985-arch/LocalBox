@@ -1,5 +1,45 @@
-# 每日情报简报 (2026-12-18)
+# 每日情报简报 (2026-12-19)
 
+- **[科技资讯]** [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt) (评分 5) 
+  > Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 451 # Comments: 529
+- **[科技资讯]** [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) (评分 5) 
+  > Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 456 # Comments: 198
+- **[科技资讯]** [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) (评分 5) 
+  > Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 567 # Comments: 282
+- **[科技资讯]** [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello) (评分 5) 
+  > Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 526 # Comments: 76
+- **[科技资讯]** [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) (评分 5) 
+  > https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 471 # Comments: 146
+- **[科技资讯]** [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) (评分 5) 
+  > Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 # Comments: 251
+- **[科技资讯]** [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen) (评分 5) 
+  > Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 323 # Comments: 130
+- **[科技资讯]** [The Hacker News community in your city](https://meet.hn/) (评分 5) 
+  > Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.yco
+- **[科技资讯]** [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) (评分 5) 
+  > Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 667 # Comments: 178
+- **[科技资讯]** [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks) (评分 6) `#ai`
+  > Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 490 # Comments: 175
+- **[科技资讯]** [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) (评分 5) 
+  > Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 455 # Comme
+- **[科技资讯]** [Everything Is Shit Now](https://enshittification.peng.ly/) (评分 5) 
+  > Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 802 # Comments: 475
+- **[科技资讯]** [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) (评分 6) `#ai`
+  > meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang
+- **[科技资讯]** [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive) (评分 5) 
+  > Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1153 # Comments: 309
+- **[科技资讯]** [GPT‑Live‑1.2 with full-duplex video](https://openai.com/index/introducing-gpt-live-1-2) (评分 5) 
+  > Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 405 # Comments: 174
+- **[科技资讯]** [Anthropic's Rattle Language](https://github.com/anthropics/rattle) (评分 5) 
+  > Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 583 # Comments: 363
+- **[科技资讯]** [Gemini Helium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium) (评分 6) `#ai`
+  > Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 
+- **[科技资讯]** [Anna's Archive Torrent Swarm Triage](https://project-elyx.github.io/ATor) (评分 5) 
+  > Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 897 # Comments: 278
+- **[科技资讯]** [British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) (评分 5) 
+  > Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 372 # Comments: 73
+- **[科技资讯]** [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer) (评分 5) 
+  > https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 320 # Comments: 100
 - **[开源更新]** [Accessibility editor upgrades, reworked repair, and bug fixes](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2) (评分 6) `#release`
   > This release is mostly reading order customisation for PDF/UA and minor improvements and fixes across the app! The accessibility editor from 3.6.0 got some good additions: New Embe
 - **[科技资讯]** [Hebrew Wikipedia's Erasure of Palestinians](https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869) (评分 5) 
@@ -20,43 +60,3 @@
   > My prompt "Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers a
 - **[科技资讯]** [Ask HN: Google disabled my company's billing mail out of the blue](https://news.ycombinator.com/item?id=50936177) (评分 6) `#tool`
   > Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google.
-- **[科技资讯]** [Bill C-22's passage is a generational mistake](https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake) (评分 5) 
-  > See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - 
-- **[科技资讯]** [Goodbye Electron: Native desktop and web on Rune](https://opencode.ai/changelog/v2.6.0) (评分 6) `#ai`
-  > Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 815 # Comments: 472
-- **[科技资讯]** [Claude Conjectures](https://www.anthropic.com/conjectures) (评分 5) 
-  > Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 495 # Comments: 289
-- **[科技资讯]** [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5) (评分 6) `#ai`
-  > Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 987 # Comments: 267
-- **[科技资讯]** [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it) (评分 6) `#ai`
-  > Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 388 # Comments: 439
-- **[科技资讯]** [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt) (评分 7) `#ai` `#tool`
-  > Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 502 # Com
-- **[科技资讯]** [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775) (评分 5) 
-  > Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/i
-- **[科技资讯]** [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app/) (评分 5) 
-  > Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 448 # Comments: 86
-- **[科技资讯]** [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports) (评分 6) `#ai`
-  > Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 5
-- **[科技资讯]** [Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit](https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b) (评分 5) 
-  > Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 405 # Comments: 406
-- **[科技资讯]** [Micron and Apple expand partnership with American-made memory](https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory) (评分 5) 
-  > Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Point
-- **[科技资讯]** [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) (评分 5) 
-  > Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 444 # Comments: 117
-- **[科技资讯]** [Google to pay $1B, let schools opt out of AI mode in FTC settlement](https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16) (评分 6) `#ai`
-  > Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=5092142
-- **[科技资讯]** [Gemini Titanium](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense) (评分 6) `#ai`
-  > Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=5092
-- **[科技资讯]** [Allstate has been attacked almost continuously by AI tools](https://www.allstate.com/serviceupdate) (评分 7) `#ai` `#tool`
-  > Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 434 # Comments: 335
-- **[科技资讯]** [AI undermines decades of research on effective problem solving](https://www.fast.ai/posts/2026-12-09-problem-finding) (评分 6) `#ai`
-  > Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 387 # Comments: 176
-- **[科技资讯]** [Internet Friends](https://xkcd.com/3338) (评分 5) 
-  > Article URL: https://xkcd.com/3338/ Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 346 # Comments: 67
-- **[科技资讯]** [The end of Anna's Archive](https://annas-archive.gl/) (评分 5) 
-  > Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2475 # Comments: 602
-- **[科技资讯]** [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass) (评分 5) 
-  > Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 352 # Comments: 100
-- **[科技资讯]** [Own Your Phone](https://www.ownyourphone.org/) (评分 5) 
-  > Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 753 # Comments: 237
