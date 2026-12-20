@@ -1,16 +1,8 @@
 {
-  "updated_at": "2026-12-19T02:53:26.277336+00:00",
-  "total": 137,
-  "db_total": 137,
+  "updated_at": "2026-12-20T02:37:58.351950+00:00",
+  "total": 150,
+  "db_total": 153,
   "sources": [
-    {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 20
-    },
     {
       "name": "OmniTools Releases",
       "type": "rss",
@@ -34,9 +26,227 @@
       "message": "未变更跳过",
       "fetched": 0,
       "added": 0
+    },
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 16
     }
   ],
   "items": [
+    {
+      "id": "f6de8fae77277eeded1f943c51a40faa9f8fcdf6406bb617423875b71601aa9b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 412 # Comments: 116",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344812+00:00"
+    },
+    {
+      "id": "f4684b20af2239bc5a61c1f519a44026362bf69aedbd02e5cf3e551b175d5953",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 405 # Comments: 75",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 20:06:49 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344783+00:00"
+    },
+    {
+      "id": "0be6a64da4d73cbdc0d5f57f7acbaaa00e6d66f723ca59617c58b664a3781aa6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 451 # Comments: 274",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344755+00:00"
+    },
+    {
+      "id": "721d9ed9509a08e404b9a99465ad06411b4b5c6fce48f5cea56f6762119f5009",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 688 # Comments: 665",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344714+00:00"
+    },
+    {
+      "id": "316b1e8d862ccac3e6727fa405357b9794828aa4b11c573a5a0a8d61d1b6970e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 564 # Comments: 148",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344684+00:00"
+    },
+    {
+      "id": "69815555705a7e74ede445a1eea15628972b34a1e332e8c5ef304284561aa846",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 424 # Comments: 265",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344653+00:00"
+    },
+    {
+      "id": "d6aa18c5f02ff355fee80d7ced14b5579d5b3ec1c3d093a06dc3f05f060300a2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 761 # Comments: 775",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344617+00:00"
+    },
+    {
+      "id": "1747bbfdb23865a8f80a4c20d60f90189b54d18cc15e7f050e876821853d610e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: How can one help improve open models?",
+      "url": "https://news.ycombinator.com/item?id=50960937",
+      "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 400 # Comments: 155",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 03:07:18 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344586+00:00"
+    },
+    {
+      "id": "366e647eb4ad9d878e2117e85b663130a98de33c8488b3ce8bf99344ef8da8db",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "summary": "Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 364 # Comments: 184",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 05:17:10 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344538+00:00"
+    },
+    {
+      "id": "6a0ffece644964cf40cf32aa84fcbaf3ac332ea62e2d51ca8f6767dab63dc220",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refus",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 08:04:59 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344489+00:00"
+    },
+    {
+      "id": "8199018b8b9c0ea82bfabc62cc912383899ff17cf669b7dd58c11d0abeff04a4",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The wastefulness of tech",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume",
+      "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 414 # Comments: 278",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 13:30:02 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344424+00:00"
+    },
+    {
+      "id": "5e63ddd64ea6a6dd7f0b0cce0c5fe1528e939dd0c5f16abce64695bad99ef745",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2057 # Comments: 723",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 14:06:24 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344391+00:00"
+    },
+    {
+      "id": "da8a37e0b4973d676edf9203c70b6eb98438f5370e02e56e89734f58f47f52b8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "url": "https://github.com/the-shop/mitnc",
+      "summary": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1701 # Comments: 410",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 16:14:51 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344349+00:00"
+    },
+    {
+      "id": "74ceec1c306f237acc37c7da7d9c96b0b8fd815228a8e5a78e622c67418f1b8b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteri",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 18:29:30 +0000",
+      "fetched_at": "2026-12-20T02:37:58.344292+00:00"
+    },
+    {
+      "id": "db679f147341e51785c741858a431839ab2321513faf114437b4d7ef404631fc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "url": "https://news.ycombinator.com/item?id=50968901",
+      "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notificat",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 19:18:21 +0000",
+      "fetched_at": "2026-12-20T02:37:58.339277+00:00"
+    },
+    {
+      "id": "c26f7d3e6897d4dc0687ade74583e26ded589366be5a73d321993251c0054382",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 441 # Comments: 216",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 22:47:07 +0000",
+      "fetched_at": "2026-12-20T02:37:58.339157+00:00"
+    },
     {
       "id": "dd1509c139eb8ef6d7d50aa9e7afbc2f90e8d013866b6d52cbef5219ac361a92",
       "source": "Hacker News Best",
@@ -1890,52 +2100,6 @@
       ],
       "published_at": "2025-06-05T22:39:22Z",
       "fetched_at": "2026-12-14T11:18:12.796806+00:00"
-    },
-    {
-      "id": "4d10f2a4b56bb46735ffef5816d58cef68c534d3ace310988488c56f82543a14",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.5.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.5.0",
-      "summary": "Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.5.0 What's New? 🖼️ Image Tools Image Editor (crop, rotate, add filters, watermark, annotate and more) Rotate Image Convert Images to JPG 📄 PDF Tools PDF Editor (add text, images, signature, checkboxes) PDF to PNG 🎥 Video Tools Video to GIF 🔊 Audio Tools Extract Audio Change Speed Trim Audio Merge Audio ⏱️ Time Tools Crontab Explainer Check Leap Years 🔠 String & Text Tools Text Censor 🧾 XML Tools XML Beautifier XML Validator",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2025-07-10T20:42:58Z",
-      "fetched_at": "2026-12-14T11:18:12.796765+00:00"
-    },
-    {
-      "id": "eefabf3df192d721314f65cd6b55fd6ab7f4a7d490f941adb421946ce2127a81",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.6.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.6.0",
-      "summary": "Docker Images iib0011/omni-tools:latest iib0011/omni-tools:0.6.0 What's New? String Password Generator URL Encode URL Decode Hidden Character Detector JSON JSON Comparison Video Merge Video Number Random Port Generator Random Number Generator Time Convert Unix to Date Translations English (en) Spanish (es) French (fr) German (de) Chinese (zh) Japanese (ja) Hindi (hi) Dutch (nl) Portuguese (pt) Russian (ru) Bookmarking Click ⭐ icon to bookmark favorite tools Quick access to saved tools Persistent",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2025-10-03T15:05:37Z",
-      "fetched_at": "2026-12-14T11:18:12.796711+00:00"
-    },
-    {
-      "id": "c23f3fb50d7aa12f6e691867606f290a7bfa8dc87a7839ddae348081384ee571",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.7.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.7.0",
-      "summary": "This release introduces 25 new tools across converters, image processing, JSON, numbers, PDF, text, time, and video utilities. ✨ What's New 🔄 Converters Audio Converter — Convert audio files between supported formats. Convert to JPG — Convert images to JPG. Convert to WebP — Convert images to WebP. 🖼️ Image Tools Split Image — Split images into smaller sections. Watermark — Add watermarks to images. 📊 JSON Tools JSON to CSV — Convert JSON data to CSV format. JSON Sort — Sort JSON data. 🔢 Number ",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-10-21T22:40:00Z",
-      "fetched_at": "2026-12-14T11:18:12.796578+00:00"
     }
   ]
 }
