@@ -1,5 +1,39 @@
-# 每日情报简报 (2026-12-20)
+# 每日情报简报 (2026-12-21)
 
+- **[科技资讯]** [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) (评分 5) 
+  > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 347 #
+- **[科技资讯]** [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) (评分 5) 
+  > Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 502 # Comments: 70
+- **[科技资讯]** [1Password to stop using Linux devices after fake job interview led to breach](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) (评分 5) 
+  > Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.y
+- **[科技资讯]** [Self-hosting your own media considered harmful according to YouTube (2025)](https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated) (评分 5) 
+  > Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 339 
+- **[科技资讯]** [Cancel Claude and Keep AI Research Open](https://dumpclaude.com/) (评分 6) `#ai`
+  > Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 277 # Comments: 63
+- **[科技资讯]** [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture) (评分 5) 
+  > https://github.com/openai/math/tree/82134501e62799757b9ca899... https://www.youtube.com/watch?v=00WUkXaDm-s Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 377 
+- **[科技资讯]** [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview) (评分 5) 
+  > Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 386 # Comments: 72
+- **[科技资讯]** [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) (评分 5) 
+  > Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 468 # Comments: 228
+- **[科技资讯]** [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (评分 5) 
+  > Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 549 # Comments: 140
+- **[科技资讯]** [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) (评分 5) 
+  > Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? Aft
+- **[科技资讯]** [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388) (评分 5) 
+  > Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 341 # C
+- **[科技资讯]** [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) (评分 5) 
+  > Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 681 # Comments: 343
+- **[科技资讯]** [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) (评分 5) 
+  > Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1408 # Comments: 604
+- **[科技资讯]** [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) (评分 5) 
+  > - Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=4
+- **[科技资讯]** [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) (评分 5) 
+  > Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 689 # Comments: 6
+- **[科技资讯]** [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) (评分 6) `#ai`
+  > Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 257 # Comments: 54
+- **[科技资讯]** [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) (评分 5) 
+  > Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 509 # Comments: 158
 - **[科技资讯]** [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) (评分 5) 
   > Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 412 # Comments: 116
 - **[科技资讯]** [Bongo Cat](https://bongo.cat/) (评分 5) 
@@ -26,37 +60,3 @@
   > https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2057 # Comments: 723
 - **[科技资讯]** [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) (评分 5) 
   > Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1701 # Comments: 410
-- **[科技资讯]** [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353) (评分 5) 
-  > I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been u
-- **[科技资讯]** [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901) (评分 5) 
-  > I offer "services" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbit
-- **[科技资讯]** [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html) (评分 5) 
-  > Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 441 # Comments: 216
-- **[科技资讯]** [UK House of Lords to be scrapped in Burnham's 10-year plan](https://www.bbc.co.uk/news/live/c6n4e8gd77yrt) (评分 5) 
-  > Article URL: https://www.bbc.co.uk/news/live/c6n4e8gd77yrt Comments URL: https://news.ycombinator.com/item?id=50934614 Points: 451 # Comments: 529
-- **[科技资讯]** [Google suspended our whole GCP project on a suspected Gemini terms violation](https://canarics.com/blog/google-suspended-our-gcp-project) (评分 5) 
-  > Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 456 # Comments: 198
-- **[科技资讯]** [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) (评分 5) 
-  > Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 567 # Comments: 282
-- **[科技资讯]** [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello) (评分 5) 
-  > Article URL: https://blog.magnolia-ca.eu/hello/ Comments URL: https://news.ycombinator.com/item?id=50942178 Points: 526 # Comments: 76
-- **[科技资讯]** [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) (评分 5) 
-  > https://cert.europa.eu/publications/security-advisories/2026... Comments URL: https://news.ycombinator.com/item?id=50942394 Points: 471 # Comments: 146
-- **[科技资讯]** [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026) (评分 5) 
-  > Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 # Comments: 251
-- **[科技资讯]** [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen) (评分 5) 
-  > Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 323 # Comments: 130
-- **[科技资讯]** [The Hacker News community in your city](https://meet.hn/) (评分 5) 
-  > Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.yco
-- **[科技资讯]** [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem) (评分 5) 
-  > Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 667 # Comments: 178
-- **[科技资讯]** [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks) (评分 6) `#ai`
-  > Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 490 # Comments: 175
-- **[科技资讯]** [IP address retention by ISPs approved in Germany](https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328) (评分 5) 
-  > Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 455 # Comme
-- **[科技资讯]** [Everything Is Shit Now](https://enshittification.peng.ly/) (评分 5) 
-  > Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 802 # Comments: 475
-- **[科技资讯]** [Ask HN: Should HN have its own /meet page?](https://news.ycombinator.com/item?id=50950472) (评分 6) `#ai`
-  > meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang
-- **[科技资讯]** [Long Live Anna's Archive](https://murugappan.com/long-live-annas-archive) (评分 5) 
-  > Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1153 # Comments: 309

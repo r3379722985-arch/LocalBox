@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T02:37:58.351950+00:00",
+  "updated_at": "2026-12-21T02:54:04.396830+00:00",
   "total": 150,
-  "db_total": 153,
+  "db_total": 170,
   "sources": [
     {
       "name": "OmniTools Releases",
@@ -33,10 +33,235 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 16
+      "added": 17
     }
   ],
   "items": [
+    {
+      "id": "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 347 # Comments: 222",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 13:39:22 +0000",
+      "fetched_at": "2026-12-21T02:54:04.393016+00:00"
+    },
+    {
+      "id": "652ec890b5badd90d8cf6bc4e14a70b4a3fb8dc01242c235ac714c574c86a314",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": "Article URL: https://quin.fyi/posts/what-code-looks-like.html Comments URL: https://news.ycombinator.com/item?id=50965110 Points: 502 # Comments: 70",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 14:10:05 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392966+00:00"
+    },
+    {
+      "id": "2134ee52dfd1c03feb96bae59d95ebbba2e0acd6e829b14048c56ba1c9becfc8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 464 # Comments: 430",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 15:15:45 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392929+00:00"
+    },
+    {
+      "id": "946100f682f1d1b9200a3795f89f440d3c28abb1f0d7b1f493f1acf7108621a5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+      "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 339 # Comments: 106",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 19 Dec 2026 15:58:33 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392883+00:00"
+    },
+    {
+      "id": "092b8cb8aa822068f1aca2efdf8602023483be7fe65c5409ec43fbad9a2f75dc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "summary": "Article URL: https://dumpclaude.com/ Comments URL: https://news.ycombinator.com/item?id=50970379 Points: 277 # Comments: 63",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Sat, 19 Dec 2026 21:29:21 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392814+00:00"
+    },
+    {
+      "id": "e02888c435286b8e68bb497b488c57c4bf929258883ac52f912e39809f1f55c8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "https://github.com/openai/math/tree/82134501e62799757b9ca899... https://www.youtube.com/watch?v=00WUkXaDm-s Comments URL: https://news.ycombinator.com/item?id=50972208 Points: 377 # Comments: 282",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 00:59:15 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392770+00:00"
+    },
+    {
+      "id": "0d088d3d71c2f9b69ea5d04cbe797592aa586bb1619f90de774234f15413405e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "url": "https://www.daniellitt.com/research-preview",
+      "summary": "Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 386 # Comments: 72",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 02:16:33 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392727+00:00"
+    },
+    {
+      "id": "645af50809bccd5c030fb011e32fddfcccc2e0df0091badc040d3b935a19c2c5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 468 # Comments: 228",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 02:44:21 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392679+00:00"
+    },
+    {
+      "id": "49611ffbc69116670410c0dbeab53d51150cffa34d4315438b0d16498aabd29d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 549 # Comments: 140",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 07:48:49 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392118+00:00"
+    },
+    {
+      "id": "e0ff94536337fb411f28ee199caac264d53d1e4e2e9c374c8b84ef386b8fd5bc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to en",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 09:50:06 +0000",
+      "fetched_at": "2026-12-21T02:54:04.392028+00:00"
+    },
+    {
+      "id": "45c01e825064ed1a7914fc30195d781b12aac3871374c51ff6ae43997c7dcfa0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "summary": "Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 341 # Comments: 186",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 10:44:11 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391972+00:00"
+    },
+    {
+      "id": "881f2e4eec902c0380c68cc25d4a65dc9dc4371c228862e40b582982b3ddddd9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "summary": "Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 681 # Comments: 343",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 11:13:15 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391929+00:00"
+    },
+    {
+      "id": "964a64476890f2b08db7125746c5ff5ec6cf8be84523ccf123241f29525274e3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "summary": "Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1408 # Comments: 604",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 12:37:23 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391880+00:00"
+    },
+    {
+      "id": "fdee3fd67833330c2b255a184fa61a31a8899856e8e1b2d9f1e67dd970682327",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 ",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 15:06:01 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391839+00:00"
+    },
+    {
+      "id": "c98798dac129dafffa3e65a993b3b7e973ee071d8ad1d53c981cb4d00b9c8d20",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "It's already too late",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "summary": "Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 689 # Comments: 664",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 16:41:00 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391786+00:00"
+    },
+    {
+      "id": "99f1a62b562e376381870afe99a4addc45826aa57ee2baedbc7029e5529fda43",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 257 # Comments: 54",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Sun, 20 Dec 2026 18:22:56 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391732+00:00"
+    },
+    {
+      "id": "cfe41e9e26c3a7774de3b25488f159f6e5569c23a3ea6922043e77ecdbc80c13",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 509 # Comments: 158",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "fetched_at": "2026-12-21T02:54:04.391601+00:00"
+    },
     {
       "id": "f6de8fae77277eeded1f943c51a40faa9f8fcdf6406bb617423875b71601aa9b",
       "source": "Hacker News Best",
@@ -1858,248 +2083,6 @@
       ],
       "published_at": "2026-11-19T02:14:37Z",
       "fetched_at": "2026-12-14T11:18:12.798480+00:00"
-    },
-    {
-      "id": "6b201d697621a96dd9a805a5179562043016f44338efb85846a5fdcf6c387c8d",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.5.0 New Conversions are Live! and Desktop reload fix and more",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.5.0",
-      "summary": "Stirling Office Convert has now replaced Libreoffice in our docker containers! Along with speed increases and better quality conversions it also means our docker going forward in 3.5.1 will be half the size! Thank you to everyone who sent us example files, and please keep reporting any conversions that don't look right! We are hoping to get this perfect! We have also made a big fix for desktop users whose documents were reloading a few seconds after upload, Thank you to everyone who reported thi",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-11-22T11:58:50Z",
-      "fetched_at": "2026-12-14T11:18:12.798442+00:00"
-    },
-    {
-      "id": "a5d2ed8c3c149d8c4a48d61d39edf3d43078c79508e7bf94937ede75d9ef8da1",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.6.0 New PDF Accessibility tool, $1 per user pricing, Advanced hardware signing and lots of UI improvements",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.0",
-      "summary": "We have a brand new PDF accessibility tool! It checks your PDFs against PDF/UA and lets you fix and tag them directly in the viewer. This is our first big step towards a much greater accessibility rollout with more to come! We have also changed Team plan pricing from 100 user blocks to per user pricing! It is now $1 per user per month or $10 per user peryear (on top of the existing free users), so you only pay for the users you need! We also have some huge improvements to other tools across the ",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2026-12-12T14:59:01Z",
-      "fetched_at": "2026-12-14T11:18:12.798403+00:00"
-    },
-    {
-      "id": "b70df881dd39205e58c410a7bbf1f11d8a98710486d9045eb8e1dc92afbc8121",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.6.1 Fix for Windows printing and OAuth sign-in support",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.1",
-      "summary": "Quick hotfix for the following bugs: Windows desktop printing bug Server: OAuth/OIDC sign-ins failing with \"no token received\" plus better logs In case you missed the bigger release, 3.6.0 was a good one! It brought: A brand new PDF accessibility tool to check PDFs against PDF/UA and fix and tag them right in the viewer Team plan pricing is now $1 per user per month, so you only pay for the users you need Completely redesigned certificate signing, with auto-placement into signature boxes and a n",
-      "ai_summary": "",
-      "score": 8,
-      "tags": [
-        "release",
-        "windows",
-        "tool"
-      ],
-      "published_at": "2026-12-13T23:49:45Z",
-      "fetched_at": "2026-12-14T11:18:12.798353+00:00"
-    },
-    {
-      "id": "e398ebb49b1ea694e15e230020cff90072d67003c0bc575a8b811c15f2c58561",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "v0.103.3006",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3006",
-      "summary": "CmdPal: Fix double-speed Performance Monitor histories and long GPU n…",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-10-28T00:25:56Z",
-      "fetched_at": "2026-12-14T11:18:12.797887+00:00"
-    },
-    {
-      "id": "c0424d0d7f40ff0582a97766b94043cb6ceb66c3360059bd59b41f8fc1cb3c34",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "v0.103.3012",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3012",
-      "summary": "FancyZones/ImageResizer CLI: report parse errors instead of crashing …",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-10-29T05:53:07Z",
-      "fetched_at": "2026-12-14T11:18:12.797865+00:00"
-    },
-    {
-      "id": "8cdc1066775b106092fb9f339ba247081911fd603abfe47c177bed9dee181839",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "v0.103.3052: Build(deps): Bump actions/setup-dotnet from 5.4.0 to 6.0.0 (#49862)",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3052",
-      "summary": "Bumps actions/setup-dotnet from 5.4.0 to 6.0.0. Release notes Sourced from actions/setup-dotnet's releases . v6.0.0 What's Changed Migrate to ESM and upgrade dependencies by @​priyagupta108 in actions/setup-dotnet#752 Bump actions/checkout from 6.0.3 to 7.0.0 by @​dependabot [bot] in actions/setup-dotnet#751 chore(deps): bump @​actions/cache to 6.2.0 by @​philip-gai in actions/setup-dotnet#756 New Contributors @​philip-gai made their first contribution in actions/setup-dotnet#756 Full Changelog ",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-11-02T00:03:05Z",
-      "fetched_at": "2026-12-14T11:18:12.797833+00:00"
-    },
-    {
-      "id": "bd7cbad855b257c787dfa66b391788af60d893995cf3e875ecdd102219c681b4",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "v0.103.3062: fix(settings-ui): reject empty normalized search queries (#50531)",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3062",
-      "summary": "Summary of the Pull Request Prevent Settings search from passing queries that normalize to empty or whitespace-only text into fuzzy matching, and make the shared matcher return its existing no-match result for whitespace-only queries. PR Checklist Communication: Scoped to the requested atomic Settings search-safety audit follow-up; submitted as a draft. Tests: Added focused regression coverage; all 46 selected tests pass. Localization: No new user-facing strings; normalization and existing local",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-11-03T05:25:39Z",
-      "fetched_at": "2026-12-14T11:18:12.797786+00:00"
-    },
-    {
-      "id": "7ce6a8a649bb77bbd1a5be1cc74fd236b97d211ad68f6d364f8fc7170b635c5c",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Release v0.102.3101.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3101",
-      "summary": "This hotfix release improves File Explorer thumbnail generation, fixes Mouse Without Borders pairing failures, and restores optional diagnostic event reporting. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.102.3101.0-x64.exe 4B4C49A31E8B7E6A36647CCD3033ACB0AD56C306595A9409E59865C3C27D1CF2 Per user - ARM64 PowerToysUserSetup-0.102.3101.0-arm64.exe E80D5E784173101BBB4BD95EDE66C",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-01T10:24:33Z",
-      "fetched_at": "2026-12-14T11:18:12.797748+00:00"
-    },
-    {
-      "id": "d6f4c4edcf7bb61d9dfea9f5b9d01777d12cb00837ca418842100216cfbb4621",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.103.3099.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3099",
-      "summary": "Dev preview v0.103.3099.0 This development preview includes Command Palette, File Explorer, Keyboard Manager and Settings improvements, together with startup, packaging and test updates since v0.103.3062 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3099.0-x64.exe 4F9935320F058E9412FA4D0FFCE43CCEB73BA56E1F938E987B9947FBAF1F90C3 Per user - ARM64 PowerToysUserSetup-0.103.3099.0-arm64.exe A8E1E29898D65FD1AD95C46C82861579939E88B9B68E98AFC50A37D666E3F03F Machi",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-11-09T04:21:42Z",
-      "fetched_at": "2026-12-14T11:18:12.797713+00:00"
-    },
-    {
-      "id": "82e1a8d156589af8b28417b2e93d65bab28f62f93b55a171ee211262e062981d",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.103.3131.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3131",
-      "summary": "Dev preview v0.103.3131.0 This development preview adds JPEG file pasting and richer Adaptive Cards, with fixes for FancyZones, File Locksmith, Keyboard Manager and ZoomIt since v0.103.3099 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3131.0-x64.exe 4AC2B54997BA57823A3FD720DCEC01C269F8C06DB2DFFC3EBE1D95EF3830C25B Per user - ARM64 PowerToysUserSetup-0.103.3131.0-arm64.exe 75E8A64CF895F440F60E0F2A4CC6BA9E6071E997A12D7613159B1575181C1B64 Machine wide - x64 ",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-11-10T15:59:48Z",
-      "fetched_at": "2026-12-14T11:18:12.797648+00:00"
-    },
-    {
-      "id": "f2a58a6ab7c3a8bc00a23a08f8ef3ea13fda9410b17cc2ed43b6c793d357a50d",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.103.3151.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3151",
-      "summary": "Dev preview v0.103.3151.0 This development preview adds an Awake lock-screen option, redesigns Command Palette's CPU card, and fixes shortcut conflict detection and Mouse Without Borders IP mappings, alongside build and test updates since v0.103.3131 . Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.103.3151.0-x64.exe CB663FA04B2AAACEDE19CB35013545417A372A16D96A720C8352B411358692AB Per user - ARM64 PowerToysUserSetup-0.103.3151.0-arm64.exe 0A80468C6DC7955ADD69BB4",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-11-13T06:48:43Z",
-      "fetched_at": "2026-12-14T11:18:12.797616+00:00"
-    },
-    {
-      "id": "bc41d5aab2bf15609f848ed3fa22284a348ae9a3d3ebf8facd5c89582c471d27",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Release v0.102.3290.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.102.3290",
-      "summary": "This patch improves upgrade reliability, fixes Mouse Without Borders IP mapping and clipboard file handling, and makes generated diagnostic reports safer to share. See the v0.102.2933.0 release notes for the full list of changes in PowerToys v0.102. Installer Hashes Description Filename SHA256 Per user - x64 PowerToysUserSetup-0.102.3290.0-x64.exe 5B65A6711D21B3AD6B44D84FE7944E1B9CD605D95F4C1533049465D31431884F Per user - ARM64 PowerToysUserSetup-0.102.3290.0-arm64.exe BA50050D5B34BA86E5902DEBB7",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-01T10:23:43Z",
-      "fetched_at": "2026-12-14T11:18:12.797580+00:00"
-    },
-    {
-      "id": "1744c5472f35edac33f6c5d5686d677f9888d3f97083b7d9253429a53f092f09",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.103.3431.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3431",
-      "summary": "Dev preview v0.103.3431.0 Compared with stable v0.102.3290 , this development preview includes the main-branch improvements below. This is a stable-to-development branch comparison, not just the changes since the last development preview. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3431.0-x64.exe BE0466D1F6947CB38049A314CF32F3AE0F347C5474234E3E926A45744CEE68BB Per user - ARM64 PowerToysUserSetup-0.103.3431.0-arm64.exe F6C164413A1F572D9F108F366B8BF395",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "2026-12-11T07:30:05Z",
-      "fetched_at": "2026-12-14T11:18:12.797531+00:00"
-    },
-    {
-      "id": "b1c51780bf461c3e4599ea5f73de9b7ba4a4c962e99e77293ebdee26b565e08c",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.1.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.1.0",
-      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.1.0 What's new PNG Tools: Compress PNG : Reduce the file size of PNG images without losing quality. Convert JPG to PNG : Easily convert JPG images to PNG format. Create Transparent PNG : Make parts of an image transparent. Change Colors in PNG : Replace specific colors in a PNG image. Text Tools: Text Splitter : Split text into multiple lines or segments. Text Joiner : Combine multiple lines of text into one. String to Morse : Convert ",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2025-02-27T18:42:52Z",
-      "fetched_at": "2026-12-14T11:18:12.796912+00:00"
-    },
-    {
-      "id": "9945c325b74d738def94bf18f57c088e8c2fb710102bebeb7e162bff42b80605",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.2.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.2.0",
-      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.2.0 What's New ? 🖼️ PNG Tools Change PNG Opacity Crop Remove Background from PNG with AI 📄 PDF Tools Split PDF Rotate PDF ✍️ Text Tools Remove duplicate lines Text Replacer Repeat text Truncate text Reverse Randomize case Uppercase Extract substring Create palindrome Palindrome Quote Rotate Rot13 🎥 Video Tools Trim Video 📂 JSON Tools Validate JSON Minify JSON Stringify JSON Convert JSON to XML 📋 List Tools Wrap Truncate Duplicate 📊 CSV",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "tool"
-      ],
-      "published_at": "2025-03-28T12:50:46Z",
-      "fetched_at": "2026-12-14T11:18:12.796875+00:00"
-    },
-    {
-      "id": "d06e487c510e363da8e0926465f8b4ef1590b0d1252553bccabc5189ccb3d7b2",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.3.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.3.0",
-      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.3.0 What's New ? UI improvements Dark theme Button to go back from tool categories Improve responsiveness Image Tools (Moved from PNG tools - made it general) Resize Image Compress Image Remove Background from Image Crop Image Change Image Opacity Change Colors in Image Create Transparent PNG Image to Text (OCR) PDF Tools Compress PDF Protect PDF CSV Tools Convert CSV Rows to Columns Convert CSV to TSV Swap CSV Columns CSV to YAML Chan",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2025-04-24T01:26:59Z",
-      "fetched_at": "2026-12-14T11:18:12.796843+00:00"
-    },
-    {
-      "id": "07b0d3afb398ce757211d50e31eba5416f47b6dda5432ce2866465eba97fd6de",
-      "source": "OmniTools Releases",
-      "category": "开源更新",
-      "title": "v0.4.0",
-      "url": "https://github.com/iib0011/omni-tools/releases/tag/v0.4.0",
-      "summary": "Docker images iib0011/omni-tools:latest iib0011/omni-tools:0.4.0 What's New? 📄 PDF Tools Merge PDF PDF to EPUB 📹 Video Tools Flip Video Crop Video Change Video Speed 📊 CSV Tools Convert CSV to YAML Change CSV Separator Find Incomplete CSV Records Transpose CSV Insert CSV Columns 🔠 String & Text Tools Base64 Encode / Decode Text Statistics 🔄 JSON / Data Conversion Tools Convert TSV to JSON 🔢 Number & Calculation Tools Slackline Tension Calculator 🧰 Other Utilities QR Code Generator",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2025-06-05T22:39:22Z",
-      "fetched_at": "2026-12-14T11:18:12.796806+00:00"
     }
   ]
 }
