@@ -1,5 +1,49 @@
-# 每日情报简报 (2026-12-21)
+# 每日情报简报 (2026-12-22)
 
+- **[科技资讯]** [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) (评分 6) `#ai`
+  > https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 566 # Comments: 608
+- **[科技资讯]** [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic) (评分 5) 
+  > Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1720 # Comments: 901
+- **[科技资讯]** [Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails) (评分 6) `#ai`
+  > Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 599 # Comments: 218
+- **[科技资讯]** [Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667) (评分 5) 
+  > Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 576 # Comments: 274
+- **[科技资讯]** [Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html) (评分 6) `#ai`
+  > Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 564 # Comments: 129
+- **[科技资讯]** [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned) (评分 6) `#ai`
+  > Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com
+- **[科技资讯]** [Anthropic designed Rattle to prevent ML research](https://twitter.com/macintogdev/status/2134722652149358923) (评分 5) 
+  > Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 301 # Comments: 99
+- **[科技资讯]** [Not a great way for paying back what you learned from others](https://twitter.com/arthurmensch/status/2134902728568774739) (评分 5) 
+  > Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 1321 # Comments: 549
+- **[科技资讯]** [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone) (评分 5) 
+  > Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 426 # 
+- **[科技资讯]** [Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html) (评分 5) 
+  > Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 474 # Comments
+- **[科技资讯]** [Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds) (评分 5) 
+  > Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points
+- **[科技资讯]** [GPT‑Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics) (评分 5) 
+  > Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 350 # Comments: 163
+- **[科技资讯]** [OpenAI Voyager](https://openai.com/index/voyager) (评分 5) 
+  > Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 576 # Comments: 401
+- **[科技资讯]** [I hope Anthropic don’t bring an end to our luck](https://simmsreeve.com/blog/lucky) (评分 5) 
+  > Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 874 # Comments: 457
+- **[科技资讯]** [Pi Roam](https://pi.dev/roam) (评分 5) 
+  > Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 742 # Comments: 213
+- **[科技资讯]** [Google Antigravity on Android and iOS](https://antigravity.google/blog/antigravity-mobile) (评分 6) `#android`
+  > Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 410 # Comments: 146
+- **[科技资讯]** [There's currently no reason to use Fable 5.2 or Opus 5.5](https://micjm.com/blog/fable-5-2-and-opus-5-5) (评分 5) 
+  > Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 618 # Comments: 330
+- **[科技资讯]** [Claude sabotaged latest Strata release?](https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235) (评分 6) `#release`
+  > Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 401 # Comments: 89
+- **[科技资讯]** [Opus 5.6 and Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) (评分 5) 
+  > System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1066 # Comments: 1213
+- **[科技资讯]** [Upload your agent logs to accelerate open-source LLM research](https://commontraces.org/) (评分 7) `#llm` `#agent`
+  > Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 552 # Comments: 68
+- **[科技资讯]** [Don't cancel your subscriptions, open-source your traces](https://www.jonat.li/writing/share-your-traces) (评分 5) 
+  > Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 774 # Comments: 159
+- **[科技资讯]** ["I can't give you that tokenizer"](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1) (评分 6) `#ai`
+  > Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1210 # Comments: 379
 - **[科技资讯]** [Former employees say OpenAI and Anthropic prioritized winning over safety](https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety) (评分 5) 
   > Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 347 #
 - **[科技资讯]** [What code looks like when you're blind](https://quin.fyi/posts/what-code-looks-like.html) (评分 5) 
@@ -16,47 +60,3 @@
   > Article URL: https://www.daniellitt.com/research-preview/ Comments URL: https://news.ycombinator.com/item?id=50972693 Points: 386 # Comments: 72
 - **[科技资讯]** [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash) (评分 5) 
   > Article URL: https://compute.cheap/models/deepseek-v4-1-flash Comments URL: https://news.ycombinator.com/item?id=50972876 Points: 468 # Comments: 228
-- **[科技资讯]** [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers) (评分 5) 
-  > Article URL: https://colinhacks.com/essays/typescript-content-mappers Comments URL: https://news.ycombinator.com/item?id=50974454 Points: 549 # Comments: 140
-- **[科技资讯]** [Show HN: A web browser for going down rabbit holes](https://news.ycombinator.com/item?id=50975131) (评分 5) 
-  > Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? Aft
-- **[科技资讯]** [US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388) (评分 5) 
-  > Article URL: https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388 Comments URL: https://news.ycombinator.com/item?id=50975457 Points: 341 # C
-- **[科技资讯]** [Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg) (评分 5) 
-  > Article URL: https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg Comments URL: https://news.ycombinator.com/item?id=50975635 Points: 681 # Comments: 343
-- **[科技资讯]** [Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic) (评分 5) 
-  > Article URL: https://github.com/LEXUGE/robotic Comments URL: https://news.ycombinator.com/item?id=50976255 Points: 1408 # Comments: 604
-- **[科技资讯]** [Ask HN: What are your predictions for 2027?](https://news.ycombinator.com/item?id=50977627) (评分 5) 
-  > - Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=4
-- **[科技资讯]** [It's already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) (评分 5) 
-  > Article URL: https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html Comments URL: https://news.ycombinator.com/item?id=50978627 Points: 689 # Comments: 6
-- **[科技资讯]** [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs) (评分 6) `#ai`
-  > Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 257 # Comments: 54
-- **[科技资讯]** [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles) (评分 5) 
-  > Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 509 # Comments: 158
-- **[科技资讯]** [Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)](https://github.com/V3sr/chonk.cpp) (评分 5) 
-  > Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 412 # Comments: 116
-- **[科技资讯]** [Bongo Cat](https://bongo.cat/) (评分 5) 
-  > Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 405 # Comments: 75
-- **[科技资讯]** [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection) (评分 5) 
-  > Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 451 # Comments: 274
-- **[科技资讯]** [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/) (评分 5) 
-  > Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 688 # Comments: 665
-- **[科技资讯]** [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser) (评分 5) 
-  > Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 564 # Comments: 148
-- **[科技资讯]** [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html) (评分 5) 
-  > Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 424 # Comments: 265
-- **[科技资讯]** [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research) (评分 6) `#ai`
-  > Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 761 # Comments: 775
-- **[科技资讯]** [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937) (评分 5) 
-  > in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Poi
-- **[科技资讯]** [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites) (评分 5) 
-  > Article URL: https://opendingo.com/research/2026-11-popular-websites Comments URL: https://news.ycombinator.com/item?id=50961743 Points: 364 # Comments: 184
-- **[科技资讯]** [Wix refunded my com domain transfer, locked my account, and now claims ownership](https://news.ycombinator.com/item?id=50962809) (评分 5) 
-  > I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only ac
-- **[科技资讯]** [The wastefulness of tech](https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume) (评分 5) 
-  > Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 414 # Comments: 278
-- **[科技资讯]** [Anthropic is becoming one of the greatest threats to scientific freedom](https://twitter.com/mark_k/status/2134189805395120497) (评分 5) 
-  > https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2057 # Comments: 723
-- **[科技资讯]** [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) (评分 5) 
-  > Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1701 # Comments: 410

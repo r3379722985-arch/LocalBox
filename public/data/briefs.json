@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-21T02:54:04.396830+00:00",
+  "updated_at": "2026-12-22T04:38:19.393581+00:00",
   "total": 150,
-  "db_total": 170,
+  "db_total": 192,
   "sources": [
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 22
+    },
     {
       "name": "OmniTools Releases",
       "type": "rss",
@@ -26,17 +34,312 @@
       "message": "未变更跳过",
       "fetched": 0,
       "added": 0
-    },
-    {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 17
     }
   ],
   "items": [
+    {
+      "id": "aad0480f03307824b6f4ed6bcf5ba7347b93ccffeb0383ec8d3432f265e06bbe",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+      "summary": "https://www.reuters.com/business/openai-halts-ai-experiment-... Comments URL: https://news.ycombinator.com/item?id=50982847 Points: 566 # Comments: 608",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Sun, 20 Dec 2026 23:00:07 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389411+00:00"
+    },
+    {
+      "id": "2b167a3b8cac04a7827ad55a187969aa75dc0e91cf6d97afac4d6c7277dd15ca",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 1720 # Comments: 901",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389388+00:00"
+    },
+    {
+      "id": "79d306b5c915147a468e0f9018d66a4fb30bc9d89880050fbfdb335360a00dcc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 599 # Comments: 218",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 21 Dec 2026 00:41:17 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389368+00:00"
+    },
+    {
+      "id": "c4a09bbe00e8fdeefeb1eb6040edcc9d3238445f87202039f6a12d3e54ec5408",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 576 # Comments: 274",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 00:50:08 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389344+00:00"
+    },
+    {
+      "id": "cc6ba3c13bfe226c647779b7dc41d59cd82821554479e3f91fb8a2a5742e8cd7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 564 # Comments: 129",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389317+00:00"
+    },
+    {
+      "id": "afb2377f7f434d43d4fcadbde2ac11fa035efbf3134b8a406d45a5598772d974",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "summary": "Article URL: https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned Comments URL: https://news.ycombinator.com/item?id=50984235 Points: 320 # Comments: 221",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 21 Dec 2026 01:58:31 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389289+00:00"
+    },
+    {
+      "id": "064df1c6b74dc3cca22967b738f665279175de9be7a773a8ff0958c91f8680b1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic designed Rattle to prevent ML research",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "summary": "Article URL: https://twitter.com/macintogdev/status/2134722652149358923 Comments URL: https://news.ycombinator.com/item?id=50984921 Points: 301 # Comments: 99",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 03:09:08 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389260+00:00"
+    },
+    {
+      "id": "965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Not a great way for paying back what you learned from others",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 1321 # Comments: 549",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 09:32:34 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389237+00:00"
+    },
+    {
+      "id": "2e19c605765a985d4f6c99e0e5dbdd95ecf53ad71e637c43494e1abba6c9c9a1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
+      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 426 # Comments: 136",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 09:47:28 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389213+00:00"
+    },
+    {
+      "id": "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Meta Spies on Muse Conversations",
+      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 474 # Comments: 170",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 12:23:01 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389189+00:00"
+    },
+    {
+      "id": "0b17cf713c246d1fe60c5b7a83a180d49371dd48088f8339b94ede3462bba854",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 340 # Comments: 132",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 12:54:46 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389164+00:00"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 350 # Comments: 163",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 13:56:21 +0000",
+      "fetched_at": "2026-12-22T04:38:19.389133+00:00"
+    },
+    {
+      "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 576 # Comments: 401",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 13:58:01 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388750+00:00"
+    },
+    {
+      "id": "5242d934cb07b302ab8ed34bce2c55481365fb086621a0b4e19cf92bcbef0234",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 874 # Comments: 457",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 14:47:45 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388724+00:00"
+    },
+    {
+      "id": "5cc96a65f76fa24294d003f5053604651108ba9d1ba1953393aa4ac6b7482432",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Pi Roam",
+      "url": "https://pi.dev/roam",
+      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 742 # Comments: 213",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 17:05:56 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388291+00:00"
+    },
+    {
+      "id": "f682d34f781e478ae1526f9a72c635a014b4fce43ae9b80be2a1815ec3b6d9d6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile",
+      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 410 # Comments: 146",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "android"
+      ],
+      "published_at": "Mon, 21 Dec 2026 17:48:14 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388267+00:00"
+    },
+    {
+      "id": "88321d897170b82fc39cbab3d6bb690e8d08fcf90af3a6190a85d245b4f8dc5a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5",
+      "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 618 # Comments: 330",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 18:04:34 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388242+00:00"
+    },
+    {
+      "id": "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude sabotaged latest Strata release?",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 401 # Comments: 89",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Mon, 21 Dec 2026 18:40:23 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388214+00:00"
+    },
+    {
+      "id": "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1066 # Comments: 1213",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 19:36:02 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388181+00:00"
+    },
+    {
+      "id": "bd43c2a54a5ff8992b1bb56e1e1008ec5da9702ad64a1411719613fc4e473f5e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 552 # Comments: 68",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "llm",
+        "agent"
+      ],
+      "published_at": "Mon, 21 Dec 2026 19:52:37 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388152+00:00"
+    },
+    {
+      "id": "09678c69dbdbe07ce98e8e56d14d9672820b042244c5b6b87d6adb4478687ce9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Don't cancel your subscriptions, open-source your traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "summary": "Article URL: https://www.jonat.li/writing/share-your-traces Comments URL: https://news.ycombinator.com/item?id=50997088 Points: 774 # Comments: 159",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Mon, 21 Dec 2026 20:45:25 +0000",
+      "fetched_at": "2026-12-22T04:38:19.388113+00:00"
+    },
+    {
+      "id": "2d83cc92713d29fbca219ec1e970b4872a7f01b1c230e36c6e30ae4838d35cb8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1210 # Comments: 379",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Mon, 21 Dec 2026 23:34:20 +0000",
+      "fetched_at": "2026-12-22T04:38:19.387956+00:00"
+    },
     {
       "id": "a99c6c9ba564fe3753f9eacf358a98a8bf19f81fa96697d6da4bd8bae2394a66",
       "source": "Hacker News Best",
@@ -1772,317 +2075,6 @@
       "tags": [],
       "published_at": "Sun, 13 Dec 2026 10:33:27 +0000",
       "fetched_at": "2026-12-14T11:18:12.801027+00:00"
-    },
-    {
-      "id": "bedf90e080a84620844ef299a664f3776837211e109cd710e7489c4d77c8ee4f",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 301 # Comments: 133",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 11:30:43 +0000",
-      "fetched_at": "2026-12-14T11:18:12.801001+00:00"
-    },
-    {
-      "id": "87f27b502b2fe87c497affac27ef6bc34fb314846798f6c2343f71977f448abf",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Apple's password reset was offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 382 # Comments: 223",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 12:37:27 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800970+00:00"
-    },
-    {
-      "id": "8e79fa555efa7d4120c3ab13117a3deaf8ada8b27770fcf50e8a60870db9f7fc",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-      "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase",
-      "summary": "Article URL: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ Comments URL: https://news.ycombinator.com/item?id=50875995 Points: 486 # Comments: 693",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 13:10:05 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800942+00:00"
-    },
-    {
-      "id": "633b02f51097aa6f6868a172380854788e9fdbe8ff9751ea281f1f9585bb024c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Best podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "summary": "For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint Comments URL: https://news.ycombinator.com/item?id=50876124 Points: 355 # Comments: 413",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 13:22:22 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800912+00:00"
-    },
-    {
-      "id": "88e6bdc6f2d37ae65adaaf6c00b4cee24116267bccaaa3b0fcf0f745959dec75",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot",
-      "summary": "Article URL: https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/ Comments URL: https://news.ycombinator.com/item?id=50876644 Points: 368 # Comments: 150",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 14:14:38 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800876+00:00"
-    },
-    {
-      "id": "43b88fb1576c07378d5084ab9c63814f36d7576b68fb186950c8fee83a045afd",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "summary": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 301 # Comments: 42",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 14:26:20 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800062+00:00"
-    },
-    {
-      "id": "05f6c4f3319af3469c5b574e2ebf6e9255bbb7e56f48518b0842ad1208b42a93",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "First steps on a new server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server",
-      "summary": "Article URL: https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/ Comments URL: https://news.ycombinator.com/item?id=50876802 Points: 541 # Comments: 252",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 14:28:14 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800036+00:00"
-    },
-    {
-      "id": "4f352acfe5e20c04b7f8e330268ffb8d023c8240c097022027fe8ef19d88da06",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Google Fi adds Verizon as a second 5G network",
-      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network",
-      "summary": "https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n... https://arstechnica.com/google/2026/11/google-fi-adds-suppor... Comments URL: https://news.ycombinator.com/item?id=50879762 Points: 244 # Comments: 176",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 18:56:23 +0000",
-      "fetched_at": "2026-12-14T11:18:12.800011+00:00"
-    },
-    {
-      "id": "85dbfcb0f4a8a0032b120f6420fff32db402294cac978a326527657269d21d8e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "summary": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 412 # Comments: 262",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "published_at": "Sun, 13 Dec 2026 19:06:06 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799980+00:00"
-    },
-    {
-      "id": "79bfbf879b5fd5b94bf65042eacaba0d92d9f238d39fff90be4bb1f5a28f8cd5",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "url": "https://gravitylinux.org/blog/m4-release",
-      "summary": "Article URL: https://gravitylinux.org/blog/m4-release/ Comments URL: https://news.ycombinator.com/item?id=50880229 Points: 567 # Comments: 256",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "Sun, 13 Dec 2026 19:39:58 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799952+00:00"
-    },
-    {
-      "id": "8b5128877485ede4638ddf8b67b01eb54f613b4654642b17b0ecc830582310e8",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Global Azure Outage",
-      "url": "https://azure.status.microsoft/en-us/status",
-      "summary": "Article URL: https://azure.status.microsoft/en-us/status Comments URL: https://news.ycombinator.com/item?id=50880412 Points: 252 # Comments: 59",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 19:57:19 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799922+00:00"
-    },
-    {
-      "id": "840ed98cd859396281aacf3573d2983d5f9e1bf667b6f3cf5172e5ba0150d368",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: What are you working on? (December 2026)",
-      "url": "https://news.ycombinator.com/item?id=50880426",
-      "summary": "What are you working on? What have you been curious about lately? Comments URL: https://news.ycombinator.com/item?id=50880426 Points: 291 # Comments: 955",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 19:58:37 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799896+00:00"
-    },
-    {
-      "id": "e41c93718b9f593cd281a77928387cbddc7aa44f8b7061e62921d5464c78228f",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical",
-      "summary": "Article URL: https://vurt.org/articles/leaving-canonical/ Comments URL: https://news.ycombinator.com/item?id=50882876 Points: 441 # Comments: 111",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Sun, 13 Dec 2026 23:31:19 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799863+00:00"
-    },
-    {
-      "id": "ef5dddef6885005aeced8e23682f44adcb5a67dec95f3d8f948880a7c588130c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
-      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-      "summary": "Article URL: https://nvd.nist.gov/vuln/detail/cve-2026-146431 Comments URL: https://news.ycombinator.com/item?id=50883369 Points: 299 # Comments: 101",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 00:31:21 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799068+00:00"
-    },
-    {
-      "id": "26262658936a56a9b84007ee682a8ac2b1ccd7b03e8f6ca2d070a8691b0af26a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content",
-      "summary": "Article URL: https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/ Comments URL: https://news.ycombinator.com/item?id=50883914 Points: 511 # Comments: 619",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Mon, 14 Dec 2026 01:37:28 +0000",
-      "fetched_at": "2026-12-14T11:18:12.799024+00:00"
-    },
-    {
-      "id": "40a5daf4766e4810a68d288b18677d65fa60a278c6fc959e2dfdc12c05133068",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.0.2 bug fixes and dependency updates",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.0.2",
-      "summary": "This release contains bug fixes and various other improvements Enhancements: add support for selective page cropping better tool recommendation based on user usage add visual feedback during page reordering Bugs fixed: translations missing Certain languages not loading correctly Processor not correctly loading in certain versions of the app latest-fat having file upload issues Default mode as viewer/reader not correctly working What's Changed Bug Fixes fix: resolve i18n template placeholders in ",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-10-01T19:19:35Z",
-      "fetched_at": "2026-12-14T11:18:12.798707+00:00"
-    },
-    {
-      "id": "1fccc58553dfed036d90d648b2fc515e220a23de39b2fdcd966c3e09c87f7e00",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.1.0 Stirling Sign, signature improvements, Stirling Office Convert (beta) and text editor upgrades",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.1.0",
-      "summary": "Some big changes in this release yet again! Group signing (Called Stirling Sign) is moving out of alpha and is now being enabled by default for new users, with it, you can share, track, and sign PDFs across your org. It also comes with a brand new sign UI, drastically improving the user experience of signing. Please let us know if you have any issues with it! We are also shipping a new embedded conversion tool called \"Stirling Office Convert\" which we are trialing, It aims to give better convers",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-10-05T23:15:18Z",
-      "fetched_at": "2026-12-14T11:18:12.798656+00:00"
-    },
-    {
-      "id": "cbf77d057800528a530fd88c4bcdc4d4fe9c7cd8d5a835c6bd41233d199cf119",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.2.0 New Multi-tool, better passworded PDFs and lots of improvements",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.0",
-      "summary": "Another good release! The old multi-tool has been replaced by a completely redesigned Page Editor. It now resupports images, renaming files, and a bunch of QOL UI changes making it much easier to rearrange and manage your documents. Please let us know what you think and if you have any issues with it! Some big changes in how we handle password-protected PDF, They can now be opened for viewing and used with common tools without having to remove the password first, and your existing PDF permission",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-10-15T21:26:38Z",
-      "fetched_at": "2026-12-14T11:18:12.798618+00:00"
-    },
-    {
-      "id": "2237771f6eb16a073e4ae20b6fe5fb352f93b87483ede55ea94e9e252c52db05",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.2.1 Viewer improvements and bug fixes",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.1",
-      "summary": "Smaller release with some nice viewer and editor improvements and bug fixes for annotation and compression Key features are: Arrow key support for viewer Dual page view to support cover pages Read aloud now starts at the selected text You can now duplicate pages in page editor (multi tool) Memory optimisations Label damaged PDFs and offer Repair Export PDF comments as CSV Bug fixes Fixed cases were compression was not correctly compressing Fixed various annotation issues introduced in 3.2.0 Fixe",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-10-22T07:29:46Z",
-      "fetched_at": "2026-12-14T11:18:12.798583+00:00"
-    },
-    {
-      "id": "9c4b87434d4397c68c625a90ff08f8648aedcbf5eb27c22d6c2143a04cd4e7ad",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.2.2 new annotations and other minor changes and improvements",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.2.2",
-      "summary": "Another small release with some bug fixes Fix for some viewer rendering issues New auto fit to width button for viewer New annotation shape options like arrow and polyline QR code stamp types What's Changed Bug Fixes fix(i18n): expand Turkish translations by @alkank in #8123 fix(viewer): render non-embedded fonts with matching widths by @reecebrowne in #8629 Enhancements feat(viewer): Fit to width and fit to page buttons in the viewer by @EthanHealy01 in #8485 Fix race condition in storybook by ",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-10-24T09:55:03Z",
-      "fetched_at": "2026-12-14T11:18:12.798551+00:00"
-    },
-    {
-      "id": "49a2bf4b9fa169c6222ae4c504b62ac05a6bd1ff2a43c4085721aac5012a9fd3",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.3.0 Conversion upgrades, bug fixes and several minor improvements",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.3.0",
-      "summary": "Stirling Office Convert (still beta) has been upgraded. You can also now pick it as the converter in lots of other tools such as Email, HTML, Markdown and ebooks to PDF plus PDF to HTML/Markdown/XML/EPUB/AZW3, and PDF/A. Please compare it with the existing converter and let us know! Our roadmap is to turn Office Convert on by default next week, and then, if no changes are required, fully remove LibreOffice and other dependencies the week after. So now is the best time to try it and report (And s",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "2026-11-05T08:55:56Z",
-      "fetched_at": "2026-12-14T11:18:12.798516+00:00"
-    },
-    {
-      "id": "f756ca9470614137c35397b352eaccbf3a4f4a0671b8006fbcf9e5928f26ab73",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.4.0 Big text editor changes, OneDrive, SCIM and Accessibility checker",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.4.0",
-      "summary": "A big release! Lots of changes in this release around the PDF Text Editor, such as it now works directly inside the viewer by clicking the edit text button in the top bar. Other changes for it include: It can use fonts from the server including any custom provided fonts that are placed in customFiles/static/fonts/. It does a much better job of matching scanned (OCRed) documents to their fonts Brand new font picker for those OCR scenarios General text editor fixes for typed text and lag issues Em",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-11-19T02:14:37Z",
-      "fetched_at": "2026-12-14T11:18:12.798480+00:00"
     }
   ]
 }
