@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T03:50:43.828992+00:00",
+  "updated_at": "2026-12-24T03:54:07.205995+00:00",
   "total": 150,
-  "db_total": 211,
+  "db_total": 228,
   "sources": [
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 16
+    },
     {
       "name": "OmniTools Releases",
       "type": "rss",
@@ -26,17 +34,251 @@
       "message": "",
       "fetched": 10,
       "added": 1
-    },
-    {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 18
     }
   ],
   "items": [
+    {
+      "id": "fe4d8f6f580c812c4b107a9cbbaf566262adefa3e6253cb1fa6ee93beff5ae6c",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.104.3561.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3561",
+      "summary": "This is the first Dev preview of PowerToys v0.104, built from main ( 9c158304dc9e ) and comparing against the published PowerToys v0.103.3551 release. Dev previews are early builds for testing and feedback and may contain rough edges or behavior changes before stable release. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3561.0-x64.exe FEB36BFDAB0C8B6D443557AC7E5BF8425940746756DDAABDCAC9341BB86E6964 Per user - ARM64 PowerToysUserSetup-0.104.3561.0-arm6",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-23T13:39:38Z",
+      "fetched_at": "2026-12-24T03:54:07.202076+00:00"
+    },
+    {
+      "id": "a247a6467907a018abf166aaef0d0e3229ff75c764edaf99baa6e43c82209815",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Best book you read in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51008021",
+      "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 470 # Comments: 660",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 22 Dec 2026 15:24:53 +0000",
+      "fetched_at": "2026-12-24T03:54:07.200049+00:00"
+    },
+    {
+      "id": "c05100c725de54f9b1826a2f7d4820c88113b28c9deaceea4b9e53c6c7e56ade",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Google got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 480 # Comments: 253",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 22 Dec 2026 19:47:35 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199956+00:00"
+    },
+    {
+      "id": "7de1d1a9e2b79462279c2ac3125b9407e8746197921230f00c3ad9ae8dcbf6f8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Verified ZDR",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
+      "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 521 # Comments: 225",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 22 Dec 2026 20:33:31 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199903+00:00"
+    },
+    {
+      "id": "f18b22b215bb0ed7d4f45f06ad1b2b543953cb65861cd5e5c2b069dd1a7ebbed",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The Blood programming language",
+      "url": "https://github.com/anomalyco/blood",
+      "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 601 # Comments: 311",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 22 Dec 2026 20:37:35 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199829+00:00"
+    },
+    {
+      "id": "3ee7f1651226c2d70f6345a4877777f72182b4aade1e2931b6837bc57a947ba6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing",
+      "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 403 # Comments: 127",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 22 Dec 2026 22:02:33 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199770+00:00"
+    },
+    {
+      "id": "4a827bcadd8a6edf0138e8daa9c3928e6ce049d5a568097a2102860bf3643211",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "llm"
+      ],
+      "published_at": "Wed, 23 Dec 2026 00:28:03 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199723+00:00"
+    },
+    {
+      "id": "a65328679000da74be7b2508cd3106ad3fb63eb0f9f256139314a1541ccffa6a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Clint Eastwood has died",
+      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 901 # Comments: 213",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 01:42:43 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199673+00:00"
+    },
+    {
+      "id": "2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 352 # Comments: 50",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Wed, 23 Dec 2026 04:44:21 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199625+00:00"
+    },
+    {
+      "id": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 489 # Comments: 169",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 23 Dec 2026 06:27:34 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199567+00:00"
+    },
+    {
+      "id": "bf0b0fed3c4178ccbc4939c7438f0866c901b8d07d217d52fdbdc40539fc8502",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Claude is stopping my everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frus",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Wed, 23 Dec 2026 08:07:08 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199515+00:00"
+    },
+    {
+      "id": "0d031580265256b359c716a0a6e5a4ed0a542719a8ed3eeb5da8c7a4010a0d83",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your message",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 23 Dec 2026 08:57:45 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199447+00:00"
+    },
+    {
+      "id": "5c3b445c3c5f2c1227a407b086806b8f87a02aaf07819d2c40fdafa04f1c16e6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 550 # Comments: 163",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 13:18:34 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199394+00:00"
+    },
+    {
+      "id": "1b674748035c255fce6a2c027731449dd021564a4b40be336bfb8cc6472717fb",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 570 # Comments: 185",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 13:19:20 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199338+00:00"
+    },
+    {
+      "id": "58a942ae125d02b85d6176ab8fb25ccb062183946b282bf593b5b0ff68448d77",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Shellvetica",
+      "url": "https://eieio.games/shellvetica",
+      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 975 # Comments: 135",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 17:13:48 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199274+00:00"
+    },
+    {
+      "id": "7c874882b5df32f6147ea22e276ab5c69bf6aabd806f62b8c7e60bb7a8c0c7c7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 369 # Comments: 176",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 23 Dec 2026 17:46:50 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199205+00:00"
+    },
+    {
+      "id": "177aeaf039abe794f0eebca42e16aa744ba08d4e516d35ee5744afbb2d6612eb",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which ",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 19:26:21 +0000",
+      "fetched_at": "2026-12-24T03:54:07.199016+00:00"
+    },
     {
       "id": "4c1c715b4d630bf66b26edf78a75da7db1347cee6e628b67299f0d5cb8a4f234",
       "source": "Hacker News Best",
@@ -1850,237 +2092,6 @@
       "tags": [],
       "published_at": "Tue, 15 Dec 2026 20:48:44 +0000",
       "fetched_at": "2026-12-16T10:27:38.637181+00:00"
-    },
-    {
-      "id": "c876e3b0ceac1fe4b518e30c1426f4d4266c84d3291405edbb256d986edafb0c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Gemini Decision 2",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-      "summary": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 428 # Comments: 122",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 15 Dec 2026 22:07:20 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637147+00:00"
-    },
-    {
-      "id": "1331141b491dc77296cd713446c88877ae2fa232f6ebd03dadb8ba7fd29f8192",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "summary": "Article URL: https://www.youtube.com/watch?v=1Lka-hNXP74 Comments URL: https://news.ycombinator.com/item?id=50912948 Points: 686 # Comments: 170",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 00:26:59 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637115+00:00"
-    },
-    {
-      "id": "fec49a11119163b33d13769dded6d56dc068d237641ee16dc95e97c3cba4bc26",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models",
-      "summary": "https://web.archive.org/web/20261216004833/https://openintel... Comments URL: https://news.ycombinator.com/item?id=50913048 Points: 806 # Comments: 274",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 00:36:57 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637072+00:00"
-    },
-    {
-      "id": "1339d007df05eab4dbf223177cd40760b88dd3f1c6802918dea9c08932504b98",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I figured out how to handle cell phones in my classroom",
-      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
-      "summary": "Article URL: https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved Comments URL: https://news.ycombinator.com/item?id=50915069 Points: 342 # Comments: 250",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 04:54:00 +0000",
-      "fetched_at": "2026-12-16T10:27:38.636935+00:00"
-    },
-    {
-      "id": "a04bb1549bd0620d30244e68a442cf3401f7154e291464b56d2ea7d4e4eea1ae",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Release preview v0.103.3481.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3481",
-      "summary": "Compared with Dev preview v0.103.3431.0 , this release preview is built from stable and includes the targeted 0.103 fixes below. Because this build transitions from main to stable , seven main -only changes from the previous development preview are not included and are listed under Differences from the previous preview . Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3481.0-x64.exe A6DCAE98DAC325DC3F6FF15A6A88182546EA5B04D137E0E3B7A5D3B30C39550C Per use",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-14T12:50:20Z",
-      "fetched_at": "2026-12-15T17:19:56.816993+00:00"
-    },
-    {
-      "id": "085a977f87cda9ff0b2b0ebdd25713332965af59b96a1f6e6fe6a32f96de25d5",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-      "summary": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1641 Comments URL: https://news.ycombinator.com/item?id=50888073 Points: 533 # Comments: 226",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 10:40:24 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812348+00:00"
-    },
-    {
-      "id": "4c16f203507daadadf6b5b8c7d49452d48a7dab4f681778df1832c90bdeea6da",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-      "url": "https://tadhglewis.dev/github-sponsors-not-paid",
-      "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 1741 # Comments: 276",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 11:52:31 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812315+00:00"
-    },
-    {
-      "id": "f7e4c71be154cc589de0cac0053085c657d2047f3c63650aafd20c9208fae60e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 2289 # Comments: 970",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 12:40:17 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812284+00:00"
-    },
-    {
-      "id": "b450e4ba86b2f2c9cc42f0598202d4cb8d71a6bb4bafa5327b71d78df0a00015",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "HashiCorp HCP Terraform is still down after the weekend",
-      "url": "https://status.hashicorp.com/",
-      "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 697 # Comments: 428",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 12:58:59 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812254+00:00"
-    },
-    {
-      "id": "cfcf886565751b0217ba5edc2191d9b8d3bc2de17d9665aed8173f70233516e3",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models become much and much better. It feels awful since I feel like there's nothing I can do about it. White",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Mon, 14 Dec 2026 14:50:12 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812222+00:00"
-    },
-    {
-      "id": "f61b2fba93882b229ad348c35da384582a0d94d03211a4be755b7918816db0b3",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Service Degradation on Microsoft 365",
-      "url": "https://status.cloud.microsoft/",
-      "summary": "Article URL: https://status.cloud.microsoft/#2026-12-14 Comments URL: https://news.ycombinator.com/item?id=50891222 Points: 318 # Comments: 129",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 15:21:29 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812191+00:00"
-    },
-    {
-      "id": "4ef0eadb664c32ed3dc12a63f08d5ac268d368510243342358a4184613a32529",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell Congress: No ID Checks for Open Models",
-      "url": "https://osaidefense.org/campaigns/stop-the-trace-act",
-      "summary": "Article URL: https://osaidefense.org/campaigns/stop-the-trace-act/ Comments URL: https://news.ycombinator.com/item?id=50892409 Points: 526 # Comments: 114",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 16:32:17 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812162+00:00"
-    },
-    {
-      "id": "300e45c3aa4c8ab1fa28521d0bd20f81a6a30ec55d6cfded8e0ecc5ac64cc275",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Gemini Agent",
-      "url": "https://gemini.google/overview/agent",
-      "summary": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 601 # Comments: 296",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "agent"
-      ],
-      "published_at": "Mon, 14 Dec 2026 17:12:31 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812134+00:00"
-    },
-    {
-      "id": "05df2747ae82b495bfc4e5c9cd22ba428a8ce9f86c4948b7fc8242f83330d2bc",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-      "url": "https://www.lighthousereports.com/investigation/hidden-exploits",
-      "summary": "Article URL: https://www.lighthousereports.com/investigation/hidden-exploits/ Comments URL: https://news.ycombinator.com/item?id=50893491 Points: 293 # Comments: 30",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 17:30:31 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812107+00:00"
-    },
-    {
-      "id": "e7c6aca4bd314530a0194fde1d46417c968f8a48c3e76182612624901013e93f",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I cut GTA Online loading times by 70% (2021)",
-      "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70",
-      "summary": "Article URL: https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/ Comments URL: https://news.ycombinator.com/item?id=50893962 Points: 392 # Comments: 173",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 18:00:33 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812075+00:00"
-    },
-    {
-      "id": "ad70d2d6cb67e6510b890693f22877363b45d2b5601a8da26bb2b84baac18296",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "No home",
-      "url": "https://ethanmarcotte.com/wrote/no-home",
-      "summary": "Article URL: https://ethanmarcotte.com/wrote/no-home/ Comments URL: https://news.ycombinator.com/item?id=50894248 Points: 513 # Comments: 207",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 14 Dec 2026 18:15:13 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812045+00:00"
-    },
-    {
-      "id": "68dc811e56235ea2042af0e5b84953896bfbcaf74c3197553dbf9cb3a4ffd526",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
-      "url": "https://twitter.com/paulg/status/2132515722815316160",
-      "summary": "Article URL: https://twitter.com/paulg/status/2132515722815316160 Comments URL: https://news.ycombinator.com/item?id=50894420 Points: 284 # Comments: 448",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Mon, 14 Dec 2026 18:25:33 +0000",
-      "fetched_at": "2026-12-15T17:19:56.812017+00:00"
     }
   ]
 }
