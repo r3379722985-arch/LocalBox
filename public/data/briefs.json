@@ -1,26 +1,10 @@
 {
-  "updated_at": "2026-12-24T03:54:07.205995+00:00",
+  "updated_at": "2026-12-25T03:39:58.182710+00:00",
   "total": 150,
-  "db_total": 228,
+  "db_total": 250,
   "sources": [
     {
-      "name": "Hacker News Best",
-      "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 16
-    },
-    {
       "name": "OmniTools Releases",
-      "type": "rss",
-      "status": "304",
-      "message": "未变更跳过",
-      "fetched": 0,
-      "added": 0
-    },
-    {
-      "name": "Stirling-PDF Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -34,9 +18,331 @@
       "message": "",
       "fetched": 10,
       "added": 1
+    },
+    {
+      "name": "Stirling-PDF Releases",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 10,
+      "added": 1
+    },
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 20
     }
   ],
   "items": [
+    {
+      "id": "a56637d7990721539c6ec365ddbe6bd4cb7b7dbbb6fc45b1d5d824d794282753",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "summary": "Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 334 # Comments: 108",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "llm",
+        "rust"
+      ],
+      "published_at": "Wed, 23 Dec 2026 13:43:24 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179961+00:00"
+    },
+    {
+      "id": "8ce766e19637dd0311fda7e66dd9b39836e5c5d84bf558499883b1abeb08309b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+      "url": "https://yle.fi/a/74-20263893",
+      "summary": "Article URL: https://yle.fi/a/74-20263893 Comments URL: https://news.ycombinator.com/item?id=51023153 Points: 347 # Comments: 407",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 14:00:19 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179501+00:00"
+    },
+    {
+      "id": "76db316bfc8eb9d986417263be9e129420799a9159100867b7f60de86984bb82",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "summary": "Article URL: https://huggingface.co/zai-org/GLM-5.4 Comments URL: https://news.ycombinator.com/item?id=51023701 Points: 346 # Comments: 69",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Wed, 23 Dec 2026 14:42:01 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179455+00:00"
+    },
+    {
+      "id": "813c89c1806e33fe928f60352c2c034b2562780ad888b73cab3f6c3eb4084920",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
+      "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 416 # Comments: 152",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "rust"
+      ],
+      "published_at": "Wed, 23 Dec 2026 16:29:20 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179412+00:00"
+    },
+    {
+      "id": "12e8114589503195689be4bdbfe172c3f82913b22975206784f048aefda4bb37",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "summary": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1119 # Comments: 389",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 23 Dec 2026 19:17:45 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179349+00:00"
+    },
+    {
+      "id": "16cf5c3a07a6c87fabb7bbd69aeee6cd074174ba926511bb9cf0a5708c686521",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Books where one page holds what took you years to learn?",
+      "url": "https://news.ycombinator.com/item?id=51028704",
+      "summary": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew the subject before you read it. Comments URL: https://news.ycombinator.com/item?id=51028704 Points: 388 # Comments: 384",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 20:49:18 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179290+00:00"
+    },
+    {
+      "id": "a3169c4dd54effaa6af0176f66b18e6be696e45e5ddb4ba4746e9393d79f14dc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "summary": "Article URL: https://pagedout.institute/download/PagedOut_010.pdf Comments URL: https://news.ycombinator.com/item?id=51028780 Points: 327 # Comments: 29",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 20:57:30 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179232+00:00"
+    },
+    {
+      "id": "77e0dab604d00e6f6384177881755f894c0156a50e000537f1e892f86c623f04",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "Article URL: https://devin.ai/blog/neon-vs-opus Comments URL: https://news.ycombinator.com/item?id=51030851 Points: 534 # Comments: 194",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Wed, 23 Dec 2026 23:51:07 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179173+00:00"
+    },
+    {
+      "id": "73d33e51dcf027f2e2adefca4e2c31234c5bb5457bb8290066b7ac81703c4369",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending",
+      "summary": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 643 # Comments: 284",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 23 Dec 2026 23:53:32 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179080+00:00"
+    },
+    {
+      "id": "4fab33da78714cc20d4d123fce384cd72a33a76d263d67cd14414a13e7cb4e74",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A sonnet for another machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "summary": "Article URL: https://openai.com/index/surprising-agent-behavior-in-eim1/ Comments URL: https://news.ycombinator.com/item?id=51032133 Points: 445 # Comments: 465",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "agent"
+      ],
+      "published_at": "Thu, 24 Dec 2026 02:13:48 +0000",
+      "fetched_at": "2026-12-25T03:39:58.179028+00:00"
+    },
+    {
+      "id": "a6a6c79e8f3f3204dc66d227addd0567f24db134e4c209d28674e25d9c3c4981",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+      "url": "https://www.fermionresearch.com/research/neutrino-2",
+      "summary": "Article URL: https://www.fermionresearch.com/research/neutrino-2/ Comments URL: https://news.ycombinator.com/item?id=51033885 Points: 717 # Comments: 329",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 06:01:58 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178982+00:00"
+    },
+    {
+      "id": "064754584f86acca636f804e01b7ffd4ac41fa33b2e16bf6ccea703c6d5a4616",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+      "summary": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 698 # Comments: 1031",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 11:23:22 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178933+00:00"
+    },
+    {
+      "id": "fd9eeb21f7a3e12f1fad1555eb66eeac5b8bd9b22e88f3e78ba01027ac3f2cd9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "summary": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 1106 # Comments: 677",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 24 Dec 2026 11:33:09 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178879+00:00"
+    },
+    {
+      "id": "abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Judge bans Meta glasses in the Netherlands",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 1195 # Comments: 6",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 11:35:41 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178829+00:00"
+    },
+    {
+      "id": "bf9c50b6476ee1a29fe409ef0526c1523d5bc438eaeaa4603966ae4d2ff076b4",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Meta Glasses Banned in the Netherlands",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
+      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 576 # Comments: 4",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 11:45:46 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178770+00:00"
+    },
+    {
+      "id": "fd1d71762ddf5bd10c87781c26217767ee87d955e37ab8609c561f38a07282a7",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 345 # Comments: 212",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 12:47:51 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178713+00:00"
+    },
+    {
+      "id": "880ae4e5da57b40a41ba337c550cefdc278ba06d006b9cc03e3c0e3f4c877ddd",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 434 # Comments: 207",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 15:42:51 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178663+00:00"
+    },
+    {
+      "id": "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Merry Christmas",
+      "url": "https://news.ycombinator.com/item?id=51039205",
+      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 15:58:26 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178608+00:00"
+    },
+    {
+      "id": "ba7dd503c22ae71f51c8a6dc36149401faa7db772a36790b0532d44e88f3ec8c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 358 # Comments: 88",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 19:48:05 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178540+00:00"
+    },
+    {
+      "id": "99c1cc26f3ee8195d0b32cc09e04e35d83eb049c5e169e37672902c49697509e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 461 # Comments: 195",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 20:02:13 +0000",
+      "fetched_at": "2026-12-25T03:39:58.178455+00:00"
+    },
+    {
+      "id": "4ff0ccd2b6c53ba217a5e6082b7660f8b41057fe1a1f474d2277afe56d1733bd",
+      "source": "Stirling-PDF Releases",
+      "category": "开源更新",
+      "title": "3.6.3 Annotation and text editor improvements, shared signing upgrades and bug fixes",
+      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.3",
+      "summary": "A smaller release this time, mostly improvements and fixes across the app! Shared signing has been brought up to date with the Sign with Certificate redesign from 3.6.0: Signers can choose their own stamp (name, image or saved signature) with a live preview Sign into an existing signature field or drag a custom box Signatures without a set position no longer overlap each other Other changes are: Annotation tools now let you set colour, width, opacity etc before drawing, and remember your last us",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "release",
+        "tool"
+      ],
+      "published_at": "2026-12-24T20:47:08Z",
+      "fetched_at": "2026-12-25T03:39:58.177578+00:00"
+    },
+    {
+      "id": "f8170db0f471a00d4e280f3a7cb8f6e18124971022f1b70ba43959640f1d5f52",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.104.3571.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3571",
+      "summary": "This is a Dev preview of PowerToys v0.104, built from main ( e3709d196923 ) and comparing against the published PowerToys v0.104.3561 preview release. Dev previews are early builds for testing and feedback and may contain rough edges or behavior changes before stable release. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3571.0-x64.exe FF340A284AD2BEC952D4A222C991F8333474F75633E6C6CF2DA9A05649BD74E7 Per user - ARM64 PowerToysUserSetup-0.104.3571.0-arm6",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-24T15:59:59Z",
+      "fetched_at": "2026-12-25T03:39:58.175643+00:00"
+    },
     {
       "id": "fe4d8f6f580c812c4b107a9cbbaf566262adefa3e6253cb1fa6ee93beff5ae6c",
       "source": "PowerToys Releases",
@@ -1780,318 +2086,6 @@
       "tags": [],
       "published_at": "Wed, 16 Dec 2026 09:09:48 +0000",
       "fetched_at": "2026-12-17T03:43:22.610594+00:00"
-    },
-    {
-      "id": "11a94563aec9dbf180cf5b0338493a1a4afa4c71c757720c92f4e6c9f4c765aa",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-      "url": "https://cloud-lab-lovis.vercel.app/",
-      "summary": "Article URL: https://cloud-lab-lovis.vercel.app Comments URL: https://news.ycombinator.com/item?id=50917360 Points: 448 # Comments: 86",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 10:14:21 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610559+00:00"
-    },
-    {
-      "id": "b81c1160125b8f8f57a0c1f9c335149ff3ac2293988a1e29a4b8a7dfbf12b714",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
-      "summary": "Article URL: https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/ Comments URL: https://news.ycombinator.com/item?id=50917761 Points: 560 # Comments: 339",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 16 Dec 2026 11:02:32 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610529+00:00"
-    },
-    {
-      "id": "aee78a7f3426cb346de704d01c990ef5b5d53300dfdd052092cbf163b8cc0a4f",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "summary": "Article URL: https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b Comments URL: https://news.ycombinator.com/item?id=50918608 Points: 405 # Comments: 406",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 12:26:54 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610492+00:00"
-    },
-    {
-      "id": "0b6e5d3e649f98fdb7cac19a503a6be6334a13995a50afbfa8c0683b6fe15956",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Micron and Apple expand partnership with American-made memory",
-      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
-      "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Points: 438 # Comments: 199",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 14:29:14 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610459+00:00"
-    },
-    {
-      "id": "d753bf71acade8032ea4cd60511fa86d55345ba8b10bcb5c720b279cd638bd96",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Opensky – Open-source alternative to OpenAI Skydive",
-      "url": "https://github.com/saadkamal/opensky",
-      "summary": "Article URL: https://github.com/saadkamal/opensky Comments URL: https://news.ycombinator.com/item?id=50920909 Points: 444 # Comments: 117",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 15:19:06 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610425+00:00"
-    },
-    {
-      "id": "f7f4a3d730b912835dfdab597f940151dfe8c5442380b0e36be7091f60aa3c82",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16",
-      "summary": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 565 # Comments: 225",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 16 Dec 2026 15:54:59 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609570+00:00"
-    },
-    {
-      "id": "624afa75f327c5f9ad8d2e783491e81f73af930faf70006385593f6ceb7175d9",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 648 # Comments: 306",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 16 Dec 2026 16:03:28 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609541+00:00"
-    },
-    {
-      "id": "137ac446390a37cd3bee39af174c3399ff7381b0c040774d66cfaea67443f27d",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "url": "https://www.allstate.com/serviceupdate",
-      "summary": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 434 # Comments: 335",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "tool"
-      ],
-      "published_at": "Wed, 16 Dec 2026 16:22:03 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609513+00:00"
-    },
-    {
-      "id": "d1d50c1b2152b1e2c1b8a195ac0bd0617c5209ed51f0bbb894d76dbebacd1e7a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "AI undermines decades of research on effective problem solving",
-      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
-      "summary": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 387 # Comments: 176",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 16 Dec 2026 16:23:17 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609475+00:00"
-    },
-    {
-      "id": "032180f87f6f4ed6ce9ae7b3948aa4fb18685c495c0757a57244ba39cb41b86c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Internet Friends",
-      "url": "https://xkcd.com/3338",
-      "summary": "Article URL: https://xkcd.com/3338/ Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 346 # Comments: 67",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 18:53:47 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609445+00:00"
-    },
-    {
-      "id": "49d8d1c64edea6bf2b0327754a2908b652d0393e40cd0f9954faa1a83e50e818",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "The end of Anna's Archive",
-      "url": "https://annas-archive.gl/",
-      "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 2475 # Comments: 602",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 18:58:40 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609416+00:00"
-    },
-    {
-      "id": "9c46253e50615a91af0b087904a46aaf6b6c6e909bdeb6adb579fafb2712ff09",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
-      "summary": "Article URL: https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/ Comments URL: https://news.ycombinator.com/item?id=50924548 Points: 352 # Comments: 100",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 19:19:40 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609367+00:00"
-    },
-    {
-      "id": "0155ff50ce9293894d8899d9b9bab1fbf66c5d3ec5ee33542dcab92180aff035",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Own Your Phone",
-      "url": "https://www.ownyourphone.org/",
-      "summary": "Article URL: https://www.ownyourphone.org/ Comments URL: https://news.ycombinator.com/item?id=50925154 Points: 753 # Comments: 237",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 19:58:25 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609323+00:00"
-    },
-    {
-      "id": "32376f983eb9989b0095c45b4ef4b02a7144d75acdb801b24a3efeb60cf27259",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it as a prompt does not make you an expert or useful at anything. I don’t want to see your fucking Claude output like you’re some two year-old proudly pointing to your poo poo in the toilet. “Does this make sense?” Fuck off. If you don’t understand what Claude wrote you shouldn’t even be part of the conve",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 23:28:40 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609287+00:00"
-    },
-    {
-      "id": "2934b9bf608131d3178ca5ff71444cfba15fa17fc681bec62f40fe2eeacbdada",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "url": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "Wed, 16 Dec 2026 23:44:46 +0000",
-      "fetched_at": "2026-12-17T03:43:22.609204+00:00"
-    },
-    {
-      "id": "0d59af392dec596cc035a151a1af22fce36da6ca2850f8eb9213a8fd949fa7b3",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Release preview v0.103.3501.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3501",
-      "summary": "Compared with Release preview v0.103.3481.0 , this stable -branch release preview includes four targeted 0.103 fixes for localization and dialog stability. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3501.0-x64.exe CFC316B6598D8327E0177B086D190EA6B3391B49A1B34A0FF049140E64ED6300 Per user - ARM64 PowerToysUserSetup-0.103.3501.0-arm64.exe D27E0C9B46EEBB2582175246B7960B781D2FA0E6AF894F6D5DD2FC020EF33A03 Machine wide - x64 PowerToysSetup-0.103.3501.0-x64",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-16T13:25:44Z",
-      "fetched_at": "2026-12-17T03:43:22.607915+00:00"
-    },
-    {
-      "id": "6dee9d87e9d020e01e4826c7b2c526dea9cc221fe4f6972a0fd62bab090d057b",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "summary": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 439 # Comments: 153",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "llm"
-      ],
-      "published_at": "Tue, 15 Dec 2026 14:53:47 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637340+00:00"
-    },
-    {
-      "id": "c72ae576085516fbf8df55a9c04a47b9043ebbc494e44d057ca9514830dbbfb0",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: How do I stop getting dumber",
-      "url": "https://news.ycombinator.com/item?id=50906074",
-      "summary": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.ycombinator.com/item?id=50906074 Points: 613 # Comments: 442",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "agent"
-      ],
-      "published_at": "Tue, 15 Dec 2026 15:26:14 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637313+00:00"
-    },
-    {
-      "id": "924706e51d050e7819a9be0235b45868d6c9f96e8f4205341b25620a9c36d98b",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 2192 # Comments: 1090",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "Tue, 15 Dec 2026 16:03:32 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637276+00:00"
-    },
-    {
-      "id": "8e04437908413bf00a75a5716830b60102e141cbd06e4d60fedefd78ea545a95",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "summary": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their ",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "Tue, 15 Dec 2026 18:02:09 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637242+00:00"
-    },
-    {
-      "id": "f3f6dc27be455fcb89d9585340de0e6f95c49a43420ffa3ed9756d4fc1d05df7",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0",
-      "summary": "Article URL: https://blog.comma.ai/openpilot1.0/ Comments URL: https://news.ycombinator.com/item?id=50909348 Points: 874 # Comments: 313",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 15 Dec 2026 19:14:36 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637206+00:00"
-    },
-    {
-      "id": "aac0e6565cdfb04ab0860617c0fe7e73f653291589967b25235b0a0c2adbdd28",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "summary": "Article URL: https://www.health100.com/phr_privacy_policy Comments URL: https://news.ycombinator.com/item?id=50910525 Points: 372 # Comments: 106",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 15 Dec 2026 20:48:44 +0000",
-      "fetched_at": "2026-12-16T10:27:38.637181+00:00"
     }
   ]
 }
