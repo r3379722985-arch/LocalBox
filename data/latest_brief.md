@@ -1,5 +1,39 @@
-# 每日情报简报 (2026-12-25)
+# 每日情报简报 (2026-12-26)
 
+- **[科技资讯]** [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records) (评分 5) 
+  > Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/ite
+- **[科技资讯]** [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop) (评分 5) 
+  > Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 439 # Comments: 133
+- **[科技资讯]** [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit) (评分 5) 
+  > Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 346 # Comments: 108
+- **[科技资讯]** [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1) (评分 5) 
+  > https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 272 # Comments: 143
+- **[科技资讯]** [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now) (评分 5) 
+  > Previous thread: Backdoor in upstream anacron since Dec 2025 - https://news.ycombinator.com/item?id=51041924 (272 comments) Comments URL: https://news.ycombinator.com/item?id=51045
+- **[科技资讯]** [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671) (评分 5) 
+  > Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1436 # Comments: 455
+- **[科技资讯]** [KFC Japan breach exposes up to 17.45M app accounts](https://japan.kfc.co.jp/news_release/8208) (评分 6) `#release`
+  > Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 238 # Comments: 159
+- **[科技资讯]** [Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001) (评分 5) 
+  > Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 348 # Comments: 536
+- **[科技资讯]** [Opus disagreed with my decisions changed my project and lied about it](https://twitter.com/ky__zo/status/2136193907243286847) (评分 5) 
+  > Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 832 # Comments: 378
+- **[科技资讯]** [The Grug Brained Developer (2022)](https://grugbrain.dev/) (评分 5) 
+  > Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 589 # Comments: 192
+- **[科技资讯]** [Coinbase Hack – $80M+ Stolen](https://crypto.news/coinbase-confirms-corporate-funds-theft) (评分 5) 
+  > Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 282 # Comments: 103
+- **[科技资讯]** [Found a backdoor on my NixOS laptop](https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793) (评分 5) 
+  > Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 P
+- **[科技资讯]** [Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?](https://news.ycombinator.com/item?id=51050528) (评分 6) `#ai`
+  > Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excl
+- **[科技资讯]** [Inference Cooperative](https://docs.inference.coop/) (评分 5) 
+  > Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 301 # Comments: 111
+- **[科技资讯]** [Freenet 1.0](https://freenet.org/about/news/freenet-1-0) (评分 5) 
+  > Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 800 # Comments: 273
+- **[科技资讯]** [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758) (评分 5) 
+  > Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 243 # Comments: 137
+- **[开源更新]** [Dev preview v0.104.3581.0](https://github.com/microsoft/PowerToys/releases/tag/v0.104.3581) (评分 6) `#release`
+  > This is a Development preview of PowerToys v0.104, built from main ( bba4ef76f27d ) and comparing against the published PowerToys v0.104.3571 preview release. Development previews 
 - **[科技资讯]** [Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex) (评分 7) `#llm` `#rust`
   > Article URL: https://github.com/erfanzar/inferrex Comments URL: https://news.ycombinator.com/item?id=51022963 Points: 334 # Comments: 108
 - **[科技资讯]** [Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893) (评分 5) 
@@ -26,37 +60,3 @@
   > https://www.thefirewall.eu/en/articles/offlimits-en-the-fire... Comments URL: https://news.ycombinator.com/item?id=51036098 Points: 698 # Comments: 1031
 - **[科技资讯]** [Jensen Huang says Nvidia will now be a frontier AI model company](https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda) (评分 6) `#ai`
   > Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Point
-- **[科技资讯]** [Judge bans Meta glasses in the Netherlands](https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct) (评分 5) 
-  > Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/it
-- **[科技资讯]** [Meta Glasses Banned in the Netherlands](https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602) (评分 5) 
-  > Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 576 # Comments: 4
-- **[科技资讯]** [OpenAI has banned composing music in Codex](https://www.reddit.com/r/codex/s/Tgrc4tzo4a) (评分 5) 
-  > Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 345 # Comments: 212
-- **[科技资讯]** [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu) (评分 5) 
-  > Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 434 # Comments: 207
-- **[科技资讯]** [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205) (评分 5) 
-  > Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit d
-- **[科技资讯]** [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12) (评分 5) 
-  > Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 358 # Comments: 88
-- **[科技资讯]** [OpenAI Codex now refuses to compose original music via MIDI, notation, and code](https://github.com/openai/codex/issues/70477) (评分 5) 
-  > Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 461 # Comments: 195
-- **[开源更新]** [3.6.3 Annotation and text editor improvements, shared signing upgrades and bug fixes](https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.3) (评分 7) `#release` `#tool`
-  > A smaller release this time, mostly improvements and fixes across the app! Shared signing has been brought up to date with the Sign with Certificate redesign from 3.6.0: Signers ca
-- **[开源更新]** [Dev preview v0.104.3571.0](https://github.com/microsoft/PowerToys/releases/tag/v0.104.3571) (评分 6) `#release`
-  > This is a Dev preview of PowerToys v0.104, built from main ( e3709d196923 ) and comparing against the published PowerToys v0.104.3561 preview release. Dev previews are early builds
-- **[开源更新]** [Dev preview v0.104.3561.0](https://github.com/microsoft/PowerToys/releases/tag/v0.104.3561) (评分 6) `#release`
-  > This is the first Dev preview of PowerToys v0.104, built from main ( 9c158304dc9e ) and comparing against the published PowerToys v0.103.3551 release. Dev previews are early builds
-- **[科技资讯]** [Ask HN: Best book you read in 2026?](https://news.ycombinator.com/item?id=51008021) (评分 5) 
-  > As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another "best book" thread :) Comments URL: https://news.ycom
-- **[科技资讯]** [Google got Gemini back to the frontier](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) (评分 6) `#ai`
-  > Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51
-- **[科技资讯]** [Verified ZDR](https://openrouter.ai/blog/announcements/verified-zdr) (评分 6) `#ai`
-  > Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 521 # Comments: 225
-- **[科技资讯]** [The Blood programming language](https://github.com/anomalyco/blood) (评分 5) 
-  > Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 601 # Comments: 311
-- **[科技资讯]** [Mistral launching new Max-Tier: $1.8k in Vibe usage](https://mistral.ai/pricing) (评分 6) `#ai`
-  > Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 403 # Comments: 127
-- **[科技资讯]** [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411) (评分 7) `#ai` `#llm`
-  > On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs
-- **[科技资讯]** [Clint Eastwood has died](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html) (评分 5) 
-  > Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 901 # Comments: 213

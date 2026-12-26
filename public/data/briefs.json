@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T03:39:58.182710+00:00",
+  "updated_at": "2026-12-26T03:37:52.990307+00:00",
   "total": 150,
-  "db_total": 250,
+  "db_total": 267,
   "sources": [
     {
       "name": "OmniTools Releases",
@@ -22,10 +22,10 @@
     {
       "name": "Stirling-PDF Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 10,
-      "added": 1
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     },
     {
       "name": "Hacker News Best",
@@ -33,10 +33,237 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 20
+      "added": 16
     }
   ],
   "items": [
+    {
+      "id": "8aa6203422530566ac0353f2d7b79601997156353ed1e3c6dbdb9534d8c30e73",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "summary": "Article URL: https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records Comments URL: https://news.ycombinator.com/item?id=51040075 Points: 289 # Comments: 137",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 17:05:01 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987594+00:00"
+    },
+    {
+      "id": "525c6cccb8035dcb6d66c15da61af62a5396762b49b361795556914f59c22ab0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 439 # Comments: 133",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 21:42:31 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987560+00:00"
+    },
+    {
+      "id": "a68b979a309eed3e780e0796533a02e571a4cb8e5102a058bd36c4e8289a21a2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
+      "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 346 # Comments: 108",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 24 Dec 2026 21:58:46 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987538+00:00"
+    },
+    {
+      "id": "f8cfc5eec96764f61aced94dd6472009d887ec426d560d6535e8807eb16a6fa6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "What's New in Ruby 4.1",
+      "url": "https://nithinbekal.com/posts/ruby-4-1",
+      "summary": "https://codewithrails.com/blog/ruby-4-1-whats-new/ Comments URL: https://news.ycombinator.com/item?id=51045612 Points: 272 # Comments: 143",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 02:58:54 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987514+00:00"
+    },
+    {
+      "id": "7ac24693dffe25167981975a15dfb8bb9c9570e05f4f7c253840b26b9f9edee6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anacron was backdoored, what now",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now",
+      "summary": "Previous thread: Backdoor in upstream anacron since Dec 2025 - https://news.ycombinator.com/item?id=51041924 (272 comments) Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 262 # Comments: 168",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 03:05:17 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987495+00:00"
+    },
+    {
+      "id": "1de0b9dfff513ac73812ffba9018fd114d1f600bc403834b2fad2a1fd5757312",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "summary": "Article URL: https://twitter.com/wufang40615703/status/2136311263143874671 Comments URL: https://news.ycombinator.com/item?id=51046440 Points: 1436 # Comments: 455",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 05:34:38 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987471+00:00"
+    },
+    {
+      "id": "a756c2995a7bc765e130151d9c7c7c10d49d47bbc77a7b98bb2201c141bf453e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 238 # Comments: 159",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Fri, 25 Dec 2026 11:12:12 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987442+00:00"
+    },
+    {
+      "id": "aeddd72761b5896285c82bcd954bdacdccab2dea40a60696cbf75692026650f0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "url": "https://yle.fi/a/74-20264001",
+      "summary": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 348 # Comments: 536",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 11:44:04 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987417+00:00"
+    },
+    {
+      "id": "c98b06a8815b28fb516520fb17b86e7e7515fee295bf924382fdbd294a931376",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "summary": "Article URL: https://twitter.com/ky__zo/status/2136193907243286847 Comments URL: https://news.ycombinator.com/item?id=51048937 Points: 832 # Comments: 378",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 12:45:18 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987391+00:00"
+    },
+    {
+      "id": "e4f27b8dddcaced01ed96a958b7f4c8d0f4c0493070bc36aa9aadcfe46cd478a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The Grug Brained Developer (2022)",
+      "url": "https://grugbrain.dev/",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 589 # Comments: 192",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 13:35:44 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987361+00:00"
+    },
+    {
+      "id": "7fb737792ab7bcbab679a560311684414baefb775d3f648542ff7e44de90fd1e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+      "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 282 # Comments: 103",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 14:24:43 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987314+00:00"
+    },
+    {
+      "id": "da2f7bc08c9ff95b27b9744422b809b25fdaaf21dce50788650a198d3da5c7d0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Found a backdoor on my NixOS laptop",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 536 # Comments: 420",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 14:59:10 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987049+00:00"
+    },
+    {
+      "id": "977dd5f6b313084e674081b25b0894e9ec8df88ac46bcec60237752d91d3658f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "summary": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If I opt out, can they still use my traces to build RL environments to solve problems that are \"alike\" to mine? That would explain these subsidized $20/$200 subscriptions. Comments URL",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 25 Dec 2026 15:34:21 +0000",
+      "fetched_at": "2026-12-26T03:37:52.987019+00:00"
+    },
+    {
+      "id": "7f368674fb07eba2b2568ddc099fdbcc82c0b8eb686bd784719cc818f75580e9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 301 # Comments: 111",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 15:49:54 +0000",
+      "fetched_at": "2026-12-26T03:37:52.986979+00:00"
+    },
+    {
+      "id": "122c968d7950af2b5e42167eaa899f3ecdbcd4dd474e21744f3103f89c613cfc",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 800 # Comments: 273",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 18:01:56 +0000",
+      "fetched_at": "2026-12-26T03:37:52.986949+00:00"
+    },
+    {
+      "id": "1259f653ad5863e4995a21d168121dd4e6800cf6d3020a30c50d33e826d873a1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "summary": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 243 # Comments: 137",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 19:58:31 +0000",
+      "fetched_at": "2026-12-26T03:37:52.986889+00:00"
+    },
+    {
+      "id": "eb7c232909ed4e1a60b1099e36a64879f3cc7876b6f7bb36ae4a34faa850f8a6",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.104.3581.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3581",
+      "summary": "This is a Development preview of PowerToys v0.104, built from main ( bba4ef76f27d ) and comparing against the published PowerToys v0.104.3571 preview release. Development previews are early builds for testing and feedback and may contain rough edges or behavior changes before stable release. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3581.0-x64.exe 0D041243EEDF58615BF57E91FC5B7F55F70EEDB3D74FA4C5CAB779006EEB225E Per user - ARM64 PowerToysUserSetup-0",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-25T16:52:44Z",
+      "fetched_at": "2026-12-26T03:37:52.985432+00:00"
+    },
     {
       "id": "a56637d7990721539c6ec365ddbe6bd4cb7b7dbbb6fc45b1d5d824d794282753",
       "source": "Hacker News Best",
@@ -1848,244 +2075,6 @@
       "tags": [],
       "published_at": "Fri, 18 Dec 2026 21:24:54 +0000",
       "fetched_at": "2026-12-19T02:53:26.245925+00:00"
-    },
-    {
-      "id": "635af770add21fe63656a06507a732c8a76d51591bc3359cff109cbf039784eb",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "Accessibility editor upgrades, reworked repair, and bug fixes",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.2",
-      "summary": "This release is mostly reading order customisation for PDF/UA and minor improvements and fixes across the app! The accessibility editor from 3.6.0 got some good additions: New Embed Fonts fix, so PDFs with missing fonts can now pass the PDF/UA font check right from the editor Accessibility and signature validation reports now render properly in every language (Arabic, Chinese, Japanese, Korean, Thai, Hindi etc), including right-to-left layouts An early version of Reading order mode, to see and r",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-18T01:36:37Z",
-      "fetched_at": "2026-12-18T02:57:22.173888+00:00"
-    },
-    {
-      "id": "cf4107bac858f0f404cf236bd68d26581f11f5f233aa28c549404f0f1e019ff3",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Hebrew Wikipedia's Erasure of Palestinians",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869",
-      "summary": "Article URL: https://www.tandfonline.com/doi/full/10.1080/14623528.2026.2774869 Comments URL: https://news.ycombinator.com/item?id=50923220 Points: 421 # Comments: 110",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 17:57:20 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172717+00:00"
-    },
-    {
-      "id": "1b120732bd2e080f5d992432c1ef89283191dc8d7aa9dc3a74b7f86e8101d456",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
-      "summary": "Article URL: https://redis.io/blog/security-incident-redis-development-systems-122026/ Comments URL: https://news.ycombinator.com/item?id=50923985 Points: 424 # Comments: 104",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 18:45:47 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172689+00:00"
-    },
-    {
-      "id": "5dd1f0f219cfe4eb8c8bd241c20f91cd023428f52e5d26caaa798fc75bd88742",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Windscribe Is Leaving Canada",
-      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada",
-      "summary": "Article URL: https://windscribe.com/blog/windscribe-is-leaving-canada/ Comments URL: https://news.ycombinator.com/item?id=50926931 Points: 858 # Comments: 179",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 22:05:48 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172637+00:00"
-    },
-    {
-      "id": "0779379bd84fb704f3d3a842fc48e97df3b97cb0dd06758bdf4bdb020cb45278",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai/",
-      "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite,",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 16 Dec 2026 23:02:25 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172608+00:00"
-    },
-    {
-      "id": "0a572194eb253719e37e54bb3ef4d3ac3ec2ac6085520a983f773596fbb78013",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Linux privilege escalation on every kernel from v4.20",
-      "url": "https://seclists.org/oss-sec/2026/q4/1214",
-      "summary": "https://agus.red/DirtyWrap Comments URL: https://news.ycombinator.com/item?id=50928210 Points: 639 # Comments: 281",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 00:04:32 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172558+00:00"
-    },
-    {
-      "id": "1562478d0af338d46dabd74715e1f4f2100bd43e903ea92f493d7ace2ba4dc84",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Unshredding the Epstein Files",
-      "url": "https://thijs.net/posts/epstein-files-unshredded",
-      "summary": "https://jmail.world/jshred Comments URL: https://news.ycombinator.com/item?id=50930817 Points: 437 # Comments: 151",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 04:44:07 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172523+00:00"
-    },
-    {
-      "id": "3d4c372f002b19166cc00f5f020cba006e61df794e44cf075a29f9a82580a04d",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends",
-      "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 439 # Comments: 311",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 05:55:27 +0000",
-      "fetched_at": "2026-12-18T02:57:22.172483+00:00"
-    },
-    {
-      "id": "3d390c18efc3bce349c0f73bede031dedb5b918cdb5d598b10cbbf98daefc24c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
-      "url": "https://news.ycombinator.com/item?id=50933107",
-      "summary": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\" it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com/item?id=50933107 Points: 713 # Comments: 326",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Thu, 17 Dec 2026 09:18:12 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171305+00:00"
-    },
-    {
-      "id": "2d5691fa8074f8568579dc713e3e8b6e37da57291a3471dee1adeeb8d6d73bc2",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "summary": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool. I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "Thu, 17 Dec 2026 14:24:41 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171266+00:00"
-    },
-    {
-      "id": "de8f6d27aee50bd0caecfc7903402e0b58396609d13baf061cbc46fa063613cc",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Bill C-22's passage is a generational mistake",
-      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=50926931 Comments URL: https://news.ycombinator.com/item?id=50936183 Points: 1282 # Comments: 358",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 14:24:52 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171223+00:00"
-    },
-    {
-      "id": "a510a3146ad2bf780b51c6589ab82ed5debb963afb52deb54e0e9ead303720fa",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 815 # Comments: 472",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Thu, 17 Dec 2026 15:01:06 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171182+00:00"
-    },
-    {
-      "id": "699859a80f98f8df18d0871c03745804832c967d50ecf70d7d9160cebfca7a1b",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 495 # Comments: 289",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171143+00:00"
-    },
-    {
-      "id": "12be5a024826a8201fa215efd8ce9b8349d6c85f3f253f22ad163477164c3958",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Mistral 5 Nano and Flash",
-      "url": "https://mistral.ai/news/mistral-5",
-      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 987 # Comments: 267",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Thu, 17 Dec 2026 18:33:57 +0000",
-      "fetched_at": "2026-12-18T02:57:22.171035+00:00"
-    },
-    {
-      "id": "2216db65db911c610d52c0648c1dd296f72808b6210d618f8f5f127ab224e8cc",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it",
-      "summary": "Article URL: https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/ Comments URL: https://news.ycombinator.com/item?id=50911359 Points: 388 # Comments: 439",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 15 Dec 2026 21:57:34 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610672+00:00"
-    },
-    {
-      "id": "54c34293906ccea5624bdeb9e2063b238e9aa58135a034bfb249ddeea904a706",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "AI attack tools are making margin calls on tech debt",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
-      "summary": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 502 # Comments: 288",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "tool"
-      ],
-      "published_at": "Wed, 16 Dec 2026 03:26:39 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610627+00:00"
-    },
-    {
-      "id": "742f67c6839b5996decec3b069141e72fe32dfdb1066d9d7dcb7c940c939c83e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-      "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
-      "summary": "Article URL: https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://news.ycombinator.com/item?id=50916849 Points: 329 # Comments: 222",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 16 Dec 2026 09:09:48 +0000",
-      "fetched_at": "2026-12-17T03:43:22.610594+00:00"
     }
   ]
 }
