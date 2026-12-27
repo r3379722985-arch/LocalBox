@@ -1,10 +1,18 @@
 {
-  "updated_at": "2026-12-26T03:37:52.990307+00:00",
+  "updated_at": "2026-12-27T03:07:00.684265+00:00",
   "total": 150,
-  "db_total": 267,
+  "db_total": 282,
   "sources": [
     {
       "name": "OmniTools Releases",
+      "type": "rss",
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
+    },
+    {
+      "name": "Stirling-PDF Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -17,14 +25,6 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 1
-    },
-    {
-      "name": "Stirling-PDF Releases",
-      "type": "rss",
-      "status": "304",
-      "message": "未变更跳过",
-      "fetched": 0,
       "added": 0
     },
     {
@@ -33,10 +33,215 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 16
+      "added": 15
     }
   ],
   "items": [
+    {
+      "id": "c84cd62b2429dd7bf5482a8baedafea26498f2b1d9b13b34ac2c901d6c135318",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Challenging projects every programmer should try (2019)",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "summary": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 257 # Comments: 126",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 18:26:27 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681325+00:00"
+    },
+    {
+      "id": "d71b1494e47c5cb5c9880015b395187de6813da4349ed49d41a7820fde7c8cc6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "summary": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year? As for myself, I've finally read A Tale of Two Cities, by Charles Dickens. The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel s",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 19:53:20 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681289+00:00"
+    },
+    {
+      "id": "769d04e6d45f1d66cbf370ff7f4759e9bb628b04c73a453220de5a32f1bb0959",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "url": "https://roughlyhere.com/",
+      "summary": "Article URL: https://roughlyhere.com/ Comments URL: https://news.ycombinator.com/item?id=51053815 Points: 228 # Comments: 99",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 20:55:43 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681230+00:00"
+    },
+    {
+      "id": "e7303f4598385f62eeee85715a871f9131c2d739bc3698db0001ca7aa2ce3074",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "summary": "Article URL: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era Comments URL: https://news.ycombinator.com/item?id=51054158 Points: 956 # Comments: 797",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 25 Dec 2026 21:29:57 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681195+00:00"
+    },
+    {
+      "id": "e08f68b6135e64a00a81ba8fc4bcf35a67de67518726df92b4dc94919f144ff0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 246 # Comments: 171",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "llm"
+      ],
+      "published_at": "Fri, 25 Dec 2026 23:17:07 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681162+00:00"
+    },
+    {
+      "id": "770d7f9cca48f8932e7242c3de6d1d85663ba15fdb901322efa93abd78c83672",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "summary": "Article URL: https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial Comments URL: https://news.ycombinator.com/item?id=51055663 Points: 261 # Comments: 60",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 00:31:37 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681126+00:00"
+    },
+    {
+      "id": "ee52b32892d2027c53e938667d8306ba5a2dedafdaadb3c3bd59d1cbee619470",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+      "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+      "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item?id=51059526 Points: 229 # Comments: 64",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 10:26:18 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681081+00:00"
+    },
+    {
+      "id": "fa0b2b6077f76052a44334e8c99e99bde7b676233f2e0528861c50fbf38adf64",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Lost our home in Georgia to eminent domain for a data center",
+      "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+      "summary": "Article URL: https://twitter.com/Ansleysgarden/status/2135831753877016946 Comments URL: https://news.ycombinator.com/item?id=51060623 Points: 310 # Comments: 333",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 13:05:59 +0000",
+      "fetched_at": "2026-12-27T03:07:00.681028+00:00"
+    },
+    {
+      "id": "9ec2f53807169083dffdde9c985dcb07c77f286d8c967cfb105d59d17a317d16",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 329 # Comments: 170",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 13:08:10 +0000",
+      "fetched_at": "2026-12-27T03:07:00.680974+00:00"
+    },
+    {
+      "id": "abf7fd7c871abb0c38b7a8b991353b4931a79d2cd91b7a0434307bc98555254d",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 285 # Comments: 324",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 14:51:39 +0000",
+      "fetched_at": "2026-12-27T03:07:00.680931+00:00"
+    },
+    {
+      "id": "e81b43a442df600cf05b45148f33c2a548289a84bf9041e0630307d2c2877130",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Everyone is building something and no one is using anything",
+      "url": "https://news.ycombinator.com/item?id=51061881",
+      "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things. All this code needs direction we are drowning in it and ",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "Sat, 26 Dec 2026 15:10:46 +0000",
+      "fetched_at": "2026-12-27T03:07:00.676300+00:00"
+    },
+    {
+      "id": "665b56285c189c49c6ff899e6f1485d6b159e65c4b56a5618a1db8e8da86b86f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 248 # Comments: 141",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "agent"
+      ],
+      "published_at": "Sat, 26 Dec 2026 15:20:23 +0000",
+      "fetched_at": "2026-12-27T03:07:00.676245+00:00"
+    },
+    {
+      "id": "32c16878cb92e076c1b475fe04043d2cefa9d6902d632914ed380d78eaad263b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "If using Opus 5.6, check your projects and skills with a different provider",
+      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+      "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 542 # Comments: 278",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Sat, 26 Dec 2026 15:33:02 +0000",
+      "fetched_at": "2026-12-27T03:07:00.676196+00:00"
+    },
+    {
+      "id": "45cdc552181d9f317c42d7422941c75759eb3f33e685e0a8037a56cf0970e42c",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 803 # Comments: 337",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Sat, 26 Dec 2026 16:19:19 +0000",
+      "fetched_at": "2026-12-27T03:07:00.676140+00:00"
+    },
+    {
+      "id": "004ddbda82224e9391b67e09aa5cdde5dafb20374069f16e3fcd676b00034cd4",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What is with the whole stop reading code posts?",
+      "url": "https://news.ycombinator.com/item?id=51063238",
+      "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just prompt the LLM”, etc posts and speeches. However, I still cannot wrap my head around the idea of what is being proposed for 3 simple reasons: 1 - Reading code vs documentation takes roughly about the s",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "llm"
+      ],
+      "published_at": "Sat, 26 Dec 2026 16:42:17 +0000",
+      "fetched_at": "2026-12-27T03:07:00.676011+00:00"
+    },
     {
       "id": "8aa6203422530566ac0353f2d7b79601997156353ed1e3c6dbdb9534d8c30e73",
       "source": "Hacker News Best",
@@ -1874,207 +2079,6 @@
       "tags": [],
       "published_at": "Thu, 17 Dec 2026 20:44:55 +0000",
       "fetched_at": "2026-12-19T02:53:26.272463+00:00"
-    },
-    {
-      "id": "65a08ffe2499292a876a2bb27302b3c13654cfb2b666fde9079b00d0fc7d2f4e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Pangram Bounty Claimed",
-      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-      "summary": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 311 # Comments: 251",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 17 Dec 2026 22:46:08 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272434+00:00"
-    },
-    {
-      "id": "455fac982e70169e417043d92a4b719be44da877b9aa30ff9a856a3815465262",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "My first hardware project in Shenzhen",
-      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen",
-      "summary": "Article URL: https://livingmechanisms.com/blog/piaf-in-shenzhen/ Comments URL: https://news.ycombinator.com/item?id=50946561 Points: 323 # Comments: 130",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 03:26:32 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272405+00:00"
-    },
-    {
-      "id": "174b9762978ab635754ec528c185a7fb9b4d05c14a288279477690f1fd0c61ec",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn/",
-      "summary": "Previously: Show HN: Meet.hn – Meet the Hacker News community in your city - https://news.ycombinator.com/item?id=41539125 - Sept 2024 (372 comments) Comments URL: https://news.ycombinator.com/item?id=50947153 Points: 823 # Comments: 283",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 04:55:30 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272374+00:00"
-    },
-    {
-      "id": "38ecc9cd9f7ba6672a5742e469387aa79e95507bbb350183f38ef1d649368400",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "summary": "Article URL: https://github.com/jonathanmuller/NoModem Comments URL: https://news.ycombinator.com/item?id=50947421 Points: 667 # Comments: 178",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 05:40:48 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272335+00:00"
-    },
-    {
-      "id": "259b49d0f833a9c134c3d34eacbedcbdf0391daaeeaab70e79bdcef26b42dbb0",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Lies, Damned Lies, and AI Benchmarks",
-      "url": "https://hamel.dev/blog/posts/benchmarks",
-      "summary": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 490 # Comments: 175",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Fri, 18 Dec 2026 08:44:07 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272293+00:00"
-    },
-    {
-      "id": "cdad49cf9370fcc80d8b193ed4d59b046592ce24e8ccb338f3e8d49655c94509",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "IP address retention by ISPs approved in Germany",
-      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-      "summary": "Article URL: https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328 Comments URL: https://news.ycombinator.com/item?id=50950000 Points: 455 # Comments: 355",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 11:30:32 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272256+00:00"
-    },
-    {
-      "id": "90a75c5a4b98b0383adda22f5e7dda5ca4d33cd80942e8bcbc5abd34c1d49073",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Everything Is Shit Now",
-      "url": "https://enshittification.peng.ly/",
-      "summary": "Article URL: https://enshittification.peng.ly/ Comments URL: https://news.ycombinator.com/item?id=50950460 Points: 802 # Comments: 475",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 12:24:05 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272216+00:00"
-    },
-    {
-      "id": "742a545ebc32d344ed1663379a5f7e02f6e478a3593e7fc57a211faaf6b87e50",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Should HN have its own /meet page?",
-      "url": "https://news.ycombinator.com/item?id=50950472",
-      "summary": "meet.hn creator here. With meet.hn trending again ( https://news.ycombinator.com/item?id=50947153 ), I'd like to discuss adding /meet to HN itself again. When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\". This was important to me then and it's even more important now imho. With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part o",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Fri, 18 Dec 2026 12:25:18 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272171+00:00"
-    },
-    {
-      "id": "bdbba28bb48c81ebef8b0b75b8ef256de1a9832d94cb81fb7bef24ec980b4d7a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Long Live Anna's Archive",
-      "url": "https://murugappan.com/long-live-annas-archive",
-      "summary": "Article URL: https://murugappan.com/long-live-annas-archive/ Comments URL: https://news.ycombinator.com/item?id=50951237 Points: 1153 # Comments: 309",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 13:33:32 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272115+00:00"
-    },
-    {
-      "id": "59a3bc9939b05d6be576fd5ba5ef2c0e1ebd43a8bf11d7e72caa69cf3a495dc2",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 405 # Comments: 174",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 16:04:39 +0000",
-      "fetched_at": "2026-12-19T02:53:26.272045+00:00"
-    },
-    {
-      "id": "496e24f305498e1dfd3c23283372674d294e76b9eb9da37dc1812961157e1c95",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Anthropic's Rattle Language",
-      "url": "https://github.com/anthropics/rattle",
-      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 583 # Comments: 363",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 16:15:01 +0000",
-      "fetched_at": "2026-12-19T02:53:26.246174+00:00"
-    },
-    {
-      "id": "bbc9f70e777a5d3f8d06111446e26bf1546bf7ef56c81e07383bff1960beda53",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 622 # Comments: 493",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "fetched_at": "2026-12-19T02:53:26.246138+00:00"
-    },
-    {
-      "id": "35137318e647d85871d3474c65b0a51fef28cbbd46f61580df6d6b4dc4fa159c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor",
-      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 897 # Comments: 278",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 18:06:01 +0000",
-      "fetched_at": "2026-12-19T02:53:26.246099+00:00"
-    },
-    {
-      "id": "dac1308081e24a48a6c3f9294740d3152ae2b57a237e5bbad8611b9ac404f610",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
-      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
-      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 372 # Comments: 73",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 18:20:59 +0000",
-      "fetched_at": "2026-12-19T02:53:26.246053+00:00"
-    },
-    {
-      "id": "3989a83618124f0d54a2ba2003e015dd048b30c3233a1d40a72ab2714eaab546",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 320 # Comments: 100",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Fri, 18 Dec 2026 21:24:54 +0000",
-      "fetched_at": "2026-12-19T02:53:26.245925+00:00"
     }
   ]
 }
