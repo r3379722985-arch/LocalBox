@@ -1,5 +1,31 @@
-# 每日情报简报 (2026-12-29)
+# 每日情报简报 (2026-12-30)
 
+- **[科技资讯]** [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (评分 5) 
+  > Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1088 #
+- **[科技资讯]** [OpenRouter for Uncensored Models](https://openuncensored.com/) (评分 5) 
+  > Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 698 # Comments: 239
+- **[科技资讯]** [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2) (评分 6) `#ai`
+  > Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 462 # Comments: 234
+- **[科技资讯]** [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (评分 5) 
+  > https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 629 # Comments: 254
+- **[科技资讯]** [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (评分 6) `#ai`
+  > Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.
+- **[科技资讯]** [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment) (评分 5) 
+  > https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=5
+- **[科技资讯]** [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) (评分 5) 
+  > Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 912 # Comments: 408
+- **[科技资讯]** [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html) (评分 5) 
+  > Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 387 # Comme
+- **[科技资讯]** [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) (评分 5) 
+  > Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 461 # Comments: 118
+- **[科技资讯]** [Europe's Electricity, Live](https://380kv.eu/) (评分 5) 
+  > Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 609 # Comments: 248
+- **[科技资讯]** [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) (评分 6) `#ai`
+  > Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 645 # Comments: 289
+- **[科技资讯]** [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (评分 5) 
+  > Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 804 # Comments: 326
+- **[开源更新]** [Release v0.103.3622.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622) (评分 6) `#release`
+  > This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by d
 - **[科技资讯]** [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) (评分 5) 
   > Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 602 # Comments: 427
 - **[科技资讯]** [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed) (评分 5) 
@@ -34,29 +60,3 @@
   > Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 383 # Comments: 205
 - **[科技资讯]** [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan) (评分 5) 
   > Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 692 # Comments: 337
-- **[科技资讯]** [Time to DeClaude](https://de-claude.net/) (评分 5) 
-  > Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1421 # Comments: 316
-- **[科技资讯]** [Check if Claude Desktop's hidden device check ran on your computer](https://github.com/LayoutXML/Umber-Finch-check) (评分 5) 
-  > Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 789 # Comments: 283
-- **[科技资讯]** [Fraude – Anthropic Wall of Shame](https://edison-land.github.io/fraude?lang=en) (评分 5) 
-  > Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 463 # Comments: 93
-- **[科技资讯]** [Superintelligence 1: 72.9M SOTA frontier reasoning language model](https://github.com/CyberTofue/Superintelligence-1) (评分 5) 
-  > Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 247 # Comments: 159
-- **[科技资讯]** [Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812) (评分 6) `#ai`
-  > Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the
-- **[科技资讯]** [Filling arbitrary shapes with non-overlapping procedural floral patterns](https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview) (评分 5) 
-  > Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 605 # Comments: 48
-- **[科技资讯]** [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc) (评分 5) 
-  > Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 217 # Comments: 176
-- **[科技资讯]** [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/) (评分 5) 
-  > Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 244 # Comments: 96
-- **[科技资讯]** [State of Obsidian 2026](https://obsidian.md/2026) (评分 5) 
-  > Article URL: https://obsidian.md/2026/ Comments URL: https://news.ycombinator.com/item?id=51067212 Points: 261 # Comments: 173
-- **[科技资讯]** [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and) (评分 5) 
-  > Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?i
-- **[科技资讯]** [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0) (评分 5) 
-  > Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 261 # Comments: 54
-- **[科技资讯]** [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275) (评分 6) `#ai`
-  > Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 532 # Comments: 262
-- **[科技资讯]** [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4) (评分 5) 
-  > Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 473 # Comments: 190

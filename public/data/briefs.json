@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T05:06:31.197580+00:00",
+  "updated_at": "2026-12-30T03:56:09.024616+00:00",
   "total": 150,
-  "db_total": 322,
+  "db_total": 335,
   "sources": [
     {
       "name": "OmniTools Releases",
@@ -17,7 +17,7 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 0
+      "added": 1
     },
     {
       "name": "Stirling-PDF Releases",
@@ -33,10 +33,187 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 20
+      "added": 12
     }
   ],
   "items": [
+    {
+      "id": "e348331de84c7c6683270b0402273539000ded96f1c4a2f2fd1a8ffd21bb5c06",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1088 # Comments: 761",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 01:18:53 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014325+00:00"
+    },
+    {
+      "id": "92df4471a4f9598b68586bd879cb778f1de4c70ac6816dfb992f75585e696e5b",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com/",
+      "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 698 # Comments: 239",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 01:30:04 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014297+00:00"
+    },
+    {
+      "id": "b212315160103eca21bb8f039e8ce5a48a6f65bd2192bd7618dc19264c1b2245",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "url": "https://emeraldbook.org/news/dec-2526-2",
+      "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 462 # Comments: 234",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 29 Dec 2026 04:13:21 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014271+00:00"
+    },
+    {
+      "id": "5f7be6b405c87c77a556d0be1a0be0be18d7d0981ac2e14b4883eff0f5a171d1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "summary": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 629 # Comments: 254",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 11:12:53 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014232+00:00"
+    },
+    {
+      "id": "8b9d52501178ccbe473215a80b907aadc607b1ff850efaf1d10ddb2ba6ea7a40",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "summary": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 698 # Comments: 395",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 29 Dec 2026 11:37:46 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014200+00:00"
+    },
+    {
+      "id": "a086fe2d2e529233f5ae7b6cb20853694048303fded491b626c88b42f969e1e9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1562 # Comments: 782",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 14:16:35 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014163+00:00"
+    },
+    {
+      "id": "96e2a92300be6b9e91334211a37d1c80dbf9a4d820b1865d8a1cf46bc8baff49",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "summary": "Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 912 # Comments: 408",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 14:26:54 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014130+00:00"
+    },
+    {
+      "id": "e37a7ef576f088521cecb1ab3a1bb91fcbf7fcaa67e4fa5560aaa85273188ab8",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "1700 rave tapes uploaded to the Internet Archive",
+      "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+      "summary": "Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 387 # Comments: 125",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 14:34:50 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014100+00:00"
+    },
+    {
+      "id": "123a25d231950b9640d9b68dd5eb2040b5cd393cf7ba3089fc83f36c224e8bc1",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "summary": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 461 # Comments: 118",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 15:45:09 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014068+00:00"
+    },
+    {
+      "id": "f9d8574a8dc56ba4983cbb7b8ca132891aa95f474b1939e1b224406ab54e0651",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 609 # Comments: 248",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 16:56:17 +0000",
+      "fetched_at": "2026-12-30T03:56:09.014033+00:00"
+    },
+    {
+      "id": "ce2ffe5e2601e0ab78a0925407124bc1735394113b3c64984b340d5595a0de13",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Why Anthropic is a bad company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 645 # Comments: 289",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Tue, 29 Dec 2026 18:35:08 +0000",
+      "fetched_at": "2026-12-30T03:56:09.013985+00:00"
+    },
+    {
+      "id": "124e652b244193b556280726c0681efb83f3178c0a66c6c586ede6745a67cff6",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 804 # Comments: 326",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Tue, 29 Dec 2026 20:01:30 +0000",
+      "fetched_at": "2026-12-30T03:56:09.013908+00:00"
+    },
+    {
+      "id": "fdd063201d4d9a54899701f274269258f5d87cd7aba57da61031d22936b42020",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Release v0.103.3622.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622",
+      "summary": "This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by default. See the v0.103.3551 release notes for the full list of changes in PowerToys v0.103. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.103.3622.0-x64.exe F401C5FBE76AD0CAE0245748773B60F38C0018B258909E068B7BAE5064AFE3D8 Per user - ARM64 PowerToysUserSetup-0.103.3622.0-arm64.exe",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-29T08:26:51Z",
+      "fetched_at": "2026-12-30T03:56:08.997610+00:00"
+    },
     {
       "id": "5cab52185447013eea299e2e674452ad56d3941031a670047a4279837f885f1f",
       "source": "Hacker News Best",
@@ -1914,182 +2091,6 @@
       "tags": [],
       "published_at": "Mon, 21 Dec 2026 03:09:08 +0000",
       "fetched_at": "2026-12-22T04:38:19.389260+00:00"
-    },
-    {
-      "id": "965b4a0a426fcd683ea834b5df5d82f2cb2554ec2c05f2a6ad28cad2a54450a3",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Not a great way for paying back what you learned from others",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 1321 # Comments: 549",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 09:32:34 +0000",
-      "fetched_at": "2026-12-22T04:38:19.389237+00:00"
-    },
-    {
-      "id": "2e19c605765a985d4f6c99e0e5dbdd95ecf53ad71e637c43494e1abba6c9c9a1",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
-      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 426 # Comments: 136",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 09:47:28 +0000",
-      "fetched_at": "2026-12-22T04:38:19.389213+00:00"
-    },
-    {
-      "id": "0e27d9ca77b06f33b2f22f6e8b30bb4c3a6344c308dcbad86e0ff9b2180eb55a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 474 # Comments: 170",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 12:23:01 +0000",
-      "fetched_at": "2026-12-22T04:38:19.389189+00:00"
-    },
-    {
-      "id": "0b17cf713c246d1fe60c5b7a83a180d49371dd48088f8339b94ede3462bba854",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
-      "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
-      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 340 # Comments: 132",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 12:54:46 +0000",
-      "fetched_at": "2026-12-22T04:38:19.389164+00:00"
-    },
-    {
-      "id": "446ffdd3202a17c57ae8693bda3e6d6d9657f7ed4f613fc3541b1dcf54cee1b3",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "summary": "Related: https://www.math.columbia.edu/~woit/wordpress/?p=16057 Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 350 # Comments: 163",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 13:56:21 +0000",
-      "fetched_at": "2026-12-22T04:38:19.389133+00:00"
-    },
-    {
-      "id": "9935b53850acd7226995d22619fd9ce2acbb4a5531c178cd8544a5366a4230f1",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 576 # Comments: 401",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 13:58:01 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388750+00:00"
-    },
-    {
-      "id": "5242d934cb07b302ab8ed34bce2c55481365fb086621a0b4e19cf92bcbef0234",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I hope Anthropic don’t bring an end to our luck",
-      "url": "https://simmsreeve.com/blog/lucky",
-      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 874 # Comments: 457",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 14:47:45 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388724+00:00"
-    },
-    {
-      "id": "5cc96a65f76fa24294d003f5053604651108ba9d1ba1953393aa4ac6b7482432",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Pi Roam",
-      "url": "https://pi.dev/roam",
-      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 742 # Comments: 213",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 17:05:56 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388291+00:00"
-    },
-    {
-      "id": "f682d34f781e478ae1526f9a72c635a014b4fce43ae9b80be2a1815ec3b6d9d6",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Google Antigravity on Android and iOS",
-      "url": "https://antigravity.google/blog/antigravity-mobile",
-      "summary": "Article URL: https://antigravity.google/blog/antigravity-mobile/ Comments URL: https://news.ycombinator.com/item?id=50994007 Points: 410 # Comments: 146",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "android"
-      ],
-      "published_at": "Mon, 21 Dec 2026 17:48:14 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388267+00:00"
-    },
-    {
-      "id": "88321d897170b82fc39cbab3d6bb690e8d08fcf90af3a6190a85d245b4f8dc5a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5",
-      "summary": "Article URL: https://micjm.com/blog/fable-5-2-and-opus-5-5/ Comments URL: https://news.ycombinator.com/item?id=50994244 Points: 618 # Comments: 330",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 18:04:34 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388242+00:00"
-    },
-    {
-      "id": "b9ccceb15a6d9094e80f257a614cf9ce4dc1f8cb475ac0f54dadaa1f203ddef6",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Claude sabotaged latest Strata release?",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "summary": "Article URL: https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235 Comments URL: https://news.ycombinator.com/item?id=50994725 Points: 401 # Comments: 89",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "Mon, 21 Dec 2026 18:40:23 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388214+00:00"
-    },
-    {
-      "id": "5685e97eef09b169923c7dd91b70557bc246f9ea3eb0b4e2e927f17abd6bc98e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Opus 5.6 and Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "summary": "System card: https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb... Comments URL: https://news.ycombinator.com/item?id=50995718 Points: 1066 # Comments: 1213",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 19:36:02 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388181+00:00"
-    },
-    {
-      "id": "bd43c2a54a5ff8992b1bb56e1e1008ec5da9702ad64a1411719613fc4e473f5e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Upload your agent logs to accelerate open-source LLM research",
-      "url": "https://commontraces.org/",
-      "summary": "Article URL: https://commontraces.org/ Comments URL: https://news.ycombinator.com/item?id=50996047 Points: 552 # Comments: 68",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "llm",
-        "agent"
-      ],
-      "published_at": "Mon, 21 Dec 2026 19:52:37 +0000",
-      "fetched_at": "2026-12-22T04:38:19.388152+00:00"
     }
   ]
 }
