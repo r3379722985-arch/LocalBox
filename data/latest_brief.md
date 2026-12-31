@@ -1,5 +1,41 @@
-# 每日情报简报 (2026-12-30)
+# 每日情报简报 (2026-12-31)
 
+- **[科技资讯]** [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) (评分 5) 
+  > Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Point
+- **[科技资讯]** [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) (评分 5) 
+  > Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 297 # Com
+- **[科技资讯]** [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c) (评分 5) 
+  > Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 396 # Comments: 67
+- **[科技资讯]** [Troomi: “Military-grade security” for kids, zero-grade security in practice](https://pentester.ca/blog/troomi) (评分 5) 
+  > Article URL: https://pentester.ca/blog/troomi Comments URL: https://news.ycombinator.com/item?id=51108351 Points: 292 # Comments: 97
+- **[科技资讯]** [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767) (评分 5) 
+  > For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/process
+- **[科技资讯]** [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game) (评分 5) 
+  > Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 679 # Comments: 487
+- **[科技资讯]** [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com) (评分 5) 
+  > Article URL: https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/ Comments URL: https://news.ycombinator.com/item?id=51111927 Points: 377 # Comments: 32
+- **[科技资讯]** [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072) (评分 5) 
+  > Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 1376 # Comments: 587
+- **[科技资讯]** [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets) (评分 5) 
+  > Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 317 # Comments: 97
+- **[科技资讯]** [A list of websites that are closed for the holidays](https://www.adriankrebs.ch/blog/holiday-shutdowns) (评分 5) 
+  > Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 376 # Comments: 229
+- **[科技资讯]** ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human) (评分 5) 
+  > Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 
+- **[科技资讯]** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) (评分 6) `#agent`
+  > Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 433 # Comments: 136
+- **[科技资讯]** [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms) (评分 6) `#llm`
+  > Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 804 # Comments: 173
+- **[科技资讯]** [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha) (评分 6) `#windows`
+  > Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 973 # Comments: 465
+- **[科技资讯]** [Down the USB-C rabbit hole](https://chuck.is/usb-c) (评分 5) 
+  > Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 343 # Comments: 214
+- **[科技资讯]** [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (评分 6) `#ai`
+  > https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://new
+- **[科技资讯]** [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) (评分 5) 
+  > Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 349 #
+- **[科技资讯]** [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (评分 5) 
+  > Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 361 # Comments: 203
 - **[科技资讯]** [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (评分 5) 
   > Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1088 #
 - **[科技资讯]** [OpenRouter for Uncensored Models](https://openuncensored.com/) (评分 5) 
@@ -24,39 +60,3 @@
   > Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 645 # Comments: 289
 - **[科技资讯]** [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (评分 5) 
   > Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 804 # Comments: 326
-- **[开源更新]** [Release v0.103.3622.0](https://github.com/microsoft/PowerToys/releases/tag/v0.103.3622) (评分 6) `#release`
-  > This hotfix release resolves Mouse Without Borders crashes, localized service-account detection, and NTFS junction IPC failures, and disables PowerDisplay refresh-rate control by d
-- **[科技资讯]** [Anthropic engineer: "Claude should be allowed to kill in some circumstances"](https://twitter.com/nicodalporto/status/2137242152950452287) (评分 5) 
-  > Article URL: https://twitter.com/nicodalporto/status/2137242152950452287 Comments URL: https://news.ycombinator.com/item?id=51079241 Points: 602 # Comments: 427
-- **[科技资讯]** [M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed) (评分 5) 
-  > Article URL: https://axxzywastaken.github.io/aurora-feed/ Comments URL: https://news.ycombinator.com/item?id=51080048 Points: 744 # Comments: 373
-- **[科技资讯]** [Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657) (评分 5) 
-  > Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 2966 # Comments: 779
-- **[科技资讯]** [Writing Leads to Thinking](https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010) (评分 5) 
-  > Article URL: https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/ Comments URL: https://news.ycombinator.com/item?id=51081074 Points: 821 # 
-- **[科技资讯]** [I'm Exhausted](https://news.ycombinator.com/item?id=51083345) (评分 6) `#ai`
-  > I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, a
-- **[科技资讯]** [US launches airstrikes on Cuba](https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1) (评分 5) 
-  > https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us
-- **[科技资讯]** [U.S. has launched military strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military) (评分 5) 
-  > Article URL: https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military Comments URL: https://news.ycombinator.com/item?id=51084326 Points: 893 # Comments: 36
-- **[科技资讯]** [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games) (评分 5) 
-  > Article URL: https://ivysly.com/blog/i-give-up-on-games Comments URL: https://news.ycombinator.com/item?id=51085372 Points: 460 # Comments: 436
-- **[科技资讯]** [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm) (评分 6) `#release`
-  > Article URL: https://www.sciencedaily.com/releases/2026/12/261220203223.htm Comments URL: https://news.ycombinator.com/item?id=51085572 Points: 401 # Comments: 124
-- **[科技资讯]** [Anthropic is stealing researchers' work and banning their accounts?](https://twitter.com/centendwiz/status/2137249654743941211) (评分 5) 
-  > Article URL: https://twitter.com/centendwiz/status/2137249654743941211 Comments URL: https://news.ycombinator.com/item?id=51086611 Points: 1915 # Comments: 554
-- **[科技资讯]** [SomebodyGPT – Humans Replace AI](https://somebodygpt.com/) (评分 6) `#ai`
-  > Article URL: https://somebodygpt.com/ Comments URL: https://news.ycombinator.com/item?id=51086663 Points: 385 # Comments: 176
-- **[科技资讯]** [OpenSSH 10.7](https://www.openssh.org/releasenotes.html) (评分 6) `#release`
-  > Article URL: https://www.openssh.org/releasenotes.html Comments URL: https://news.ycombinator.com/item?id=51087429 Points: 542 # Comments: 147
-- **[科技资讯]** [Claymation with Three.js](https://github.com/fournarin/claymation) (评分 5) 
-  > Article URL: https://github.com/fournarin/claymation Comments URL: https://news.ycombinator.com/item?id=51090336 Points: 721 # Comments: 123
-- **[科技资讯]** [Major breach of Ansible's official registry](https://lava.security/blog/ansible-galaxy-compromise) (评分 5) 
-  > Article URL: https://lava.security/blog/ansible-galaxy-compromise Comments URL: https://news.ycombinator.com/item?id=51090466 Points: 500 # Comments: 128
-- **[科技资讯]** [What will enter the public domain in 2027?](https://publicdomainreview.org/features/entering-the-public-domain/2027) (评分 5) 
-  > Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 363 # Comments: 114
-- **[科技资讯]** [The Mind of a DeepSeek Engineer](https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer) (评分 5) 
-  > Article URL: https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer Comments URL: https://news.ycombinator.com/item?id=51093131 Points: 383 # Comments: 205
-- **[科技资讯]** [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan) (评分 5) 
-  > Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 692 # Comments: 337
