@@ -1,5 +1,43 @@
-# 每日情报简报 (2026-12-31)
+# 每日情报简报 (2027-01-01)
 
+- **[科技资讯]** [Vegetables are now half as nutritious than 60 years ago?](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html) (评分 5) 
+  > Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=5112
+- **[科技资讯]** [IBM ends U.S. visa sponsorship for most positions in its consulting division](https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline) (评分 5) 
+  > Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 364 # C
+- **[科技资讯]** [Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another) (评分 5) 
+  > Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 60
+- **[科技资讯]** [Computer, Please](https://computerplease.dev/) (评分 5) 
+  > Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 332 # Comments: 112
+- **[科技资讯]** [WhatsApp's metadata collection undermines end-to-end encryption](https://symbolic.software/blog/2026-12-30-whatsapp) (评分 5) 
+  > Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 444 # Comments: 162
+- **[科技资讯]** [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite) (评分 6) `#ai`
+  > Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.co
+- **[科技资讯]** [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763) (评分 5) 
+  > from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 738 # Comments: 251
+- **[科技资讯]** [Performance Prompts](https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html) (评分 5) 
+  > Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 328 # Comments: 57
+- **[科技资讯]** [4chan has now banned real pornography site-wide](https://news.ycombinator.com/item?id=51131916) (评分 5) 
+  > Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually expli
+- **[科技资讯]** [US enacts first law banning prediction market contracts tied to war, terrorism](https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html) (评分 5) 
+  > Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: ht
+- **[科技资讯]** [ChatGPT Desktop uploads local code with training and analytics off](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) (评分 5) 
+  > https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1347 # Comments
+- **[科技资讯]** [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) (评分 5) 
+  > https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.
+- **[科技资讯]** [Most frontier labs are tracking you, and you cannot stop them](https://awfulaitools.com/blog) (评分 6) `#tool`
+  > Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 445 # Comments: 224
+- **[科技资讯]** [River-1-Base: 2.66T-parameter open-weight model](https://river.ai/river-1-base) (评分 6) `#ai`
+  > Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 662 # Comments: 166
+- **[科技资讯]** [Every new Democrat in the House has campaign money from people at Anthropic](https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic) (评分 5) 
+  > Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com
+- **[科技资讯]** [Grok 5](https://spacexsi.com/news/grok-5) (评分 5) 
+  > Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 781 # Comments: 560
+- **[科技资讯]** [Opus 5.6 refuses to engage in jokes about Anthropic or Dario](https://twitter.com/thdxr/status/2138493207973376212) (评分 5) 
+  > Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 362 # Comments: 144
+- **[科技资讯]** [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671) (评分 6) `#agent`
+  > Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the 
+- **[开源更新]** [Dev preview v0.104.3631.0](https://github.com/microsoft/PowerToys/releases/tag/v0.104.3631) (评分 6) `#release`
+  > This Development preview ( v0.104.3631 ) is built from main at commit 73643f7ebe9f and contains 20 pull requests since the previous Development preview v0.104.3581 . This is a prer
 - **[科技资讯]** [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers) (评分 5) 
   > Article URL: https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers Comments URL: https://news.ycombinator.com/item?id=51105149 Point
 - **[科技资讯]** [Small, quirky, needy: building language models from scratch [video]](https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch) (评分 5) 
@@ -22,41 +60,3 @@
   > Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 376 # Comments: 229
 - **[科技资讯]** ['I'd like to speak to a human.' In California, that will soon be a right](https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human) (评分 5) 
   > Article URL: https://www.washingtonpost.com/nation/2026/12/30/california-is-giving-customers-right-speak-human/ Comments URL: https://news.ycombinator.com/item?id=51119124 Points: 
-- **[科技资讯]** [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md) (评分 6) `#agent`
-  > Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 433 # Comments: 136
-- **[科技资讯]** [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms) (评分 6) `#llm`
-  > Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 804 # Comments: 173
-- **[科技资讯]** [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha) (评分 6) `#windows`
-  > Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 973 # Comments: 465
-- **[科技资讯]** [Down the USB-C rabbit hole](https://chuck.is/usb-c) (评分 5) 
-  > Article URL: https://chuck.is/usb-c/ Comments URL: https://news.ycombinator.com/item?id=51121362 Points: 343 # Comments: 214
-- **[科技资讯]** [SpaceX used Anthropic AI to train Grok](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html) (评分 6) `#ai`
-  > https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://new
-- **[科技资讯]** [RSS is the modern web at a more sensible pace](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html) (评分 5) 
-  > Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 349 #
-- **[科技资讯]** [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions) (评分 5) 
-  > Article URL: https://csrc.nist.gov/projects/crypto-transitions Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 361 # Comments: 203
-- **[科技资讯]** [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) (评分 5) 
-  > Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 1088 #
-- **[科技资讯]** [OpenRouter for Uncensored Models](https://openuncensored.com/) (评分 5) 
-  > Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 698 # Comments: 239
-- **[科技资讯]** [Every "rogue AI" incident was prompted to go rogue](https://emeraldbook.org/news/dec-2526-2) (评分 6) `#ai`
-  > Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 462 # Comments: 234
-- **[科技资讯]** [Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner) (评分 5) 
-  > https://www.axios.com/2026/12/29/anthropic-backlash-claude-s... Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 629 # Comments: 254
-- **[科技资讯]** [Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html) (评分 6) `#ai`
-  > Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.
-- **[科技资讯]** [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment) (评分 5) 
-  > https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=5
-- **[科技资讯]** [I'm starting to feel like I need a lawyer present when talking to Claude](https://twitter.com/dennisivy11/status/2137618379943084101) (评分 5) 
-  > Article URL: https://twitter.com/dennisivy11/status/2137618379943084101 Comments URL: https://news.ycombinator.com/item?id=51104148 Points: 912 # Comments: 408
-- **[科技资讯]** [1700 rave tapes uploaded to the Internet Archive](https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html) (评分 5) 
-  > Article URL: https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html Comments URL: https://news.ycombinator.com/item?id=51104263 Points: 387 # Comme
-- **[科技资讯]** [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin) (评分 5) 
-  > Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 461 # Comments: 118
-- **[科技资讯]** [Europe's Electricity, Live](https://380kv.eu/) (评分 5) 
-  > Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 609 # Comments: 248
-- **[科技资讯]** [Why Anthropic is a bad company](https://osano.ai/words/anthropic-is-evil) (评分 6) `#ai`
-  > Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 645 # Comments: 289
-- **[科技资讯]** [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation) (评分 5) 
-  > Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 804 # Comments: 326

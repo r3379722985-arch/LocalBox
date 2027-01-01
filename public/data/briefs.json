@@ -1,16 +1,8 @@
 {
-  "updated_at": "2026-12-31T04:03:36.303076+00:00",
+  "updated_at": "2027-01-01T04:21:37.840291+00:00",
   "total": 150,
-  "db_total": 353,
+  "db_total": 372,
   "sources": [
-    {
-      "name": "OmniTools Releases",
-      "type": "rss",
-      "status": "304",
-      "message": "未变更跳过",
-      "fetched": 0,
-      "added": 0
-    },
     {
       "name": "Stirling-PDF Releases",
       "type": "rss",
@@ -20,12 +12,12 @@
       "added": 0
     },
     {
-      "name": "Hacker News Best",
+      "name": "OmniTools Releases",
       "type": "rss",
-      "status": "ok",
-      "message": "",
-      "fetched": 25,
-      "added": 18
+      "status": "304",
+      "message": "未变更跳过",
+      "fetched": 0,
+      "added": 0
     },
     {
       "name": "PowerToys Releases",
@@ -33,10 +25,275 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 0
+      "added": 1
+    },
+    {
+      "name": "Hacker News Best",
+      "type": "rss",
+      "status": "ok",
+      "message": "",
+      "fetched": 25,
+      "added": 18
     }
   ],
   "items": [
+    {
+      "id": "c7df548aaf920869b181637c3d77a95e9cd9d6c15975dba4486981bedbc01c4a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "summary": "Article URL: https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html Comments URL: https://news.ycombinator.com/item?id=51120890 Points: 472 # Comments: 245",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 30 Dec 2026 16:38:42 +0000",
+      "fetched_at": "2027-01-01T04:21:37.838142+00:00"
+    },
+    {
+      "id": "0454ada1f75e0e90918bf88aa8e6692a8dfdb1ebd9af834ff6afb0a4d7eed2e3",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "summary": "Article URL: https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline Comments URL: https://news.ycombinator.com/item?id=51121758 Points: 364 # Comments: 319",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Wed, 30 Dec 2026 17:52:33 +0000",
+      "fetched_at": "2027-01-01T04:21:37.838100+00:00"
+    },
+    {
+      "id": "c5ef41ebb8a2f7c0b9652478b97072fde73b5ebf35a1853efa6f695bfbaa146e",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another",
+      "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 605 # Comments: 160",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 01:14:32 +0000",
+      "fetched_at": "2027-01-01T04:21:37.838051+00:00"
+    },
+    {
+      "id": "b1f729ca56848dc95ce5fb86d22934c332154b87860f36686dec6dd9941ce274",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 332 # Comments: 112",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 01:19:32 +0000",
+      "fetched_at": "2027-01-01T04:21:37.838019+00:00"
+    },
+    {
+      "id": "e0cd3d13f3a84d34bf9e4b46aee3b568182f0c858a8666d6fb3b42a2863d94af",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp",
+      "summary": "Article URL: https://symbolic.software/blog/2026-12-30-whatsapp/ Comments URL: https://news.ycombinator.com/item?id=51129195 Points: 444 # Comments: 162",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 06:05:35 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837994+00:00"
+    },
+    {
+      "id": "e1ff8df9af7965d31e3138f291530a23fcdff21a1503f1fbaec766aa35006171",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "summary": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 501 # Comments: 512",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 31 Dec 2026 09:16:33 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837959+00:00"
+    },
+    {
+      "id": "a7c2b48e80ac757d199550846bea5aa45212c40bdf7f39d3e9518ed6550a567f",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "summary": "from sympy import nextprime print(nextprime(2017)) Comments URL: https://news.ycombinator.com/item?id=51130763 Points: 738 # Comments: 251",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 10:11:24 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837931+00:00"
+    },
+    {
+      "id": "a338f630c8daea143310f46fc8066ddfaf8a160481f74057f11082b33f7a1b03",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Performance Prompts",
+      "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+      "summary": "Article URL: https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html Comments URL: https://news.ycombinator.com/item?id=51131787 Points: 328 # Comments: 57",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 12:15:39 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837907+00:00"
+    },
+    {
+      "id": "b3c26f3e27925974b8fec7413da95ecd6b0340efb0019a809d942ccf6a1f6d49",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "4chan has now banned real pornography site-wide",
+      "url": "https://news.ycombinator.com/item?id=51131916",
+      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all \"real\" sexually explicit content from the site. You ",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 12:31:39 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837880+00:00"
+    },
+    {
+      "id": "0d589935afcafc6d112efecff00196462a38c0e883f904992b49aa20d30f53fb",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+      "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+      "summary": "Article URL: https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html Comments URL: https://news.ycombinator.com/item?id=51133483 Points: 413 # Comments: 280",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 14:48:13 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837844+00:00"
+    },
+    {
+      "id": "d59d8da9730c08063c2dde9169659a8a492cc2ca8b0e6410e889c3b5d2556bf2",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "summary": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332 Comments URL: https://news.ycombinator.com/item?id=51133672 Points: 1347 # Comments: 475",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 15:01:25 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837808+00:00"
+    },
+    {
+      "id": "d6da1f75ced862066da878518053457c681dc6de384f8d984036be430637b678",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "summary": "https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... Comments URL: https://news.ycombinator.com/item?id=51134890 Points: 721 # Comments: 545",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837771+00:00"
+    },
+    {
+      "id": "cf51ae6c2b08624445d67929695764f890d3574cf906af858d4ab74b78d7dfc9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Most frontier labs are tracking you, and you cannot stop them",
+      "url": "https://awfulaitools.com/blog",
+      "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 445 # Comments: 224",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "tool"
+      ],
+      "published_at": "Thu, 31 Dec 2026 17:22:05 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837738+00:00"
+    },
+    {
+      "id": "37ed4be5160f9311afcd25ff60f54564304852005e1e54f07c7dd2c58163b9ce",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 662 # Comments: 166",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Thu, 31 Dec 2026 18:35:42 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837701+00:00"
+    },
+    {
+      "id": "f7c4c819bb9b836c9199cb79954bc1219ff89cd62caadff7a749b3a42dabf477",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 313 # Comments: 176",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 19:00:34 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837659+00:00"
+    },
+    {
+      "id": "a9bb8718d103af4c394370db3d35a47fc8bc4beb0cf85b82825eeea6a10feba5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 781 # Comments: 560",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 20:43:39 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837622+00:00"
+    },
+    {
+      "id": "61c0c50aa96cca9d155ac60f6b1960a885b9bb3655336a75f75de501cae1c7e9",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+      "url": "https://twitter.com/thdxr/status/2138493207973376212",
+      "summary": "Article URL: https://twitter.com/thdxr/status/2138493207973376212 Comments URL: https://news.ycombinator.com/item?id=51138850 Points: 362 # Comments: 144",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 21:12:35 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837589+00:00"
+    },
+    {
+      "id": "352237b72561a0d128a7e529055ebfb3677163142d49343da7dc2c61c7eb8c89",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "agent"
+      ],
+      "published_at": "Thu, 31 Dec 2026 22:33:02 +0000",
+      "fetched_at": "2027-01-01T04:21:37.837492+00:00"
+    },
+    {
+      "id": "681e443d541d2207cf3f10437aa4d211dae68db099026dcdca19ecb27f5cbfa6",
+      "source": "PowerToys Releases",
+      "category": "开源更新",
+      "title": "Dev preview v0.104.3631.0",
+      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3631",
+      "summary": "This Development preview ( v0.104.3631 ) is built from main at commit 73643f7ebe9f and contains 20 pull requests since the previous Development preview v0.104.3581 . This is a prerelease build intended for early testing and feedback. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3631.0-x64.exe 2900D54579312BC7908D88BE418ECC883A22724C1F9D734F803320EF802744C7 Per user - ARM64 PowerToysUserSetup-0.104.3631.0-arm64.exe 1703988C9080F4CF19E3C5C6FB24AFF43DAC9",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "release"
+      ],
+      "published_at": "2026-12-31T04:43:27Z",
+      "fetched_at": "2027-01-01T04:21:37.836063+00:00"
+    },
     {
       "id": "552c0ae5b98dca6200c2476a0042513dba2bf4ea55a6d5ed5c799bc692cc774b",
       "source": "Hacker News Best",
@@ -1818,271 +2075,6 @@
       ],
       "published_at": "Tue, 22 Dec 2026 22:02:33 +0000",
       "fetched_at": "2026-12-24T03:54:07.199770+00:00"
-    },
-    {
-      "id": "4a827bcadd8a6edf0138e8daa9c3928e6ce049d5a568097a2102860bf3643211",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/20261208220914/https://www.cloud... By December 15 (the next archive.org snapshot), that sentence had been removed. https://web.archive.org/web/20261215162727/https://www.cloud... Does anyone know what LLMs they're now training on customers' data? Comments URL: https://news.ycombinator.com",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "ai",
-        "llm"
-      ],
-      "published_at": "Wed, 23 Dec 2026 00:28:03 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199723+00:00"
-    },
-    {
-      "id": "a65328679000da74be7b2508cd3106ad3fb63eb0f9f256139314a1541ccffa6a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Clint Eastwood has died",
-      "url": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "summary": "Article URL: https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html Comments URL: https://news.ycombinator.com/item?id=51017091 Points: 901 # Comments: 213",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 23 Dec 2026 01:42:43 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199673+00:00"
-    },
-    {
-      "id": "2c3f3ae82138f379003dbaddd4c9ed7fb4a9cbddc6eb5412d53c3696ebeccbad",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 352 # Comments: 50",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "Wed, 23 Dec 2026 04:44:21 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199625+00:00"
-    },
-    {
-      "id": "c2adbc2301fa766923655239f827fb8c30763fa165587a2d9c733cbcae7ff27a",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "Article URL: https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart Comments URL: https://news.ycombinator.com/item?id=51019176 Points: 489 # Comments: 169",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 23 Dec 2026 06:27:34 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199567+00:00"
-    },
-    {
-      "id": "bf0b0fed3c4178ccbc4939c7438f0866c901b8d07d217d52fdbdc40539fc8502",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell HN: Claude is stopping my everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "summary": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models. There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frus",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "tool"
-      ],
-      "published_at": "Wed, 23 Dec 2026 08:07:08 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199515+00:00"
-    },
-    {
-      "id": "0d031580265256b359c716a0a6e5a4ed0a542719a8ed3eeb5da8c7a4010a0d83",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "summary": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your message",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 23 Dec 2026 08:57:45 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199447+00:00"
-    },
-    {
-      "id": "5c3b445c3c5f2c1227a407b086806b8f87a02aaf07819d2c40fdafa04f1c16e6",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Undocumented Hacker News Features",
-      "url": "https://github.com/minimaxir/hacker-news-undocumented",
-      "summary": "Article URL: https://github.com/minimaxir/hacker-news-undocumented Comments URL: https://news.ycombinator.com/item?id=51022690 Points: 550 # Comments: 163",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 23 Dec 2026 13:18:34 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199394+00:00"
-    },
-    {
-      "id": "1b674748035c255fce6a2c027731449dd021564a4b40be336bfb8cc6472717fb",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "summary": "Article URL: https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html Comments URL: https://news.ycombinator.com/item?id=51022703 Points: 570 # Comments: 185",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 23 Dec 2026 13:19:20 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199338+00:00"
-    },
-    {
-      "id": "58a942ae125d02b85d6176ab8fb25ccb062183946b282bf593b5b0ff68448d77",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Shellvetica",
-      "url": "https://eieio.games/shellvetica",
-      "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 975 # Comments: 135",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 23 Dec 2026 17:13:48 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199274+00:00"
-    },
-    {
-      "id": "7c874882b5df32f6147ea22e276ab5c69bf6aabd806f62b8c7e60bb7a8c0c7c7",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
-      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 369 # Comments: 176",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Wed, 23 Dec 2026 17:46:50 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199205+00:00"
-    },
-    {
-      "id": "177aeaf039abe794f0eebca42e16aa744ba08d4e516d35ee5744afbb2d6612eb",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-      "url": "https://news.ycombinator.com/item?id=51027707",
-      "summary": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which ",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Wed, 23 Dec 2026 19:26:21 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199016+00:00"
-    },
-    {
-      "id": "4c1c715b4d630bf66b26edf78a75da7db1347cee6e628b67299f0d5cb8a4f234",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
-      "url": "https://twitter.com/littmath/status/2135122318204526837",
-      "summary": "Article URL: https://twitter.com/littmath/status/2135122318204526837 Comments URL: https://news.ycombinator.com/item?id=50999499 Points: 702 # Comments: 141",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Mon, 21 Dec 2026 23:59:00 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825694+00:00"
-    },
-    {
-      "id": "96f349ad0804e67be952798790c211f68d772e7d11210ef363f57216052fafe9",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
-      "summary": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 704 # Comments: 112",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 00:09:39 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825624+00:00"
-    },
-    {
-      "id": "4ac5b262c4fe0017cb35fcc68653c2623063f00fc205085ac703fb112bf792c0",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Kimi K3.2 Flash",
-      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-      "summary": "Article URL: https://www.kimi.ai/blog/kimi-k3-2-flash Comments URL: https://news.ycombinator.com/item?id=51000756 Points: 896 # Comments: 174",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 22 Dec 2026 02:10:43 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825556+00:00"
-    },
-    {
-      "id": "768fca9ff48d45f5ec3fbc6b6f724691a72603cc18974642b77f5da02590d35d",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
-      "summary": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 1190 # Comments: 629",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 02:18:16 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825495+00:00"
-    },
-    {
-      "id": "e7c82686d6d94cf03bf6fc8b39c7bed22d7bf306db21dffd6891147321aa1486",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "summary": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 839 # Comments: 132",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 02:25:42 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825418+00:00"
-    },
-    {
-      "id": "c29f4b23a5aef2642461a5f57f6db9a560558273d93925681a2cc61ef10d57ea",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "summary": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1691 # Comments: 512",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 06:05:14 +0000",
-      "fetched_at": "2026-12-23T03:50:43.825312+00:00"
-    },
-    {
-      "id": "7b8f6bed15377215c3c75756683162c8373e27a4a0db9ff3220532a5dbf70524",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "summary": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results. With the recent guardrails changes, I no longer trust the model to write secure code. Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use? Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 1289 # Comments: 525",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "agent",
-        "rust"
-      ],
-      "published_at": "Tue, 22 Dec 2026 07:21:28 +0000",
-      "fetched_at": "2026-12-23T03:50:43.796935+00:00"
-    },
-    {
-      "id": "d883ed7472ca991e487aae562a02a0af93eeaad79b77a249c3d07c09a903ad2b",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "I'm canceling my Anthropic Max subscription",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "summary": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 1263 # Comments: 350",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 07:34:38 +0000",
-      "fetched_at": "2026-12-23T03:50:43.796861+00:00"
     }
   ]
 }
