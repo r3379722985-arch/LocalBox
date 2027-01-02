@@ -1,10 +1,10 @@
 {
-  "updated_at": "2027-01-01T04:21:37.840291+00:00",
+  "updated_at": "2027-01-02T03:53:30.121749+00:00",
   "total": 150,
-  "db_total": 372,
+  "db_total": 387,
   "sources": [
     {
-      "name": "Stirling-PDF Releases",
+      "name": "OmniTools Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -12,7 +12,7 @@
       "added": 0
     },
     {
-      "name": "OmniTools Releases",
+      "name": "Stirling-PDF Releases",
       "type": "rss",
       "status": "304",
       "message": "未变更跳过",
@@ -25,7 +25,7 @@
       "status": "ok",
       "message": "",
       "fetched": 10,
-      "added": 1
+      "added": 0
     },
     {
       "name": "Hacker News Best",
@@ -33,10 +33,216 @@
       "status": "ok",
       "message": "",
       "fetched": 25,
-      "added": 18
+      "added": 15
     }
   ],
   "items": [
+    {
+      "id": "3865f4cd9ff9e822a48ad93a33aaf464921b1a14fbe41183c381ee320ee11e8a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "summary": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 1036 # Comments: 231",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 19:19:02 +0000",
+      "fetched_at": "2027-01-02T03:53:30.119340+00:00"
+    },
+    {
+      "id": "47bc13f02e6a31c32f7d016fb93ff9a069cd7327196dc25f0c7374a32e6fa302",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: Good alternatives to Claude?",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "summary": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 22:05:00 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115243+00:00"
+    },
+    {
+      "id": "6850f3a52bed85166aaa5bac27b07c87caab0baf314435d913e7f26b45b9ca9a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "What do people do all day?",
+      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day",
+      "summary": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 365 # Comments: 344",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Thu, 31 Dec 2026 23:45:18 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115212+00:00"
+    },
+    {
+      "id": "c7f19ab4c927542b2e8b60312b5aa6764b48c37ddb8b3d2daf9ae84aff2861d5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana",
+      "summary": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 607 # Comments: 225",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 05:54:22 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115190+00:00"
+    },
+    {
+      "id": "845a16820c0914c79e58a3fa39dcab8c32848887ce27c971173162e1336c0555",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "summary": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 972 # Comments: 2",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 07:21:10 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115165+00:00"
+    },
+    {
+      "id": "f6274a23970aacb4e2c94b34f7f5c10b4460f5f9a5a19d8247506ea442d5f8ad",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 338 # Comments: 115",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 08:13:18 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115139+00:00"
+    },
+    {
+      "id": "4d7a162c8dec8876c44a6b3a240c75a457e05049ed307d25902f16ed528b52bf",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "summary": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By design, it is not possible to change your email account on a personal subscription. Export your data, ca",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 12:02:37 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115113+00:00"
+    },
+    {
+      "id": "295548e2b100a95d6db107d939d9af8261fb85c872e979daa0fcfca6c5bc0ea5",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 908 # Comments: 201",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 12:46:10 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115080+00:00"
+    },
+    {
+      "id": "6eb3248358fcd894eff65ee1c75e645ad6d185e1d3823900ba8cc1177aff3604",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What career will you switch to when AI replaces developers?",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "summary": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779 Comments URL: https://news.ycombinator.com/item?id=51146328 Points: 435 # Comments: 921",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 01 Jan 2027 13:04:49 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115052+00:00"
+    },
+    {
+      "id": "0e36a018a7a9aecaa657cd605e94736cf19cc6e1da03d54dc32f15fabcb57cea",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for critical business functions is a recipe for disaster. Furthermore, there is also a tremendous amount of volatility in the market. More capable models are being introduced every few weeks, there's talk of ",
+      "ai_summary": "",
+      "score": 8,
+      "tags": [
+        "ai",
+        "agent",
+        "tool"
+      ],
+      "published_at": "Fri, 01 Jan 2027 14:12:19 +0000",
+      "fetched_at": "2027-01-02T03:53:30.115025+00:00"
+    },
+    {
+      "id": "76827ba187889bec73b47d2bb6f1c6c7e8c138728ba8a165b3bd26a2fc5e75d0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+      "summary": "Article URL: https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/ Comments URL: https://news.ycombinator.com/item?id=51147543 Points: 436 # Comments: 390",
+      "ai_summary": "",
+      "score": 6,
+      "tags": [
+        "ai"
+      ],
+      "published_at": "Fri, 01 Jan 2027 15:04:49 +0000",
+      "fetched_at": "2027-01-02T03:53:30.114998+00:00"
+    },
+    {
+      "id": "4db3c5b9931897c7165ace690d13ef08b29c0c1b419fd5b1732896d17755a624",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21",
+      "summary": "Article URL: https://timjansen.id/p/feed/post/21 Comments URL: https://news.ycombinator.com/item?id=51147905 Points: 312 # Comments: 194",
+      "ai_summary": "",
+      "score": 7,
+      "tags": [
+        "ai",
+        "rust"
+      ],
+      "published_at": "Fri, 01 Jan 2027 15:42:20 +0000",
+      "fetched_at": "2027-01-02T03:53:30.114969+00:00"
+    },
+    {
+      "id": "6941790dfde505bcf77dfb7546ceaacde6a1fa307bdbb5854dd5cd6d649d2de0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 505 # Comments: 468",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 15:43:02 +0000",
+      "fetched_at": "2027-01-02T03:53:30.114942+00:00"
+    },
+    {
+      "id": "676a053be9394371abb6eda05112f1a436c5947acac860c5fdabd81bcf6158b0",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 716 # Comments: 238",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 17:06:58 +0000",
+      "fetched_at": "2027-01-02T03:53:30.114885+00:00"
+    },
+    {
+      "id": "a96bccb46a8cb911abdc88cb6e08ab1fa1aff0893dbc13a3fd88a957ac62d07a",
+      "source": "Hacker News Best",
+      "category": "科技资讯",
+      "title": "Tell HN: Travis CI shutting down by July 2027",
+      "url": "https://news.ycombinator.com/item?id=51150413",
+      "summary": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 202",
+      "ai_summary": "",
+      "score": 5,
+      "tags": [],
+      "published_at": "Fri, 01 Jan 2027 18:48:35 +0000",
+      "fetched_at": "2027-01-02T03:53:30.114808+00:00"
+    },
     {
       "id": "c7df548aaf920869b181637c3d77a95e9cd9d6c15975dba4486981bedbc01c4a",
       "source": "Hacker News Best",
@@ -1867,214 +2073,6 @@
       ],
       "published_at": "Thu, 24 Dec 2026 11:33:09 +0000",
       "fetched_at": "2026-12-25T03:39:58.178879+00:00"
-    },
-    {
-      "id": "abb76af518b8a46fdc2ab68f78f0313ca10d8d91292cd4f64722d0d3e4a86be6",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Judge bans Meta glasses in the Netherlands",
-      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-      "summary": "Article URL: https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct Comments URL: https://news.ycombinator.com/item?id=51036197 Points: 1195 # Comments: 6",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 11:35:41 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178829+00:00"
-    },
-    {
-      "id": "bf9c50b6476ee1a29fe409ef0526c1523d5bc438eaeaa4603966ae4d2ff076b4",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Meta Glasses Banned in the Netherlands",
-      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI%3ANL%3ARBAMS%3A2026%3A12602",
-      "summary": "Article URL: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602 Comments URL: https://news.ycombinator.com/item?id=51036267 Points: 576 # Comments: 4",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 11:45:46 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178770+00:00"
-    },
-    {
-      "id": "fd1d71762ddf5bd10c87781c26217767ee87d955e37ab8609c561f38a07282a7",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "OpenAI has banned composing music in Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "summary": "Article URL: https://www.reddit.com/r/codex/s/Tgrc4tzo4a Comments URL: https://news.ycombinator.com/item?id=51036911 Points: 345 # Comments: 212",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 12:47:51 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178713+00:00"
-    },
-    {
-      "id": "880ae4e5da57b40a41ba337c550cefdc278ba06d006b9cc03e3c0e3f4c877ddd",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
-      "summary": "Article URL: https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/ Comments URL: https://news.ycombinator.com/item?id=51039008 Points: 434 # Comments: 207",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 15:42:51 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178663+00:00"
-    },
-    {
-      "id": "a38c0f5271e5974581d5fd877c4e17045e3869830d0cf202d317b70e6599d6c9",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 15:58:26 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178608+00:00"
-    },
-    {
-      "id": "ba7dd503c22ae71f51c8a6dc36149401faa7db772a36790b0532d44e88f3ec8c",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "Article URL: https://www.openwall.com/lists/oss-security/2026/12/24/12 Comments URL: https://news.ycombinator.com/item?id=51041924 Points: 358 # Comments: 88",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 19:48:05 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178540+00:00"
-    },
-    {
-      "id": "99c1cc26f3ee8195d0b32cc09e04e35d83eb049c5e169e37672902c49697509e",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-      "url": "https://github.com/openai/codex/issues/70477",
-      "summary": "Article URL: https://github.com/openai/codex/issues/70477 Comments URL: https://news.ycombinator.com/item?id=51042083 Points: 461 # Comments: 195",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Thu, 24 Dec 2026 20:02:13 +0000",
-      "fetched_at": "2026-12-25T03:39:58.178455+00:00"
-    },
-    {
-      "id": "4ff0ccd2b6c53ba217a5e6082b7660f8b41057fe1a1f474d2277afe56d1733bd",
-      "source": "Stirling-PDF Releases",
-      "category": "开源更新",
-      "title": "3.6.3 Annotation and text editor improvements, shared signing upgrades and bug fixes",
-      "url": "https://github.com/Stirling-Tools/Stirling-PDF/releases/tag/v3.6.3",
-      "summary": "A smaller release this time, mostly improvements and fixes across the app! Shared signing has been brought up to date with the Sign with Certificate redesign from 3.6.0: Signers can choose their own stamp (name, image or saved signature) with a live preview Sign into an existing signature field or drag a custom box Signatures without a set position no longer overlap each other Other changes are: Annotation tools now let you set colour, width, opacity etc before drawing, and remember your last us",
-      "ai_summary": "",
-      "score": 7,
-      "tags": [
-        "release",
-        "tool"
-      ],
-      "published_at": "2026-12-24T20:47:08Z",
-      "fetched_at": "2026-12-25T03:39:58.177578+00:00"
-    },
-    {
-      "id": "f8170db0f471a00d4e280f3a7cb8f6e18124971022f1b70ba43959640f1d5f52",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.104.3571.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3571",
-      "summary": "This is a Dev preview of PowerToys v0.104, built from main ( e3709d196923 ) and comparing against the published PowerToys v0.104.3561 preview release. Dev previews are early builds for testing and feedback and may contain rough edges or behavior changes before stable release. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3571.0-x64.exe FF340A284AD2BEC952D4A222C991F8333474F75633E6C6CF2DA9A05649BD74E7 Per user - ARM64 PowerToysUserSetup-0.104.3571.0-arm6",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-24T15:59:59Z",
-      "fetched_at": "2026-12-25T03:39:58.175643+00:00"
-    },
-    {
-      "id": "fe4d8f6f580c812c4b107a9cbbaf566262adefa3e6253cb1fa6ee93beff5ae6c",
-      "source": "PowerToys Releases",
-      "category": "开源更新",
-      "title": "Dev preview v0.104.3561.0",
-      "url": "https://github.com/microsoft/PowerToys/releases/tag/v0.104.3561",
-      "summary": "This is the first Dev preview of PowerToys v0.104, built from main ( 9c158304dc9e ) and comparing against the published PowerToys v0.103.3551 release. Dev previews are early builds for testing and feedback and may contain rough edges or behavior changes before stable release. Installer Hashes Description Filename sha256 hash Per user - x64 PowerToysUserSetup-0.104.3561.0-x64.exe FEB36BFDAB0C8B6D443557AC7E5BF8425940746756DDAABDCAC9341BB86E6964 Per user - ARM64 PowerToysUserSetup-0.104.3561.0-arm6",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "release"
-      ],
-      "published_at": "2026-12-23T13:39:38Z",
-      "fetched_at": "2026-12-24T03:54:07.202076+00:00"
-    },
-    {
-      "id": "a247a6467907a018abf166aaef0d0e3229ff75c764edaf99baa6e43c82209815",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Ask HN: Best book you read in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51008021",
-      "summary": "As we head into the holidays and people will have more time to pick up a book, this seems like an opportune time to do another \"best book\" thread :) Comments URL: https://news.ycombinator.com/item?id=51008021 Points: 470 # Comments: 660",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 15:24:53 +0000",
-      "fetched_at": "2026-12-24T03:54:07.200049+00:00"
-    },
-    {
-      "id": "c05100c725de54f9b1826a2f7d4820c88113b28c9deaceea4b9e53c6c7e56ade",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Google got Gemini back to the frontier",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/ Comments URL: https://news.ycombinator.com/item?id=51012173 Points: 480 # Comments: 253",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 22 Dec 2026 19:47:35 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199956+00:00"
-    },
-    {
-      "id": "7de1d1a9e2b79462279c2ac3125b9407e8746197921230f00c3ad9ae8dcbf6f8",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Verified ZDR",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "summary": "Article URL: https://openrouter.ai/blog/announcements/verified-zdr/ Comments URL: https://news.ycombinator.com/item?id=51012951 Points: 521 # Comments: 225",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 22 Dec 2026 20:33:31 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199903+00:00"
-    },
-    {
-      "id": "f18b22b215bb0ed7d4f45f06ad1b2b543953cb65861cd5e5c2b069dd1a7ebbed",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "The Blood programming language",
-      "url": "https://github.com/anomalyco/blood",
-      "summary": "Article URL: https://github.com/anomalyco/blood Comments URL: https://news.ycombinator.com/item?id=51013015 Points: 601 # Comments: 311",
-      "ai_summary": "",
-      "score": 5,
-      "tags": [],
-      "published_at": "Tue, 22 Dec 2026 20:37:35 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199829+00:00"
-    },
-    {
-      "id": "3ee7f1651226c2d70f6345a4877777f72182b4aade1e2931b6837bc57a947ba6",
-      "source": "Hacker News Best",
-      "category": "科技资讯",
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "url": "https://mistral.ai/pricing",
-      "summary": "Article URL: https://mistral.ai/pricing/ Comments URL: https://news.ycombinator.com/item?id=51014479 Points: 403 # Comments: 127",
-      "ai_summary": "",
-      "score": 6,
-      "tags": [
-        "ai"
-      ],
-      "published_at": "Tue, 22 Dec 2026 22:02:33 +0000",
-      "fetched_at": "2026-12-24T03:54:07.199770+00:00"
     }
   ]
 }
